@@ -16,7 +16,14 @@ Pulls, per pressing linked in a guide's tier table:
     for, logging a loud warning if it ever doesn't rather than silently
     mislabeling again.)
   - suggested_price PER CONDITION (Mint, NM, VG+, VG, Good), via
-    /marketplace/price_suggestions/{release_id}, same verification applied.
+    /marketplace/price_suggestions/{release_id}. This endpoint ignores
+    curr_abbr and always answers in the token owner's own Discogs currency
+    (AUD in practice), so the values are converted to the requested currency
+    here, using the daily reference rate from frankfurter.dev (ECB data).
+
+Safeguards: a release that fails keeps its previous entry, and if too many
+fail (an expired token, a Discogs outage) the script exits with an error and
+leaves market_data.json untouched, so a bad run can never blank the site.
 
 IMPORTANT, corrected after v1 shipped bad data: Discogs' marketplace/stats
 endpoint does NOT support a per-condition filter. v1 of this script passed a
@@ -45,6 +52,7 @@ Discogs release_id, e.g.:
   "24373778": {
     "fetched_at": "2026-07-16T09:12:00Z",
     "currency": "USD",
+    "suggested_currency": "USD",
     "for_sale": 6,
     "lowest_price": 215.0,
     "suggested_prices": {
@@ -105,6 +113,19 @@ CONDITIONS = [
 # the wall-clock cost is the same either way for a batch job like this.
 REQUEST_DELAY = 1.1  # seconds between requests (~54/min, safety margin)
 
+REQUEST_TIMEOUT = 30  # seconds
+
+# Refuse to write the file if more than this share of releases fail, or if the
+# number of releases with suggested prices falls below this share of last time.
+MAX_FAILED_SHARE = 0.10
+MIN_PRICED_SHARE = 0.80
+
+# Entries written before suggested_currency existed hold AUD suggested prices.
+LEGACY_SUGGESTED_CURRENCY = "AUD"
+
+RATES_URL = "https://api.frankfurter.dev/v1/latest"
+_rates = {}
+
 RELEASE_LINK_RE = re.compile(r"discogs\.com/release/(\d+)")
 
 
@@ -122,7 +143,7 @@ def discogs_get(path, params=None):
     })
 
     try:
-        with urllib.request.urlopen(req) as r:
+        with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as r:
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
         if e.code == 404:
@@ -133,6 +154,56 @@ def discogs_get(path, params=None):
             return discogs_get(path, params)
         body = e.read().decode(errors="replace")
         raise Exception(f"Discogs HTTP {e.code} for {url}: {body[:200]}")
+
+
+def get_rate(source, target):
+    """Exchange rate from source to target currency, looked up once per run.
+    Stops the whole run if no rate is available: keeping last week's file is
+    better than mixing currencies or mislabelling them."""
+    if source == target:
+        return 1.0
+    if (source, target) not in _rates:
+        try:
+            req = urllib.request.Request(f"{RATES_URL}?base={source}&symbols={target}",
+                                         headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as r:
+                rate = float(json.loads(r.read())["rates"][target])
+            if rate <= 0:
+                raise ValueError(f"unusable rate {rate}")
+        except Exception as e:
+            sys.exit(f"ERROR: no {source} to {target} exchange rate ({e}). {OUTPUT_FILE} left unchanged.")
+        _rates[(source, target)] = rate
+        print(f"\n        Exchange rate: 1 {source} = {rate} {target}")
+    return _rates[(source, target)]
+
+
+def convert_prices(prices, source, target):
+    rate = get_rate(source, target)
+    return {c: round(p * rate, 2) if p else None for c, p in prices.items()}
+
+
+def load_previous(currency):
+    """Last run's data, with suggested prices in the requested currency.
+    Entries whose main currency differs are dropped, not relabelled."""
+    if not os.path.exists(OUTPUT_FILE):
+        return {}
+    with open(OUTPUT_FILE) as f:
+        previous = json.load(f)
+    kept = {}
+    for release_id, entry in previous.items():
+        if entry.get("currency") != currency:
+            continue
+        source = entry.get("suggested_currency", LEGACY_SUGGESTED_CURRENCY)
+        kept[release_id] = {
+            **entry,
+            "suggested_prices": convert_prices(entry.get("suggested_prices", {}), source, currency),
+            "suggested_currency": currency,
+        }
+    return kept
+
+
+def count_priced(data):
+    return sum(1 for entry in data.values() if any(entry.get("suggested_prices", {}).values()))
 
 
 def scan_release_ids():
@@ -199,16 +270,17 @@ def fetch_release_market_data(release_id, currency="USD"):
         for condition in CONDITIONS:
             entry = suggestions.get(condition)
             if entry:
-                suggested_prices[condition] = round(entry.get("value", 0), 2)
-                sugg_currency = entry.get("currency", currency)
-                if sugg_currency != currency:
-                    print(f"\n        WARNING: price_suggestions for {release_id}/{condition} "
-                          f"came back in {sugg_currency}, not requested {currency}.")
+                sugg_currency = entry.get("currency")
+                if not sugg_currency:
+                    raise Exception(f"price_suggestions for {release_id} has no currency")
+                suggested_prices.update(convert_prices(
+                    {condition: entry.get("value")}, sugg_currency, currency))
 
     return {
         "for_sale": for_sale,
         "lowest_price": lowest_price,
         "currency": actual_currency,
+        "suggested_currency": currency,
         "suggested_prices": suggested_prices,
     }
 
@@ -248,8 +320,10 @@ def main():
     if args.all:
         found = scan_release_ids()
         print(f"Fetching market data for {len(found)} releases (currency={args.currency})...")
+        previous = load_previous(args.currency)
         result = {}
         stale = []
+        failed = []
 
         for i, (release_id, slugs) in enumerate(sorted(found.items()), 1):
             print(f"  [{i}/{len(found)}] {release_id} ({', '.join(slugs)})...", end=" ")
@@ -257,6 +331,9 @@ def main():
                 data = fetch_release_market_data(release_id, currency=args.currency)
             except Exception as e:
                 print(f"ERROR: {e}")
+                failed.append(release_id)
+                if release_id in previous:
+                    result[release_id] = previous[release_id]
                 continue
 
             if data is None:
@@ -268,16 +345,27 @@ def main():
 
             result[release_id] = {
                 "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "currency": args.currency,
                 **data,
             }
 
-        print(f"\nDone: {len(result)} releases fetched, {len(stale)} stale/not-found")
+        print(f"\nDone: {len(found) - len(failed) - len(stale)} releases fetched, "
+              f"{len(stale)} stale/not-found, {len(failed)} failed")
 
         if stale:
             print("\nStale release links (recommend a manual audit pass, not auto-removal):")
             for s in stale:
                 print(f"  {s['release_id']} <- {', '.join(s['guides'])}")
+
+        problems = []
+        if not result:
+            problems.append("no market data was collected")
+        if len(failed) + len(stale) > MAX_FAILED_SHARE * len(found):
+            problems.append(f"{len(failed)} failed and {len(stale)} not found, out of {len(found)} releases")
+        if count_priced(result) < MIN_PRICED_SHARE * count_priced(previous):
+            problems.append(f"only {count_priced(result)} releases have suggested prices, "
+                            f"down from {count_priced(previous)}")
+        if problems:
+            sys.exit(f"\nERROR: {'; '.join(problems)}. {OUTPUT_FILE} left unchanged.")
 
         if args.dry_run:
             print("\n--dry-run set: not writing market_data.json. Sample output:")
@@ -286,8 +374,10 @@ def main():
                 print(json.dumps({sample_key: result[sample_key]}, indent=2))
             return
 
-        with open(OUTPUT_FILE, "w") as f:
+        tmp_file = OUTPUT_FILE + ".tmp"
+        with open(tmp_file, "w") as f:
             json.dump(result, f, indent=2, sort_keys=True)
+        os.replace(tmp_file, OUTPUT_FILE)
         print(f"\nWritten to {OUTPUT_FILE} — review and commit like any other file.")
         return
 

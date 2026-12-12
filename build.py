@@ -35,6 +35,9 @@ DISPLAYED_MARKET_CONDITIONS = [
 ]
 
 CURRENCY_SYMBOLS = {"USD": "$", "AUD": "A$", "GBP": "£", "EUR": "€"}
+# Market data written before fetch_market_data.py recorded suggested_currency
+# holds suggested prices in AUD, while for_sale/lowest_price are in USD.
+LEGACY_SUGGESTED_CURRENCY = "AUD"
 
 TIER_TABLE_RE = re.compile(
     r'(<div class="table-wrap"><table>\s*<thead>.*?<th>Tier</th>.*?</table></div>)', re.S
@@ -164,6 +167,8 @@ def render_market_cell(release_id, market_data):
         return '<span class="market-pending">market data pending</span>'
 
     symbol = CURRENCY_SYMBOLS.get(entry.get("currency", "USD"), "$")
+    suggested_currency = entry.get("suggested_currency", LEGACY_SUGGESTED_CURRENCY)
+    suggested_symbol = CURRENCY_SYMBOLS.get(suggested_currency, suggested_currency + " ")
     for_sale = entry.get("for_sale") or 0
     lowest_price = entry.get("lowest_price")
     suggested = entry.get("suggested_prices", {})
@@ -184,7 +189,7 @@ def render_market_cell(release_id, market_data):
         price = suggested.get(cond)
         if price and max_price:
             size = 6 + round(4 * (price / max_price))
-            price_label = f"{symbol}{price:,.0f}"
+            price_label = f"{suggested_symbol}{price:,.0f}"
         else:
             size = 6
             price_label = "—"
