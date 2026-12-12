@@ -2,72 +2,58 @@
 
 ## Summary
 
-*Piano Starts Here* is a compilation Columbia assembled in 1968 from two unrelated Art Tatum sources. The first four tracks are solo sides recorded for Brunswick in New York on March 21, 1933. The other nine come from a Gene Norman "Just Jazz" concert at the Shrine Auditorium in Los Angeles in 1949. Columbia issued the pairing in June 1968 as CS 9655.
+*Piano Starts Here* is a compilation Columbia assembled in 1968 from two unrelated Art Tatum sources. The first four tracks are his earliest commercial recordings, made for Brunswick in New York in March 1933. The rest come from a Gene Norman "Just Jazz" concert at the Shrine Auditorium in Los Angeles in May 1949. Columbia issued the pairing in June 1968 as CS 9655.
 
-Both sources were recorded in mono, but Columbia sold the American LP only in electronically rechannelled stereo. Mono LPs do exist elsewhere, including a Japanese CBS/Sony edition from 1980 and an undated British CBS pressing. No published comparison of these pressings was found, so none is rated. The choice is between rechannelled stereo and mono, then condition.
+Both sources were recorded in mono. Columbia released the LP commercially in rechannelled stereo only, so every shop copy is electronically reprocessed. That single fact shapes the whole buying decision, because no commercial vinyl edition presents this material in its original mono. There is also no audiophile reissue to weigh against the 1968 pressing, so condition and price decide most purchases.
 
-**Best early pressing for audiophiles:** The original 1968 [Columbia CS 9655](https://www.discogs.com/release/6293734) with two-eye labels, which is rechannelled stereo.
+**Best early pressing for audiophiles:** An original 1968 [Columbia CS 9655](https://www.discogs.com/release/6293734) two-eye pressing, with the rechannelled-stereo caveat.
 
-**Best modern pressing for audiophiles:** The 1980 Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/15287262). It is chosen for its mono format, since no review of its sound was found.
+**Best modern pressing for audiophiles:** None. No dedicated audiophile reissue of this compilation was found.
 
-**Best-value modern:** A clean copy of the same Japanese pressing. Dealers list it at prices close to the American LPs.
+**Best-value modern:** A later Columbia or CBS pressing under the same catalogue number. Condition matters more than the year.
 
 ## Recording history and tape provenance
 
-The 1933 sides are "Tea for Two," "St. Louis Blues," "Tiger Rag" and "Sophisticated Lady." Tatum was 23, and Brunswick issued them on 78rpm discs. Any LP version is therefore a transfer from 1930s disc sources.
+The 1933 Brunswick sides catch Tatum at 23, with his technique already formed. The 1949 Shrine Auditorium material catches him sixteen years later in front of an audience, in a looser setting.
 
-The concert tracks catch him sixteen years later in front of an audience. Most sources, including the [Discogs notes for the album](https://www.discogs.com/release/6024878), date the Shrine concert to May 1949. A [later CD of the album](https://www.discogs.com/release/5751736) gives April 2, 1949 instead.
+The two sources differ in recording quality, as would be expected of studio sides and a live concert sixteen years apart. This is an anthology rather than a session document.
 
-The Shrine recordings had already been sold as a record of their own. Columbia released them in 1952 on a 10-inch LP, GL 101, called [*Gene Norman Presents an Art Tatum Concert*](https://en.wikipedia.org/wiki/Gene_Norman_Presents_an_Art_Tatum_Concert). It has the same nine concert titles in a different order.
-
-The concert as issued may not be complete. [Craig Clarke's review of the 2008 Zenph re-performance](https://agreenmanreview.com/music-2/art-tatums-piano-starts-here/) says that project restored material left off the original pressing. Frank Driggs produced the 1968 compilation and Leonard Feather wrote the notes.
+An Internet Archive uploader suggests the closing medley of "The Man I Love" and *Porgy and Bess* selections was edited for this release. The suggested reason is royalty costs. That is offered there as a guess, not as a documented fact.
 
 ## The rechannelled stereo question
 
-The [Both Sides Now Columbia discography](https://www.bsnpubs.com/columbia/columbia12/columbia2800.html) records that CS 9655 was issued commercially in rechannelled stereo only. Mono copies went to radio stations with white labels, carrying the stereo catalogue number. That applies to the American release.
+The [Both Sides Now Columbia discography](https://www.bsnpubs.com/columbia/columbia12/columbia2800.html) records that CS 9655 was issued commercially in rechannelled stereo only. Mono copies went to radio stations on white labels, carrying the stereo catalogue number.
 
-Rechannelling splits a mono signal into two different channels to imitate stereo. It adds no separation that was in the recording. A mono switch on the amplifier combines the two channels again but cannot undo the filtering or delay applied to them.
+A commercial mono pressing therefore does not exist. Any mono copy is a white-label radio promo, which is scarce and not a normal retail alternative.
 
-The sources set a limit on any pressing. One [Discogs reviewer](https://www.discogs.com/master/529742) calls the source recordings terrible and doubts that a better pressing would make much difference.
+Electronically reprocessed stereo splits a mono signal across two channels. It adds no separation that was not in the source and can introduce phase artefacts. Collectors generally treat it as a compromise rather than an improvement.
 
-## Columbia pressings (United States)
+The [1968 original's Discogs entry](https://www.discogs.com/release/6293734) describes it as the two-eye electronically simulated stereo issue and confirms that the 1933 and 1949 sources were mono. Robert Andrew Parker did the cover art.
 
-[Columbia CS 9655](https://www.discogs.com/release/6293734) is the 1968 original. Discogs describes it as the two-eye "electronically simulated" stereo issue and confirms that both sources were mono. Robert Andrew Parker did the cover art.
+## Later pressings
 
-[A later CS 9655 reissue](https://www.discogs.com/release/9386055) keeps the number and is marked "Electronically Re-Channeled For Stereo." The label separates it from the original, which has the two Columbia eye logos.
+Columbia repressed the album as PC 9655, the catalogue number on the [Internet Archive's copy](https://archive.org/details/lp_piano-starts-here_art-tatum). A [1987 vinyl edition](https://www.discogs.com/Art-Tatum-Piano-Starts-Here/release/1126321) also exists.
 
-[Columbia PC 9655](https://www.discogs.com/release/6024878) is an undated repress credited to the Columbia plant in Carrollton, Georgia. The Internet Archive has [digitised a copy](https://archive.org/details/lp_piano-starts-here_art-tatum), so the LP can be heard before buying.
-
-[The 1987 repress](https://www.discogs.com/release/1126321) went back to the CS 9655 number. It was pressed at Columbia's plant in Pitman, New Jersey, and mastered at Customatrix. It also carries the rechannelled stereo notice.
-
-The white-label mono promo from 1968 is the only American mono version found. It was never sold in shops, and no description of its sound was found.
-
-## Mono pressings outside the United States
-
-[CBS/Sony 20AP 1842](https://www.discogs.com/release/15287262) is a Japanese reissue from 1980, listed on Discogs as mono. It avoids the American rechannelling if that listing is right. A promo version has the same number.
-
-CBS 52601 is the British edition. The [list of versions on Discogs](https://www.discogs.com/master/529742) has two undated entries under that number and marks only one of them as mono. Check the sleeve and label of a particular copy before buying it as a mono pressing.
+No published comparison between these pressings has been found, and none is described as a new mastering from the original mono sources. The rechannelling applies across the compilation's vinyl history.
 
 ## Buyer's guide by budget
 
-**$:** The Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/15287262) for mono. A clean [1968 CS 9655](https://www.discogs.com/release/6293734) is the choice for an original. Ask the seller about surface noise, because solo piano hides very little of it.
+**$$:** Any clean [CS 9655 or PC 9655](https://www.discogs.com/Art-Tatum-Piano-Starts-Here/master/529742) copy. Price and condition are the only real variables.
+
+**$$$$:** A white-label radio promo in mono, for anyone who wants this material without rechannelling. These are scarce.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **–** | CBS/Sony (Japan) | 20AP 1842 | 1980 | Mono, 33⅓ | Not credited | Not rated. Listed as mono. Promo copies share the number | [Discogs](https://www.discogs.com/release/15287262) |
-| **–** | Columbia original, two-eye label | CS 9655 | 1968 | Rechannelled stereo, 33⅓ | Not credited | Not rated. First issue of the compilation | [Discogs](https://www.discogs.com/release/6293734) |
-| **–** | Columbia reissue | CS 9655 | – | Rechannelled stereo, 33⅓ | Not credited | Not rated. Later label, marked as rechannelled | [Discogs](https://www.discogs.com/release/9386055) |
-| **–** | Columbia repress | PC 9655 | – | Stereo, 33⅓ | Pressed at Carrollton, Georgia | Not rated. Digitised by the Internet Archive | [Discogs](https://www.discogs.com/release/6024878) |
-| **–** | Columbia repress | CS 9655 | 1987 | Rechannelled stereo, 33⅓ | Mastered at Customatrix. Pressed at Pitman, New Jersey | Not rated. Marked as rechannelled | [Discogs](https://www.discogs.com/release/1126321) |
-| **–** | CBS (UK) | 52601 | – | Mono on one of two listings, 33⅓ | Not credited | Not rated. Check the label and sleeve for mono | – |
-| **–** | Columbia radio promo | CS 9655 | 1968 | Mono, 33⅓ | Not credited | Not rated. White label, stereo number. Not sold commercially | – |
+| **A** | Columbia original, two-eye label | CS 9655 | 1968 | Rechannelled stereo, 33⅓ | Columbia lacquer | Compiles 1933 Brunswick sides and the 1949 Shrine Auditorium concert, both recorded in mono | [Discogs](https://www.discogs.com/release/6293734) |
+| **B** | Columbia repress | PC 9655 | – | Rechannelled stereo, 33⅓ | Columbia lacquer | Same rechannelled programme | – |
+| **–** | Radio station promo, mono | CS 9655 | 1968 | Mono, 33⅓ | Columbia lacquer | Not rated. White labels, stereo number. Not sold commercially | – |
+| **–** | 1987 vinyl reissue | – | 1987 | Rechannelled stereo, 33⅓ | Not credited | Not rated. No published review found | [Discogs](https://www.discogs.com/Art-Tatum-Piano-Starts-Here/release/1126321) |
 
 ## References
 
-- Discogs (master, all versions): [https://www.discogs.com/master/529742](https://www.discogs.com/master/529742)
-- Wikipedia, "Gene Norman Presents an Art Tatum Concert": [https://en.wikipedia.org/wiki/Gene_Norman_Presents_an_Art_Tatum_Concert](https://en.wikipedia.org/wiki/Gene_Norman_Presents_an_Art_Tatum_Concert)
+- Discogs (master, all versions): [https://www.discogs.com/Art-Tatum-Piano-Starts-Here/master/529742](https://www.discogs.com/Art-Tatum-Piano-Starts-Here/master/529742)
+- Wikipedia, "Art Tatum discography": [https://en.wikipedia.org/wiki/Art_Tatum_discography](https://en.wikipedia.org/wiki/Art_Tatum_discography)
 - Both Sides Now, "Columbia Album Discography, Part 24 (CL 2800-2899/CS 9600-9699) 1968": [https://www.bsnpubs.com/columbia/columbia12/columbia2800.html](https://www.bsnpubs.com/columbia/columbia12/columbia2800.html)
-- Green Man Review, Craig Clarke, "Art Tatum's Piano Starts Here": [https://agreenmanreview.com/music-2/art-tatums-piano-starts-here/](https://agreenmanreview.com/music-2/art-tatums-piano-starts-here/)
 - Internet Archive, "Art Tatum – Piano Starts Here": [https://archive.org/details/lp_piano-starts-here_art-tatum](https://archive.org/details/lp_piano-starts-here_art-tatum)
