@@ -162,23 +162,53 @@ def describe(release):
     return f"{release.get('year') or 'no year'}, {release.get('country') or 'no country'}, {labels}, {formats}"
 
 
+def notes(release):
+    """Who pressed and mastered a release, plus its notes, on one line."""
+    credits = [f"{c.get('entity_type_name', '')} {c.get('name', '')}" for c in release.get("companies", [])
+               if re.search(r"press|master|lacquer", c.get("entity_type_name", ""), re.I)]
+    credits += [f"{a.get('role', '')} {a.get('name', '')}" for a in release.get("extraartists", [])
+                if re.search(r"master|lacquer", a.get("role", ""), re.I)]
+    return " ".join("; ".join(dict.fromkeys(credits + [release.get("notes") or ""])).split())[:500]
+
+
+def search(album, **query):
+    """Vinyl releases of an album on Discogs."""
+    results = discogs.discogs_get("/database/search", {
+        "type": "release", "release_title": album["title"].split(":")[0],
+        "format": "Vinyl", "per_page": 100, **query})
+    time.sleep(discogs.REQUEST_DELAY)
+    return (results or {}).get("results", [])
+
+
 def suggest(album, row):
-    """Discogs vinyl releases of this album with the table's catalogue number,
-    those from the table's years first."""
-    found = {}
+    """Releases of this album that could be the one in a table row. Those with
+    the table's catalogue number and years come first, then, if there are none,
+    those with only the years. The closest few include their notes."""
     years = year_range(row["year"]) or (0, 9999)
+    in_years = lambda item: years[0] <= int(item.get("year") or 0) <= years[1]
+    found = {}
     for number in re.split(r"[/,()]| or ", row["cat"]):
-        if not re.search(r"\d{2}", number):
-            continue
-        results = discogs.discogs_get("/database/search", {
-            "type": "release", "release_title": album["title"].split(":")[0],
-            "catno": number.strip(), "format": "Vinyl", "per_page": 50})
-        time.sleep(discogs.REQUEST_DELAY)
-        for item in (results or {}).get("results", []):
-            year = int(item.get("year") or 0)
-            found[item["id"]] = (not years[0] <= year <= years[1], f"{item['id']}: {item.get('year', 'no year')}, {item.get('country', '')}, "
-                                 f"{item.get('catno', '')}, {', '.join(item.get('format', []))}")
-    return [text for _, text in sorted(found.values(), key=lambda f: f[0])][:10]
+        if re.search(r"\d{2}", number):
+            found.update({item["id"]: item for item in search(album, catno=number.strip())})
+    close = [item for item in found.values() if in_years(item)]
+    others = [item for item in found.values() if not in_years(item)]
+    if not close:
+        for page in (1, 2, 3):
+            results = search(album, artist=album["artist"], page=page)
+            close += [item for item in results if in_years(item)]
+            if len(results) < 100:
+                break
+
+    lines = []
+    for n, item in enumerate((close + others)[:14]):
+        lines.append(f"{item['id']}: {item.get('year', 'no year')}, {item.get('country', '')}, "
+                     f"{item.get('catno', '')}, {', '.join(item.get('format', []))}")
+        if n < 6 and item in close:
+            release = discogs.discogs_get(f"/releases/{item['id']}")
+            time.sleep(discogs.REQUEST_DELAY)
+            if release:
+                lines[-1] = f"{item['id']}: {describe(release)} | {notes(release)}"
+    return lines
 
 
 def explain(links, releases, errors, warnings):
@@ -193,7 +223,7 @@ def explain(links, releases, errors, warnings):
                 continue
             lines.append(f"- **{link['album']['slug']} line {row['line']}** ({row['cat']}, {row['year']})")
             if release:
-                lines.append(f"  - {link['id']} is {describe(release)}")
+                lines.append(f"  - {link['id']} is {describe(release)} | {notes(release)}")
             try:
                 lines += [f"  - option {s}" for s in suggest(link["album"], row)]
             except Exception as e:
