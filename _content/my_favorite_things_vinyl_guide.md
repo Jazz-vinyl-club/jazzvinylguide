@@ -116,7 +116,7 @@ With only 300 copies and ERC's customary audiophile-grade process, this is a col
 
 **1975 Monarch pressing (stereo):** One Discogs community member who compared the ORG 45 and AP 45 concluded they prefer the 1975 Monarch pressing above both: "the high-pitched instruments and piano sound much fresher." This is a minority but noteworthy view; the vintage lacquer character of mid-1970s Atlantic reissues occasionally earns passionate defenders.
 
-**Japanese pressings:** Atlantic Japan/Victor Japan pressings from the late 1970s–early 1980s (P-6030A, P-7505A series) carry the standard praise for Japanese vinyl quality – dead-quiet surfaces, faithful reproduction. One Discogs reviewer: "Such a clean sounding pressing on my good sound system. Love the sound stage." Typically found with obi strip.
+**Japanese pressings:** Warner-Pioneer pressings from the 1970s (P-6030A from 1971, P-7505A from 1976) carry the standard praise for Japanese vinyl quality – dead-quiet surfaces, faithful reproduction. One [owner of the 1976 pressing](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things): "Such a clean sounding pressing on my good sound system. Love the sound stage." Typically found with obi strip.
 
 **Back-catalogue 33rpm Rhino (late 1990s–2000s):** Standard-weight, variable quality. The Tom Port/Better Records community occasionally finds standout copies but overall these are not recommended over the 2010 Grundman 180g.
 
@@ -183,8 +183,8 @@ The 2022 Kevin Gray 60th Anniversary 2LP gives most listeners their best practic
 | **B** | Original mono white-fan, with ® | A-1361 | 1961 | Mono, 33⅓ | Second mono pressing | Very close to first | [Discogs](https://www.discogs.com/release/4632226-John-Coltrane-My-Favorite-Things) |
 | **B** | Rhino/Grundman 180g 33rpm | SD-1361 | 2010 | Stereo, 33⅓, 180g | Original tapes → Bernie Grundman, AAA, Optimal | Better packaged than ORG; same mastering | [Discogs](https://www.discogs.com/release/3897169-John-Coltrane-My-Favorite-Things) |
 | **C** | Original stereo SD-1361 white-fan | SD-1361 | 1961 | Stereo, 33⅓ | 1961 Atlantic lacquer | Hard-panned; vintage character | [Discogs](https://www.discogs.com/release/4186775-John-Coltrane-My-Favorite-Things) |
-| **C** | Japanese Warner-Pioneer P-7505A | P-7505A | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | "Sounds like it was recorded yesterday" | [Discogs](https://www.discogs.com/release/4055226-John-Coltrane-My-Favorite-Things) |
-| **C** | Japanese Warner-Pioneer P-6030A | P-6030A | 1972 | Stereo, 33⅓ | Licensed Japanese pressing | Earlier pressing; ¥1,800 obi; "phenomenal pressing" | [Discogs](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things) |
+| **C** | Japanese Warner-Pioneer P-7505A | P-7505A | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | "Such a clean sounding pressing" | [Discogs](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things) |
+| **C** | Japanese Warner-Pioneer P-6030A | P-6030A | 1971 | Stereo, 33⅓ | Licensed Japanese pressing | Earlier pressing; ¥1,800 obi; "phenomenal pressing" | [Discogs](https://www.discogs.com/release/16879950-John-Coltrane-My-Favorite-Things) |
 | **C** | Black-fan mono or stereo variants | A-1361 / SD-1361 | 1962–66 | Mono or stereo, 33⅓ | Later Atlantic lacquers | Still decent; often oversold as "originals" | [Discogs](https://www.discogs.com/release/8509196-John-Coltrane-My-Favorite-Things) |
 | **D** | 1970s orange/green Atlantic represses | SD-1361 | 1970s | Stereo, 33⅓ | Oil-crisis vinyl; late lacquers | Budget listening only | [Discogs](https://www.discogs.com/release/410609-John-Coltrane-My-Favorite-Things) |
 | **F** | EU grey-market (DOL, Waxtime, etc.) | Various | 2010s+ | Various | CD/digital rip | Not licensed; no tape access | – |

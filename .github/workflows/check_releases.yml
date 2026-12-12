@@ -1,0 +1,43 @@
+name: Check Discogs links
+
+# Compares every linked Discogs release with the guide that uses it. It only
+# reads, so a failure means a link needs fixing, not that the site is broken.
+
+on:
+  schedule:
+    # Every Wednesday, away from Monday's price update, which shares the
+    # same Discogs request limit.
+    - cron: "0 3 * * 3"
+  workflow_dispatch: {}
+  pull_request:
+    paths:
+      - "_content/**"
+      - "scripts/check_releases.py"
+      - ".github/workflows/check_releases.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-releases-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check-releases:
+    # Pull requests from forks can't read the Discogs token.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check releases
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+        run: python3 scripts/check_releases.py
