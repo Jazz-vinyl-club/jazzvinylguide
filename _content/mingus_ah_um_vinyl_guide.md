@@ -57,7 +57,7 @@ Columbia's "Six Eye" label (named for the six circles arranged symmetrically aro
 - NM stereo CS 8171 Six Eye with deep groove sits a step above the standard mono, reflecting its own collector demand
 - Non-deep-groove stereo CS 8171, still Six Eye era, is more affordable than either deep-groove variant
 
-**UK Philips pressing:** The UK first press appeared on Philips (cat. BBL 7340 mono / SBBL 507 stereo). [LJC](https://londonjazzcollector.wordpress.com/2013/02/12/charles-mingus-ah-um-1959-columbia-six-eye/)'s assessment: "When you put on the Philips, it's all a bit tame and withholding, dull and worthy... Stick on the Six Eye and suddenly the room explodes." The UK pressing is significantly inferior to the US original and is not recommended as a collector target for sonic reasons.
+**UK Philips pressing:** The UK first press appeared on Philips in mono as [BBL 7352](https://www.discogs.com/release/11760749-Charles-Mingus-Mingus-Ah-Um) in 1960. [LJC](https://londonjazzcollector.wordpress.com/2013/02/12/charles-mingus-ah-um-1959-columbia-six-eye/)'s assessment: "When you put on the Philips, it's all a bit tame and withholding, dull and worthy... Stick on the Six Eye and suddenly the room explodes." The UK pressing is significantly inferior to the US original and is not recommended as a collector target for sonic reasons.
 
 ---
 
