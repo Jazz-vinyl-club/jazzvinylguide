@@ -219,7 +219,8 @@ def explain(links, releases, errors, warnings):
         release = releases.get(link["id"])
         for row in link["rows"]:
             if f"line {row['line']}, release {link['id']}:" not in flagged and not any(
-                    f"line {link['line']}, release {link['id']}:" in e for e in errors):
+                    f"line {link['line']}, release {link['id']}:" in e
+                    for e in errors + [w for w in warnings if w.endswith("is a test pressing")]):
                 continue
             lines.append(f"- **{link['album']['slug']} line {row['line']}** ({row['cat']}, {row['year']})")
             if release:
