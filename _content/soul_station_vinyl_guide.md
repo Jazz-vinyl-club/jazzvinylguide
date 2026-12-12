@@ -31,7 +31,7 @@ Van Gelder's 1960 stereo recording is hard-panned by the conventions of the era:
 
 ## Mono vs. stereo
 
-Both the mono (BLP 4031) and stereo (BST 84031) are native Van Gelder recordings from separate tape chains at the same session. The mono is the preferred listening format for many collectors: Mobley's tenor has more midrange weight and the ensemble integrates more naturally without hard panning. The stereo has superior instrument separation – Kelly's piano and Blakey's kit are clearly placed – which some listeners prefer. All modern reissues are stereo. For most buyers stereo is the practical choice; the mono is the purist's recommendation.
+Both the mono (BLP 4031) and stereo (BST 84031) are native Van Gelder recordings from separate tape chains at the same session. The mono is the preferred listening format for many collectors: Mobley's tenor has more midrange weight and the ensemble integrates more naturally without hard panning. The stereo has superior instrument separation – Kelly's piano and Blakey's kit are clearly placed – which some listeners prefer. Most modern reissues are stereo. For most buyers stereo is the practical choice; the mono is the purist's recommendation.
 
 ---
 
@@ -84,9 +84,9 @@ The 33rpm editions are more accessible than the OOP 45rpm.
 
 Hard panning is noted by LJC: "The horn is hard-panned left and drums hard-panned right... the piano and bass in the middle make the hard-panning less distracting than some other stereo sessions." [Discogs r18097726](https://www.discogs.com/release/18097726-Hank-Mobley-Soul-Station)
 
-### Blue Note 75th Anniversary / Classic Records Quiex SV-P (2014) – an overlooked AAA option
+### Classic Records Quiex SV-P mono (2004) – an overlooked alternative
 
-**Cat. BN-LP 4031** | Format: 200g LP, 33⅓, stereo, Quiex SV-P Super Vinyl. **Remastered by Bernie Grundman.** Issued as part of Blue Note's 75th Anniversary vinyl reissue campaign, spearheaded by current label president Don Was, alongside other titles like Donald Byrd's *Chant*, Dexter Gordon's *Clubhouse*, and Lee Morgan's *The Rajah*. A genuine AAA alternative from a different mastering engineer than the Kevin Gray-dominated reissue lineage for this title, but with far less documented owner discussion than the Music Matters or Classic Vinyl pressings – worth trying if you specifically want to hear Grundman's take on this session. [Discogs](https://www.discogs.com/release/2617240-Hank-Mobley-Soul-Station)
+**Cat. BN 4031-MONO-200G** | Format: 200g LP, 33⅓, mono, Quiex SV-P Super Vinyl. **Mastered and cut by Bernie Grundman.** It comes from a different mastering engineer than the Kevin Gray cuts that dominate this title's reissues. It has far less documented owner discussion than the Music Matters or Classic Vinyl pressings. [Discogs](https://www.discogs.com/release/2617240-Hank-Mobley-Soul-Station)
 
 ### Japanese Toshiba pressing – the vintage alternative
 
@@ -112,7 +112,7 @@ The Japanese Toshiba-EMI pressing of *Soul Station* is consistently praised on D
 
 **$ (Budget):** The [**Blue Note Classic Vinyl BST 84031 (2021)**](https://www.discogs.com/release/18097726-Hank-Mobley-Soul-Station) – Kevin Gray, Optimal, 180g. Buy from a seller with returns given early-run QC issues; later copies are clean.
 
-**$$$ (Mid-range):** A [**Japanese Toshiba pressing**](https://www.discogs.com/release/10488968-Hank-Mobley-Soul-Station) with obi – "incredible" sound, dead-quiet, warm midrange.
+**$$$ (Mid-range):** A [**Japanese Toshiba pressing**](https://www.discogs.com/release/11707181-Hank-Mobley-Soul-Station) with obi – "incredible" sound, dead-quiet, warm midrange.
 
 **$$$ (Mid-range):** The [**Music Matters SRX 33rpm (2014 or 2020)**](https://www.discogs.com/release/14870997-Hank-Mobley-Soul-Station) – same Kevin Gray/Hoffman mastering as the 45rpm; more accessible secondary price.
 
@@ -131,10 +131,10 @@ The Japanese Toshiba-EMI pressing of *Soul Station* is consistently praised on D
 | **A** | Original BST 84031 stereo, NY USA label | BST 84031 | 1960 | Stereo, 33⅓ | RVG / Plastylite; native stereo | Hard-panned; VAN GELDER + ear required | – |
 | **B** | Music Matters SRX 33rpm (2020) | MMBST-84031 | 2020 | Stereo, 33⅓, 180g SRX | Orig stereo tape → Gray & Hoffman, AcousTech, SRX vinyl | Ultra-low-noise SRX compound | [Discogs](https://www.discogs.com/release/14870997-Hank-Mobley-Soul-Station) |
 | **B** | Music Matters 33rpm original (2014) | MMBST-84031 | 2014 | Stereo, 33⅓, 180g | Orig stereo tape → Gray & Hoffman, AcousTech, RTI | Same mastering as 45rpm | [Discogs](https://www.discogs.com/release/5504247-Hank-Mobley-Soul-Station) |
-| **B** | Blue Note 75th Anniversary / Classic Records Quiex SV-P | BN-LP 4031 | 2014 | Stereo, 33⅓, 200g | Orig tape → Bernie Grundman, Quiex SV-P | AAA alternative mastering lineage; less documented than MM/Classic Vinyl | [Discogs](https://www.discogs.com/release/2617240-Hank-Mobley-Soul-Station) |
-| **B** | Japanese Toshiba pressing | Various | 1970s–80s | Stereo, 33⅓ | Licensed Japanese pressing | "Incredible" sound; warm midrange | [Discogs](https://www.discogs.com/release/10488968-Hank-Mobley-Soul-Station) |
+| **B** | Classic Records Quiex SV-P mono | BN 4031-MONO-200G | 2004 | Mono, 33⅓, 200g | Bernie Grundman, Quiex SV-P | Alternative mastering lineage; less documented than MM/Classic Vinyl | [Discogs](https://www.discogs.com/release/2617240-Hank-Mobley-Soul-Station) |
+| **B** | Japanese Toshiba pressing | Various | 1970s–80s | Stereo, 33⅓ | Licensed Japanese pressing | "Incredible" sound; warm midrange | [Discogs](https://www.discogs.com/release/11707181-Hank-Mobley-Soul-Station) |
 | **C** | Blue Note Classic Vinyl 180g | BST 84031 | 2021 | Stereo, 33⅓, 180g | Orig tape → Kevin Gray, Cohearent, Optimal | Early-run QC issues; buy with returns | [Discogs](https://www.discogs.com/release/18097726-Hank-Mobley-Soul-Station) |
-| **C** | Liberty East Coast pressing (VG-stamped) | BST 84031 | 1966–71 | Stereo, 33⅓ | RVG East Coast metal | Inspect for VG stamp; avoid West Coast | [Discogs](https://www.discogs.com/release/1038695-Hank-Mobley-Soul-Station) |
+| **C** | Liberty East Coast pressing (VG-stamped) | BST 84031 | 1966–71 | Stereo, 33⅓ | RVG East Coast metal | Inspect for VG stamp; avoid West Coast | – |
 | **D** | Liberty West Coast pressing (no VG stamp) | BST 84031 | 1966–71 | Stereo, 33⅓ | Research Craft from copy tape | Tape generation loss; avoid | – |
 | **F** | Generic EU reissues (DOL, Waxtime, etc.) | Various | 2000s+ | Various | Digital, unlicensed | Avoid; typically under $20 | – |
 | **F** | Capitol/EMI UK "audiophile pressing" | Various | 1997 | Stereo, 33⅓, 180g | Likely digital delay line despite "AAA" marketing | Low gain, compressed; avoid despite audiophile branding | – |
@@ -145,4 +145,4 @@ The Japanese Toshiba-EMI pressing of *Soul Station* is consistently praised on D
 - Blue Note official site, "Next Stop: Hank Mobley's Soul Station": [https://www.bluenote.com/spotlight/next-stop-hank-mobleys-soul-station/](https://www.bluenote.com/spotlight/next-stop-hank-mobleys-soul-station/)
 - LondonJazzCollector, "Hank Mobley: Soul Station (1960) Blue Note Vinyl Classics (2021)": [https://londonjazzcollector.wordpress.com/2021/04/30/hank-mobley-soul-station-1960-blue-note-vinyl-classics-2021/](https://londonjazzcollector.wordpress.com/2021/04/30/hank-mobley-soul-station-1960-blue-note-vinyl-classics-2021/)
 - Blue Note store, product page for the Classic Vinyl Series LP: [https://store.bluenote.com/products/hank-mobley-soul-station-lp-blue-note-classic-vinyl-edition](https://store.bluenote.com/products/hank-mobley-soul-station-lp-blue-note-classic-vinyl-edition)
-- Discogs release and community listings for all pressings referenced in the tier table above (original BLP 4031/BST 84031, Music Matters MMBST-84031 45rpm and 33rpm/SRX, Blue Note 75th Anniversary/Classic Records, Blue Note Classic Vinyl, Japanese Toshiba, Liberty East and West Coast pressings, Capitol/EMI UK 1997)
+- Discogs release and community listings for all pressings referenced in the tier table above (original BLP 4031/BST 84031, Music Matters MMBST-84031 45rpm and 33rpm/SRX, Classic Records, Blue Note Classic Vinyl, Japanese Toshiba, Liberty East and West Coast pressings, Capitol/EMI UK 1997)

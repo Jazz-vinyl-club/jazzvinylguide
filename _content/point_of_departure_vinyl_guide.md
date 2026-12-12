@@ -8,7 +8,7 @@ The reissue landscape here is unusually clean for a Blue Note title of this stat
 
 **Best early pressing for audiophiles:** An [original BST 84167 stereo pressing](https://www.discogs.com/release/4393383-Andrew-Hill-Point-Of-Departure) on New York USA labels, with the Van Gelder stamp.
 
-**Best modern pressing for audiophiles:** The [Music Matters 45rpm 2LP](https://www.discogs.com/release/2530637-Andrew-Hill-Point-Of-Departure) (2015), mastered by Kevin Gray at AcousTech.
+**Best modern pressing for audiophiles:** The [Music Matters 45rpm 2LP](https://www.discogs.com/release/2530637-Andrew-Hill-Point-Of-Departure) (2010), mastered by Kevin Gray at AcousTech.
 
 **Best-value modern:** The [Blue Note Classic Vinyl edition](https://www.discogs.com/release/25191424-Andrew-Hill-Point-Of-Departure) (2022), mastered by Kevin Gray at Cohearent Audio.
 
@@ -50,7 +50,7 @@ Near-mint originals of either are collectible, and stereo generally commands a m
 
 [Later pressings](https://www.discogs.com/release/5478479-Andrew-Hill-Point-Of-Departure) on Liberty and United Artists labels retain the Van Gelder stamp and are cut from the same metalwork. Collectors regard them as close to the originals in sound, at a fraction of the price.
 
-## Music Matters 45rpm (2015)
+## Music Matters 45rpm (2010)
 
 The [45rpm edition](https://www.discogs.com/release/2530637-Andrew-Hill-Point-Of-Departure), catalogue MMBST-84167, is a 2×180g gatefold set limited to 2,500 copies. Kevin Gray mastered it at AcousTech from the original master tapes. It is out of print.
 
@@ -94,7 +94,7 @@ Various 1970s and 1980s European reissues and budget compilation-series pressing
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | Music Matters 45rpm 2LP | MMBST-84167 | 2015 | Stereo, 45rpm, 2×180g | Kevin Gray, AcousTech, from the original tapes | 2,500 copies, out of print. Wide stereo separation especially vivid | [Discogs](https://www.discogs.com/release/2530637-Andrew-Hill-Point-Of-Departure) |
+| **S** | Music Matters 45rpm 2LP | MMBST-84167 | 2010 | Stereo, 45rpm, 2×180g | Kevin Gray, AcousTech, from the original tapes | 2,500 copies, out of print. Wide stereo separation especially vivid | [Discogs](https://www.discogs.com/release/2530637-Andrew-Hill-Point-Of-Departure) |
 | **A** | Music Matters 33rpm | 33BST-4167 | 2014 | Stereo, 33⅓, 180g | Kevin Gray, Cohearent Audio. Pressed at RTI | A distinct cut, not a slower 45rpm lacquer. Out of print | – |
 | **A** | Blue Note original, stereo | BST 84167 | 1965 | Stereo, 33⅓ | Rudy Van Gelder | New York USA labels, RVG stamp. Genuine stereo | [Discogs](https://www.discogs.com/release/4393383-Andrew-Hill-Point-Of-Departure) |
 | **A** | Blue Note original, mono | BLP 4167 | 1965 | Mono, 33⅓ | Rudy Van Gelder | New York USA labels, RVG stamp. Possible alternate "Refuge" take | [Discogs](https://www.discogs.com/release/2108087-Andrew-Hill-Point-Of-Departure) |

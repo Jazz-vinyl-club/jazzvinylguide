@@ -34,7 +34,7 @@ Chasing a specific first-pressing variant means checking the dead wax and label 
 
 ## Verve Acoustic Sounds Series (2023)
 
-The [Acoustic Sounds edition](https://www.discogs.com/release/26604263-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), catalogue IMP-228, is a 180g LP in a tip-on gatefold with a rice-paper-lined inner sleeve. Ryan K. Smith mastered it at Sterling Sound from the original analog tapes, and it was pressed at Quality Record Pressings.
+The [Acoustic Sounds edition](https://www.discogs.com/release/26604263-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), catalogue B0036675-01, is a 180g LP in a tip-on gatefold with a rice-paper-lined inner sleeve. Ryan K. Smith mastered it at Sterling Sound from the original analog tapes, and it was pressed at Quality Record Pressings.
 
 Owner reception is unusually strong. Several rank it among the best in the whole series. One who replaced an older reissue describes moving from notable hissing to a pristine copy. A minority find the mastering brighter than digital references.
 
@@ -42,7 +42,7 @@ Owner reception is unusually strong. Several rank it among the best in the whole
 
 ## Other reissues
 
-The [1997 reissue](https://www.discogs.com/release/424029-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), also catalogued IMP-228, came out alongside the CD remaster produced by Michael Cuscuna. Its source is Erik Labson's 20-bit digital remaster, not a fresh analog cut.
+The [1997 reissue](https://www.discogs.com/release/6182259-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), catalogued IMP-228, came out alongside the CD remaster produced by Michael Cuscuna. Its source is Erik Labson's 20-bit digital remaster, not a fresh analog cut.
 
 At least three plant variants circulate under that number, distinguished by runout markings. They carry a "Capitol" stamp, "GEO" or "WG/NRP". Owner reports treat them as broadly comparable to each other.
 
@@ -60,7 +60,7 @@ Some CD editions carry an abridged edit of "Something About John Coltrane," runn
 
 **$$:** The [Verve Acoustic Sounds Series edition](https://www.discogs.com/release/26604263-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), close to definitive by most owner accounts.
 
-**$$$:** The [1997 reissue](https://www.discogs.com/release/424029-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) or a [Vinyl Me, Please copy](https://www.discogs.com/release/10859534-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), the latter for packaging rather than a documented mastering.
+**$$$:** The [1997 reissue](https://www.discogs.com/release/6182259-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) or a [Vinyl Me, Please copy](https://www.discogs.com/release/10859534-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), the latter for packaging rather than a documented mastering.
 
 **$$$$:** A clean original [Impulse! AS-9203](https://www.discogs.com/release/549847-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda), priced on condition.
 
@@ -68,10 +68,10 @@ Some CD editions carry an abridged edit of "Something About John Coltrane," runn
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | Verve Acoustic Sounds Series | IMP-228 | 2023 | Stereo, 33⅓, 180g | Ryan K. Smith, Sterling Sound, from the original analog tapes. Pressed at QRP | Tip-on gatefold, rice-paper inner. Ranked among the best in the series by several owners | [Discogs](https://www.discogs.com/release/26604263-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) |
+| **S** | Verve Acoustic Sounds Series | B0036675-01 | 2023 | Stereo, 33⅓, 180g | Ryan K. Smith, Sterling Sound, from the original analog tapes. Pressed at QRP | Tip-on gatefold, rice-paper inner. Ranked among the best in the series by several owners | [Discogs](https://www.discogs.com/release/26604263-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) |
 | **A** | Impulse! original | AS-9203 | 1971 | Stereo, 33⅓ | Original 1971 mastering | First pressing. Label and rim-text variants across the run | [Discogs](https://www.discogs.com/release/549847-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) |
 | **B** | Vinyl Me, Please edition | – | 2017 | Stereo, 33⅓, 180g | Not credited | Club exclusive, out of print. Gatefold tip-on, foil-stamped back | [Discogs](https://www.discogs.com/release/10859534-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) |
-| **C** | Impulse! reissue | IMP-228 | 1997 | Stereo, 33⅓ | Erik Labson 20-bit digital remaster | Three plant variants, marked "Capitol", "GEO" and "WG/NRP" in the runouts | [Discogs](https://www.discogs.com/release/424029-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) |
+| **C** | Impulse! reissue | IMP-228 | 1997 | Stereo, 33⅓ | Erik Labson 20-bit digital remaster | Three plant variants, marked "Capitol", "GEO" and "WG/NRP" in the runouts | [Discogs](https://www.discogs.com/release/6182259-Alice-Coltrane-Featuring-Pharoah-Sanders-Journey-In-Satchidananda) |
 | **–** | Impulse! 7" promotional single | 91170 | 1971 | Stereo, 45rpm, 7" | Not credited | Not rated. Title track split across two sides for radio | – |
 
 ## References

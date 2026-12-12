@@ -68,7 +68,7 @@ This is a different listening experience from the mono original rather than an u
 
 ## Pressings to avoid
 
-[Columbia CS 9821](https://www.discogs.com/release/9333998-Erroll-Garner-Concert-By-The-Sea) from 1969 is an electronically rechannelled fake-stereo pressing of the mono original, and not a sound-quality upgrade.
+[Columbia CS 9821](https://www.discogs.com/release/3326316-Erroll-Garner-Concert-By-The-Sea) from 1969 is an electronically rechannelled fake-stereo pressing of the mono original, and not a sound-quality upgrade.
 
 The [same collector comparison](https://raggywaltz.com/2017/04/05/concert-by-the-sea-erroll-garner/) found a copy of it noticeably sped up against the mono original, a second fault beyond the rechannelling. Its runouts end 4B and 4D, a later-generation stamper.
 
@@ -87,7 +87,7 @@ No bootleg is widely documented. Glaser's securing the master tape from Thornbur
 | **B** | Columbia original, six-eye | CL 883 | 1955 | Mono, 33⅓ | Original single-microphone radio recording | Attainable given the large runs. Earliest stampers show 1A and 1C runout suffixes | [Discogs](https://www.discogs.com/release/636663-Erroll-Garner-Concert-By-The-Sea) |
 | **B** | The Complete Concert by the Sea | 8875139881 | 2015 | Processed stereo, 33⅓, 2×180g | Rediscovered tape, Plangent Process remaster | Expanded programme. More detailed piano, less bass and drums per one review | [Discogs](https://www.discogs.com/release/7848894-Erroll-Garner-The-Complete-Concert-By-The-Sea) |
 | **C** | Columbia later label variants | CL 883 | 1960s–70s | Mono, 33⅓ | Same metalwork lineage | Budget option | – |
-| **F** | Columbia rechannelled stereo | CS 9821 | 1969 | Rechannelled stereo, 33⅓ | Reprocessed from the mono original | Not a stereo recording. One copy also noticeably sped up | [Discogs](https://www.discogs.com/release/9333998-Erroll-Garner-Concert-By-The-Sea) |
+| **F** | Columbia rechannelled stereo | CS 9821 | 1969 | Rechannelled stereo, 33⅓ | Reprocessed from the mono original | Not a stereo recording. One copy also noticeably sped up | [Discogs](https://www.discogs.com/release/3326316-Erroll-Garner-Concert-By-The-Sea) |
 | **–** | Philips 7" EP (UK) | BBE 12184 | 1958 | Mono, 45rpm, 7" | Not credited | Not rated, not an album pressing. Three tracks | – |
 
 ## References

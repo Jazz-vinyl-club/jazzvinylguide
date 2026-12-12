@@ -36,13 +36,13 @@ From 1976, remaining stock carries a small distributor sticker reading "2301 022
 
 ## US pressing (1975)
 
-[ECM-1-1022](https://www.discogs.com/release/1141070-Chick-Corea-Return-To-Forever) was manufactured and distributed by Polydor Incorporated and pressed at the Columbia plant in Pitman, New Jersey. A "CP" etching in the runouts identifies it.
+[ECM 1022](https://www.discogs.com/release/1141070-Chick-Corea-Return-To-Forever) was manufactured and distributed by Polydor Incorporated and pressed at the Columbia plant in Pitman, New Jersey. A "CP" etching in the runouts identifies it.
 
 Owner reports divide. Some describe a spacious pressing with air and separation, while others report noticeable pre-echo in quiet passages. That is a different fault from the German pressing's noise, and it is not universal either.
 
 ## Japanese pressings
 
-[Polydor K.K. MP-2273](https://www.discogs.com/release/2499163-Chick-Corea-Return-To-Forever) (1972) was licensed via Hara Music and comes with obi and Japanese liner notes.
+[Polydor K.K. MP-2273](https://www.discogs.com/release/17499754-Chick-Corea-Return-To-Forever) (1972) was licensed via Hara Music and comes with obi and Japanese liner notes.
 
 Reception is more divided than a glance at the reviews suggests. Some owners rate it ahead of every other country's pressing for natural tone, dead-quiet surfaces and clarity.
 
@@ -66,15 +66,15 @@ Noise and pre-echo reports affect both the German and US originals. Clear photos
 
 **$:** A clean [US 1975 pressing](https://www.discogs.com/release/1141070-Chick-Corea-Return-To-Forever), checked against the pre-echo reports.
 
-**$$:** The [Japanese Polydor pressing](https://www.discogs.com/release/2499163-Chick-Corea-Return-To-Forever) with obi, where owner reception splits, or a clean [German original](https://www.discogs.com/release/2271038-Chick-Corea-Return-To-Forever) checked for the noise issue.
+**$$:** The [Japanese Polydor pressing](https://www.discogs.com/release/17499754-Chick-Corea-Return-To-Forever) with obi, where owner reception splits, or a clean [German original](https://www.discogs.com/release/2271038-Chick-Corea-Return-To-Forever) checked for the noise issue.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **A** | Polydor K.K. (Japan) | MP-2273 | 1972 | Stereo, 33⅓ | Licensed Japanese pressing via Hara Music | Obi and Japanese notes. Reception split, from best-in-class to rolled-off highs | [Discogs](https://www.discogs.com/release/2499163-Chick-Corea-Return-To-Forever) |
+| **A** | Polydor K.K. (Japan) | MP-2273 | 1972 | Stereo, 33⅓ | Licensed Japanese pressing via Hara Music | Obi and Japanese notes. Reception split, from best-in-class to rolled-off highs | [Discogs](https://www.discogs.com/release/17499754-Chick-Corea-Return-To-Forever) |
 | **B** | ECM original, West Germany | ECM 1022 ST | 1972 | Stereo, 33⅓ | Original 1972 mastering. Pressed at Phonodisc GmbH | First pressing. Static-like noise at the start of both sides on many copies | [Discogs](https://www.discogs.com/release/2271038-Chick-Corea-Return-To-Forever) |
-| **B** | ECM US pressing | ECM-1-1022 | 1975 | Stereo, 33⅓ | Polydor Inc. Pressed at Columbia, Pitman | "CP" in the runouts. Some copies show pre-echo | [Discogs](https://www.discogs.com/release/1141070-Chick-Corea-Return-To-Forever) |
+| **B** | ECM US pressing | ECM 1022 | 1975 | Stereo, 33⅓ | Polydor Inc. Pressed at Columbia, Pitman | "CP" in the runouts. Some copies show pre-echo | [Discogs](https://www.discogs.com/release/1141070-Chick-Corea-Return-To-Forever) |
 | **C** | French pressing | ECM 1022 ST | 1972 | Stereo, 33⅓ | European pressing | No published sound comparison | [Discogs](https://www.discogs.com/release/7581256-Chick-Corea-Return-To-Forever) |
 | **–** | Japanese repress | MPF-1136 | 1978 | Stereo, 33⅓ | Licensed Japanese pressing | Not rated. Later repress | – |
 

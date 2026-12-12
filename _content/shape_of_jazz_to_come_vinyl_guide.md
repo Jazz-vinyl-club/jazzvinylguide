@@ -8,7 +8,7 @@ The stereo presentation is musically essential for this album in a way that diff
 
 **Best early pressing for audiophiles:** [Original stereo Atlantic SD 1317 bullseye label](https://www.discogs.com/release/488973-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) – green, blue and black bullseye, 157 West 57 Street address; the original dramatic stereo presentation.
 
-**Best modern pressing for audiophiles:** [ORG Music ORGM-1099 45rpm 2LP](https://www.discogs.com/release/4427710-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) – Bernie Grundman, AAA, Pallas; the audiophile stereo benchmark.
+**Best modern pressing for audiophiles:** [ORG Music ORGM-1081 45rpm 2LP](https://www.discogs.com/release/4427710-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) – Bernie Grundman, AAA, Pallas; the audiophile stereo benchmark.
 
 **Best-value modern:** [VMP Classics VMP-C058 mono 180g](https://www.discogs.com/release/24779189-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) – Ryan K. Smith, AAA, RTI; mono from the original tapes; widely praised as the definitive modern pressing.
 
@@ -72,9 +72,9 @@ NM **stereo SD 1317 bullseye label** first press commands the highest prices; NM
 
 A 180g reissue on the Rhino/Atlantic catalogue. [Fred Kaplan (Stereophile)](https://www.stereophile.com/content/ithe-shape-jazz-comei-45rpm) praised it before the ORG existed, writing that it "sounds in every way better than the original pressing, which itself sounds quite good." He later revised upward to the ORG. One collector who owns both a 1966 Atlantic and the Speakers Corner considers the 1966 Atlantic superior to the Kevin Gray cut, though this is a minority view.
 
-### ORG Music ORGM-1099 45rpm 2LP (2013) – the stereo audiophile benchmark
+### ORG Music ORGM-1081 45rpm 2LP (2013) – the stereo audiophile benchmark
 
-**Cat. ORGM-1099** | Format: 2×180g 45rpm, gatefold. **Mastered by Bernie Grundman, AAA, from the original master tapes.** Pressed at **Pallas** (Germany). The first serious audiophile treatment of this title.
+**Cat. ORGM-1081** | Format: 2×180g 45rpm, gatefold. **Mastered by Bernie Grundman, AAA, from the original master tapes.** Pressed at **Pallas** (Germany). The first serious audiophile treatment of this title.
 
 [Fred Kaplan (Stereophile)](https://www.stereophile.com/content/ithe-shape-jazz-comei-45rpm): "Double all that, plus some, for the ORG 45. You hear more of the music's rhythmic subtlety, the slightest shift in dynamics: the finger-flexing on the neck of Charlie Haden's bass, the full polyrhythms (and more of the kick drum) on Billy Higgins' trapset, the sputtering of Don Cherry's pocket-trumpet mouthpiece, and the sharp beauty of Ornette's white alto sax."
 
@@ -146,7 +146,7 @@ The P-7510A is the Japanese pressing to seek for this title. Typically found wit
 
 **$$$ (Mid-range):** The [**ORG Music 45rpm 2LP**](https://www.discogs.com/release/4427710-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) is the stereo audiophile statement. Inspect for non-fill defects on Side 3 before committing, or buy from a dealer who has inspected the copy.
 
-**$$$$ (Premium):** A [**clean 1960s plum/orange Atlantic repress**](https://www.discogs.com/release/3400248-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) gives you the original tape transfer with period character. A clean NM original [**bullseye stereo SD 1317**](https://www.discogs.com/release/488973-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) sits at the top of this range.
+**$$$$ (Premium):** A [**clean 1960s plum/orange Atlantic repress**](https://www.discogs.com/release/13825618-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) gives you the original tape transfer with period character. A clean NM original [**bullseye stereo SD 1317**](https://www.discogs.com/release/488973-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) sits at the top of this range.
 
 Practical recommendation: buy the Speakers Corner for stereo (inspect/return-friendly purchase) or the VMP Classics mono secondhand. Both are AAA cuts from the original tapes, both on high-quality pressing plants. The ORG is the choice for committed stereo audiophiles willing to navigate its pressing variability.
 
@@ -156,13 +156,13 @@ Practical recommendation: buy the Speakers Corner for stereo (inspect/return-fri
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | ORG Music 45rpm 2LP | ORGM-1099 | 2013 | Stereo, 45rpm, 2×180g | Original tapes → Bernie Grundman, AAA, Pallas | Audiophile stereo benchmark; Side 3 non-fill issues reported | [Discogs](https://www.discogs.com/release/4427710-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
+| **S** | ORG Music 45rpm 2LP | ORGM-1081 | 2013 | Stereo, 45rpm, 2×180g | Original tapes → Bernie Grundman, AAA, Pallas | Audiophile stereo benchmark; Side 3 non-fill issues reported | [Discogs](https://www.discogs.com/release/4427710-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **S** | VMP Classics mono 180g | VMP-C058 | 2022 | Mono, 33⅓, 180g | Original mono tapes → Ryan K. Smith, AAA, RTI | Current consensus best; mono presentation | [Discogs](https://www.discogs.com/release/24779189-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **A** | Original stereo bullseye | SD 1317 | 1959 | Stereo, 33⅓ | Bones Howe / Atlantic lacquer, AVCO pressing | First pressing; hard-panned stereo | [Discogs](https://www.discogs.com/release/488973-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **A** | Speakers Corner 180g | SD 1317 | 2021 | Stereo, 33⅓, 180g | Original tapes → Kevin Gray, AAA, Pallas | Entire first run has swapped labels; some warped copies | [Discogs](https://www.discogs.com/release/18616948-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **B** | Warner-Pioneer P-7510A | P-7510A | 1976 | Stereo, 33⅓ | AVCO-coded matrices + H suffix, Japanese plant; tape source | "Jazz-Forever Excellent" series; obi + insert; preferred over Speakers Corner by some | [Discogs](https://www.discogs.com/release/2776761-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **B** | Original mono bullseye | 1317 | 1959 | Mono, 33⅓ | Bones Howe / Atlantic lacquer | Unified ensemble sound | [Discogs](https://www.discogs.com/release/2527331-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
-| **B** | 1960s plum/orange Atlantic | SD 1317 / 1317 | 1962–68 | Stereo or mono, 33⅓ | Period Atlantic lacquer | Close to original; laminated cover | [Discogs](https://www.discogs.com/release/3400248-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
+| **B** | 1960s plum/orange Atlantic | SD 1317 / 1317 | 1962–68 | Stereo or mono, 33⅓ | Period Atlantic lacquer | Close to original; laminated cover | [Discogs](https://www.discogs.com/release/13825618-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **C** | Warner Bros.-Pioneer P-6004A | P-6004A | 1971 | Stereo, 33⅓ | Warner-Pioneer Japanese lacquer | "Jazz Age" series; earlier Japan issue | [Discogs](https://www.discogs.com/release/2997973-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **C** | Rhino 180g | SD 1317 | 2010 | Stereo, 33⅓, 180g | Atlantic tapes → Bernie Grundman, RTI | Solid entry-level; Kaplan praised it pre-ORG | [Discogs](https://www.discogs.com/release/3236651-Ornette-Coleman-The-Shape-Of-Jazz-To-Come) |
 | **D** | 1970s Warner/Atlantic green-red | SD 1317 | 1970s | Stereo, 33⅓ | Degraded masters, thin vinyl | "Dreadful" (Kaplan); avoid | – |
@@ -174,5 +174,5 @@ Practical recommendation: buy the Speakers Corner for stereo (inspect/return-fri
 - Wikipedia, "The Shape of Jazz to Come": [https://en.wikipedia.org/wiki/The_Shape_of_Jazz_to_Come](https://en.wikipedia.org/wiki/The_Shape_of_Jazz_to_Come)
 - LondonJazzCollector, "Atlantic First Pressing Guide Part 1 – Label Transitions": [https://londonjazzcollector.wordpress.com/record-labels-guide/5-atlantic/atlantic-first-pressing-guide-label-transitions/](https://londonjazzcollector.wordpress.com/record-labels-guide/5-atlantic/atlantic-first-pressing-guide-label-transitions/)
 - Stereophile, Fred Kaplan, "The Shape of Jazz to Come 45rpm": [https://www.stereophile.com/content/ithe-shape-jazz-comei-45rpm](https://www.stereophile.com/content/ithe-shape-jazz-comei-45rpm)
-- Discogs release and community listings for all pressings referenced in the tier table above (original bullseye SD 1317/1317, Speakers Corner, ORG Music ORGM-1099, VMP Classics VMP-C058, Rhino 180g, Japanese Victor ATL-5038, Warner-Pioneer P-6004A and P-7510A, 1960s plum/orange repress)
+- Discogs release and community listings for all pressings referenced in the tier table above (original bullseye SD 1317/1317, Speakers Corner, ORG Music ORGM-1081, VMP Classics VMP-C058, Rhino 180g, Japanese Victor ATL-5038, Warner-Pioneer P-6004A and P-7510A, 1960s plum/orange repress)
 - YouTube, 6AM, "Ornette Coleman Shape Of Jazz To Come RHINO vs VMP review": [https://www.youtube.com/watch?v=9et5klxOnm8](https://www.youtube.com/watch?v=9et5klxOnm8)

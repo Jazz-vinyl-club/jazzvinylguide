@@ -186,7 +186,7 @@ The 2022 Kevin Gray 60th Anniversary 2LP gives most listeners their best practic
 | **C** | Japanese Warner-Pioneer P-7505A | P-7505A | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | "Such a clean sounding pressing" | [Discogs](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things) |
 | **C** | Japanese Warner-Pioneer P-6030A | P-6030A | 1971 | Stereo, 33⅓ | Licensed Japanese pressing | Earlier pressing; ¥1,800 obi; "phenomenal pressing" | [Discogs](https://www.discogs.com/release/16879950-John-Coltrane-My-Favorite-Things) |
 | **C** | Black-fan mono or stereo variants | A-1361 / SD-1361 | 1962–66 | Mono or stereo, 33⅓ | Later Atlantic lacquers | Still decent; often oversold as "originals" | [Discogs](https://www.discogs.com/release/8509196-John-Coltrane-My-Favorite-Things) |
-| **D** | 1970s orange/green Atlantic represses | SD-1361 | 1970s | Stereo, 33⅓ | Oil-crisis vinyl; late lacquers | Budget listening only | [Discogs](https://www.discogs.com/release/410609-John-Coltrane-My-Favorite-Things) |
+| **D** | 1970s orange/green Atlantic represses | SD-1361 | 1970s | Stereo, 33⅓ | Oil-crisis vinyl; late lacquers | Budget listening only | [Discogs](https://www.discogs.com/release/2952915-John-Coltrane-My-Favorite-Things) |
 | **F** | EU grey-market (DOL, Waxtime, etc.) | Various | 2010s+ | Various | CD/digital rip | Not licensed; no tape access | – |
 | **F** | Black-fan pressings sold as "originals" | A-1361 / SD-1361 | 1962–66 | Varies | Later lacquers | Often misrepresented; verify white fan for true originals | – |
 

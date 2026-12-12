@@ -8,9 +8,9 @@ The original US Columbia first pressing is the audiophile collector target, with
 
 **Best early pressing for audiophiles:** [Original US Columbia PC 34418 – Terre Haute plant pressing](https://www.discogs.com/release/877385-Weather-Report-Heavy-Weather) – AL-34418-A matrix, "T" or no plant code in runout.
 
-**Best modern pressing for audiophiles:** [ORG ORGM-2009 2LP 45rpm 180g (2011)](https://www.discogs.com/release/3526540-Weather-Report-Heavy-Weather) – Bernie Grundman, original analog master tapes, RTI; 2,500 numbered copies.
+**Best modern pressing for audiophiles:** [ORG 113 2LP 45rpm 180g (2011)](https://www.discogs.com/release/3526540-Weather-Report-Heavy-Weather) – Bernie Grundman, original analog master tapes, RTI; 2,500 numbered copies.
 
-**Best-value modern:** [Music on Vinyl MOVLP088 180g (2011)](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather) – licensed reissue, 180g, warm and musical.
+**Best-value modern:** [Music on Vinyl MOVLP423 180g (2011)](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather) – licensed reissue, 180g, warm and musical.
 
 
 ## Recording history and tape provenance
@@ -53,9 +53,9 @@ Later pressings with barcode on the rear cover indicate a post-1981 repress. Ori
 
 ## The reissue hierarchy
 
-### ORG ORGM-2009 2LP 45rpm 180g (2011) – the definitive modern pressing
+### ORG 113 2LP 45rpm 180g (2011) – the definitive modern pressing
 
-**Cat. ORGM-2009** | Format: 2×180g LP, 45rpm, numbered deluxe laminated double gatefold, 2,500 numbered copies. **Mastered by Bernie Grundman from the original analog master tapes. Pressed at RTI.** The ORG *Heavy Weather* is selected for the [Vinyl Gourmet Audiophile list](https://blog.vinylgourmet.com/p/top-100.html) and is the clear reference pressing for this album.
+**Cat. ORG 113** | Format: 2×180g LP, 45rpm, numbered deluxe laminated double gatefold, 2,500 numbered copies. **Mastered by Bernie Grundman from the original analog master tapes. Pressed at RTI.** The ORG *Heavy Weather* is selected for the [Vinyl Gourmet Audiophile list](https://blog.vinylgourmet.com/p/top-100.html) and is the clear reference pressing for this album.
 
 [Michael Fremer reviewed it in Stereophile](https://www.stereophile.com/content/weather-report-heavy-weather-original-recordings-group) (December 2011): "This reissue produces an exceptionally wide stage with ear-popping three-dimensionality. It sounds as if the recording engineer and mixer were purposely manipulating certain elements in order to produce such vivid dimensionality. Instrumental separation was also pronounced." [Analog Planet](https://www.analogplanet.com/content/org-reinvents-heavy-weather) rated it Music 8/11, Sound 9/11.
 
@@ -73,9 +73,9 @@ Format: 180g LP, 33⅓, gatefold jacket reproducing the original Lou Beach cover
 
 **Cat. SC 34418** | Format: 180g LP, 33⅓, single LP, gatefold. **Pressed at Pallas, Germany.** The Speakers Corner edition is a well-regarded European audiophile pressing, available at a more accessible secondary price than the ORG. Pallas vinyl is consistently quiet and flat. [Discogs r2342633](https://www.discogs.com/release/2342633-Weather-Report-Heavy-Weather)
 
-### Music on Vinyl MOVLP088 180g (2011) – the best-value modern option
+### Music on Vinyl MOVLP423 180g (2011) – the best-value modern option
 
-**Cat. MOVLP088** | Format: 180g LP, 33⅓, gatefold. **Licensed from Sony. Pressed in the EU.** Music on Vinyl's *Heavy Weather* is widely praised for its warm, musical presentation. The bass is slightly boosted relative to the original and the ORG – which some collectors find pleasing and others find inaccurate. Discogs community is enthusiastic: "Sounds so much better than my OG US Pitman press. A lot more bass and much more balanced midrange. Highly recommended." Another owner: "Really nice sounding disc, sporting a fine dynamic balance and wide soundstage." Available new or used at accessible prices. [Discogs r4332389](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather)
+**Cat. MOVLP423** | Format: 180g LP, 33⅓, gatefold. **Licensed from Sony. Pressed in the EU.** Music on Vinyl's *Heavy Weather* is widely praised for its warm, musical presentation. The bass is slightly boosted relative to the original and the ORG – which some collectors find pleasing and others find inaccurate. Discogs community is enthusiastic: "Sounds so much better than my OG US Pitman press. A lot more bass and much more balanced midrange. Highly recommended." Another owner: "Really nice sounding disc, sporting a fine dynamic balance and wide soundstage." Available new or used at accessible prices. [Discogs r4332389](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather)
 
 A 2023 repress on **peach coloured vinyl** (r28540660, 1,500 numbered copies) uses the same Music on Vinyl plates; some copies have documented surface noise issues. If purchasing new, inspect or buy with a return option.
 
@@ -93,7 +93,7 @@ A 2023 repress on **peach coloured vinyl** (r28540660, 1,500 numbered copies) us
 
 ## Buyer's guide by budget
 
-**$ (Budget):** The [**Music on Vinyl MOVLP088 180g (2011)**](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather) – warm, musical, widely available. The right starting point for most listeners.
+**$ (Budget):** The [**Music on Vinyl MOVLP423 180g (2011)**](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather) – warm, musical, widely available. The right starting point for most listeners.
 
 **$$ (Affordable):** An original [**US Columbia PC 34418 – Terre Haute pressing**](https://www.discogs.com/release/877385-Weather-Report-Heavy-Weather) in VG+ – the period-analog option; check the deadwax for "T" or no plant code. "Much more dynamic, better low end and just so much more alive sounding" than other plant pressings.
 
@@ -101,7 +101,7 @@ A 2023 repress on **peach coloured vinyl** (r28540660, 1,500 numbered copies) us
 
 **$$$ (Mid-range):** The [**Speakers Corner SC 34418 180g**](https://www.discogs.com/release/2342633-Weather-Report-Heavy-Weather) – Pallas pressing, quiet vinyl, good European alternative to the ORG when the ORG is out of reach.
 
-**$$$$ (Premium):** The [**ORG ORGM-2009 2LP 45rpm 180g (2011)**](https://www.discogs.com/release/3526540-Weather-Report-Heavy-Weather) – the definitive modern pressing. Vinyl Gourmet-selected; Fremer-reviewed; Bernie Grundman from original tapes. Out of print but worth the secondary premium.
+**$$$$ (Premium):** The [**ORG 113 2LP 45rpm 180g (2011)**](https://www.discogs.com/release/3526540-Weather-Report-Heavy-Weather) – the definitive modern pressing. Vinyl Gourmet-selected; Fremer-reviewed; Bernie Grundman from original tapes. Out of print but worth the secondary premium.
 
 ---
 
@@ -109,12 +109,12 @@ A 2023 repress on **peach coloured vinyl** (r28540660, 1,500 numbered copies) us
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | ORG 2LP 45rpm 180g | ORGM-2009 | 2011 | Stereo, 45rpm, 2×180g | Orig analog tapes → Bernie Grundman, RTI | Vinyl Gourmet-selected; Fremer-reviewed; 2,500 copies | [Discogs](https://www.discogs.com/release/3526540-Weather-Report-Heavy-Weather) |
+| **S** | ORG 2LP 45rpm 180g | ORG 113 | 2011 | Stereo, 45rpm, 2×180g | Orig analog tapes → Bernie Grundman, RTI | Vinyl Gourmet-selected; Fremer-reviewed; 2,500 copies | [Discogs](https://www.discogs.com/release/3526540-Weather-Report-Heavy-Weather) |
 | **A** | Original US Columbia – Terre Haute press | PC 34418 | 1977 | Stereo, 33⅓ | Original Columbia lacquer; Terre Haute plant | "T" or no plant code in deadwax | [Discogs](https://www.discogs.com/release/877385-Weather-Report-Heavy-Weather) |
 | **B** | Japanese CBS/Sony 25AP 357 | 25AP 357 | 1977 | Stereo, 33⅓ | Japanese CBS/Sony pressing | "Better dynamics than US copy"; dead-quiet | [Discogs](https://www.discogs.com/release/13432557-Weather-Report-Heavy-Weather) |
 | **B** | Friday Music 180g | – | 2020s | Stereo, 33⅓, 180g | Joe Reagoso, Friday Music Studios, RTI | Newer alternative; no independent comparisons found yet | – |
 | **B** | Speakers Corner SC 34418 180g | SC 34418 | 2000s | Stereo, 33⅓, 180g | Licensed; Pallas pressing | Quiet Pallas vinyl; good European option | [Discogs](https://www.discogs.com/release/2342633-Weather-Report-Heavy-Weather) |
-| **B** | Music on Vinyl MOVLP088 180g | MOVLP088 | 2011 | Stereo, 33⅓, 180g | Licensed Sony; EU pressing | Warm with boosted bass; best-value modern | [Discogs](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather) |
+| **B** | Music on Vinyl MOVLP423 180g | MOVLP423 | 2011 | Stereo, 33⅓, 180g | Licensed Sony; EU pressing | Warm with boosted bass; best-value modern | [Discogs](https://www.discogs.com/release/4332389-Weather-Report-Heavy-Weather) |
 | **B** | Original US Columbia – other plants | PC 34418 | 1977 | Stereo, 33⅓ | Original Columbia lacquer; Pitman/Santa Maria | Check plant code; Pitman and Santa Maria acceptable | [Discogs](https://www.discogs.com/release/10355513-Weather-Report-Heavy-Weather) |
 | **C** | Music on Vinyl peach vinyl repress | – | 2023 | Stereo, 33⅓, 180g | Same MOV plates | 1,500 copies; surface noise issues documented on some copies | [Discogs](https://www.discogs.com/release/28540660-Weather-Report-Heavy-Weather) |
 | **D** | 1980s CBS/Columbia reissues | Various | 1980s | Stereo, 33⅓ | Various | Softened transients; not preferred | – |
@@ -129,5 +129,5 @@ A 2023 repress on **peach coloured vinyl** (r28540660, 1,500 numbered copies) us
 - AnalogPlanet, "ORG Reinvents Heavy Weather": [https://www.analogplanet.com/content/org-reinvents-heavy-weather](https://www.analogplanet.com/content/org-reinvents-heavy-weather)
 - Tone Publications, review of the ORG reissue vs. an original 1A/1B pressing: [https://www.tonepublications.com/analog/weather-report-heavy-weather/](https://www.tonepublications.com/analog/weather-report-heavy-weather/)
 - The Absolute Sound, review of the ORG reissue: [https://www.theabsolutesound.com/articles/weather-report-heavy-weather/](https://www.theabsolutesound.com/articles/weather-report-heavy-weather/)
-- Discogs release and community listings for all pressings referenced in the tier table above (original PC 34418, ORG ORGM-2009, Japanese CBS/Sony 25AP 357, Speakers Corner SC 34418, Music on Vinyl MOVLP088, Friday Music 180g)
+- Discogs release and community listings for all pressings referenced in the tier table above (original PC 34418, ORG 113, Japanese CBS/Sony 25AP 357, Speakers Corner SC 34418, Music on Vinyl MOVLP423, Friday Music 180g)
 - Elusive Disc, product page for the Friday Music 180g LP: [https://elusivedisc.com/the-weather-report-heavy-weather-180g-lp/](https://elusivedisc.com/the-weather-report-heavy-weather-180g-lp/)
