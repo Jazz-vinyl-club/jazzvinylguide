@@ -8,7 +8,7 @@ The record mixes electric and acoustic instruments. A muddy copy smears Hancock'
 
 **Best early pressing for audiophiles:** [CTI 6001](https://www.discogs.com/release/1583965), the 1970 original, Terre Haute plant, orange labels.
 
-**Best modern pressing for audiophiles:** [ORG Music ORGM-2000](https://www.discogs.com/release/13543935) (2014), cut by Bernie Grundman at 45rpm and pressed at Pallas.
+**Best modern pressing for audiophiles:** [ORG Music ORGM-2000](https://www.discogs.com/release/5874509) (2014), cut by Bernie Grundman at 45rpm and pressed at Pallas.
 
 **Best-value modern:** [ORG Music ORGM-1085](https://www.discogs.com/release/9987034), the single-LP 33⅓ reissue, also cut by Grundman.
 
@@ -44,7 +44,7 @@ Original gatefolds shipped with at least three interior art treatments, a red-cl
 
 ## ORG Music reissues
 
-[ORGM-2000](https://www.discogs.com/release/13543935) (2014) splits the album across four 45rpm sides. Bernie Grundman mastered it from the original analog tapes, and it was pressed at Pallas in Germany in a Stoughton gatefold.
+[ORGM-2000](https://www.discogs.com/release/5874509) (2014) splits the album across four 45rpm sides. Bernie Grundman mastered it from the original analog tapes, and it was pressed at Pallas in Germany in a Stoughton gatefold.
 
 Owner reviews rate it a top-tier pressing. One recurring note is mild background hiss on "Delphia," which appears to be a tape characteristic rather than a fault of this reissue.
 
@@ -58,13 +58,13 @@ It was repackaged in 2017 as a Barnes & Noble exclusive on red vinyl, with ident
 
 **$$$:** A clean [CTI 6001](https://www.discogs.com/release/1583965) original, with the Terre Haute plant and orange labels confirmed.
 
-**$$$$:** The [ORGM-2000](https://www.discogs.com/release/13543935) 45rpm set.
+**$$$$:** The [ORGM-2000](https://www.discogs.com/release/5874509) 45rpm set.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | ORG Music 45rpm | ORGM-2000 | 2014 | Stereo, 45rpm, 2×180g | Bernie Grundman, from the original tapes. Pressed at Pallas | Stoughton gatefold, limited. Mild hiss on "Delphia" is in the tape | [Discogs](https://www.discogs.com/release/13543935) |
+| **S** | ORG Music 45rpm | ORGM-2000 | 2014 | Stereo, 45rpm, 2×180g | Bernie Grundman, from the original tapes. Pressed at Pallas | Stoughton gatefold, limited. Mild hiss on "Delphia" is in the tape | [Discogs](https://www.discogs.com/release/5874509) |
 | **A** | CTI original, Terre Haute pressing | CTI 6001 | 1970 | Stereo, 33⅓, gatefold | Rudy Van Gelder / CTI lacquer | First pressing. Three documented interior art treatments | [Discogs](https://www.discogs.com/release/1583965) |
 | **B** | ORG Music 33⅓ | ORGM-1085 | – | Stereo, 33⅓ | Bernie Grundman, all-analog | Repackaged in 2017 as a Barnes & Noble red vinyl edition | [Discogs](https://www.discogs.com/release/9987034) |
 | **–** | CTI original, other US plants | CTI 6001 | 1970 | Stereo, 33⅓ | CTI lacquer | Not rated. Santa Maria and Carrollton pressings, reported to differ | – |
