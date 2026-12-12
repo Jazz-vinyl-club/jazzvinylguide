@@ -168,8 +168,8 @@ For most listeners, the [**Music on Vinyl MOVLP065**](https://www.discogs.com/re
 | **B** | Classic Records 180g | CS 8171 (Classic) | 1990s | Stereo, 33⅓, 180g | Original tapes → Bernie Grundman, AAA, RTI | Full unedited; excellent | [Discogs](https://www.discogs.com/release/11547530-Charles-Mingus-Mingus-Ah-Um) |
 | **B** | Music on Vinyl 180g | MOVLP065 | 2010 | Stereo, 33⅓, 180g | 3-track mix; sourcing uncertain (Presto chain claimed; Sony licensing suggests digital) | Best-value modern; full unedited | [Discogs](https://www.discogs.com/release/2447595-Charles-Mingus-Mingus-Ah-Um) |
 | **C** | Columbia represses (1971–80s) | CS 8171 | 1971–80s | Stereo, 33⅓ | Repress lacquers; Neumann-era from mid-1970s | 1971 copies: top-end heavy, bass recessed; later copies noticeably thinner | [Discogs](https://www.discogs.com/release/3541016-Charles-Mingus-Mingus-Ah-Um) |
-| **F** | UK Philips pressing | BBL 7340 / SBBL 507 | 1960s | Mono/Stereo, 33⅓ | UK copy tape | "Tame and withholding, dull" (LJC) | [Discogs](https://www.discogs.com/release/2065360-Charles-Mingus-Mingus-Ah-Um) |
-| **F** | 1987 Columbia Jazz Masterpieces | CJ 40648 | 1987 | Stereo, 33⅓ | Digital remaster, Vlado Meller | CD-era digital mastering on vinyl | [Discogs](https://www.discogs.com/release/5195430-Charles-Mingus-Mingus-Ah-Um) |
+| **F** | UK Philips pressing | BBL 7352 | 1960 | Mono, 33⅓ | UK copy tape | "Tame and withholding, dull" (LJC) | [Discogs](https://www.discogs.com/release/11760749-Charles-Mingus-Mingus-Ah-Um) |
+| **F** | 1987 Columbia Jazz Masterpieces | CJ 40648 | 1987 | Stereo, 33⅓ | Digital remaster, Vlado Meller | CD-era digital mastering on vinyl | [Discogs](https://www.discogs.com/release/2406012-Charles-Mingus-Mingus-Ah-Um) |
 | **F** | EU grey-market (DOL, Waxtime, JazzWax, etc.) | Various | 2000s+ | Various | Digital rip, unlicensed | Not licensed; "sounds more like a CD" | – |
 
 ## References

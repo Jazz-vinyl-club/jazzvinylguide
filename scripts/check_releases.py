@@ -38,8 +38,14 @@ import fetch_market_data as discogs  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX_FAILED_SHARE = 0.10
 LINK_RE = re.compile(r"(?:\[([^\[\]]*)\]\()?https?://(?:www\.)?discogs\.com/release/(\d+)")
-# Albums first issued under another title.
-ALSO_TITLED = {"moanin": "Art Blakey and the Jazz Messengers"}
+# Other titles an album is listed under on Discogs.
+ALSO_TITLED = {
+    "moanin": ["Art Blakey and the Jazz Messengers"],
+    "the-atomic-mr-basie": ["Basie"],
+    "sarah-vaughan-with-clifford-brown": ["Sarah Vaughan"],
+    "ella-fitzgerald-sings-the-cole-porter-songbook": [
+        "Sings the Cole Porter Song Book", "The Cole Porter Songbook"],
+}
 NUMBERS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7"}
 STOP_WORDS = {"the", "a", "an", "and", "at", "in", "of", "on", "vol", "volume", "with"}
 
@@ -80,12 +86,14 @@ def is_same_album(album, release, names):
     title, release_title = words(album["title"]), words(release.get("title", ""))
     if 2 * len(title & release_title) > len(title):
         return True
-    if release_title and release_title == words(ALSO_TITLED.get(album["slug"], "")):
+    if words(album["title"].split(":")[0]) <= release_title:
+        return True
+    if any(release_title == words(t) for t in ALSO_TITLED.get(album["slug"], [])):
         return True
     if any(title <= words(t.get("title", "")) for t in release.get("tracklist", [])
            if t.get("type_") in ("heading", "index")):
         return True
-    main_title = words(re.split(r":| [-–(]", release.get("title", ""))[0])
+    main_title = words(re.split(r"[:,]| [-–(]", release.get("title", ""))[0])
     return bool(main_title) and main_title <= words(names)
 
 
