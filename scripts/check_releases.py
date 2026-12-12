@@ -17,6 +17,9 @@ Warnings (exit code 0), each needing a person to look:
 If Discogs rejects the token or too many lookups fail, it exits with code 2,
 so an incomplete run is never mistaken for a clean one.
 
+For each flagged table row it lists what the linked release is, and other
+Discogs releases of the album with the catalogue number in the table.
+
 It only reads. It never edits a guide.
 
 Usage (needs DISCOGS_TOKEN, as fetch_market_data.py does):
@@ -149,11 +152,62 @@ def compare(link, release):
     return errors, warnings
 
 
-def report(errors, warnings, checked):
+def describe(release):
+    """One line on what the linked release actually is."""
+    labels = ", ".join(dict.fromkeys(
+        f"{l.get('name', '')} {l.get('catno', '')}".strip() for l in release.get("labels", [])))
+    formats = "; ".join(", ".join(
+        [f"{f.get('qty', '')}x{f.get('name', '')}"] + (f.get("descriptions") or []) +
+        ([f["text"]] if f.get("text") else [])) for f in release.get("formats", []))
+    return f"{release.get('year') or 'no year'}, {release.get('country') or 'no country'}, {labels}, {formats}"
+
+
+def suggest(album, row):
+    """Discogs vinyl releases of this album with the table's catalogue number,
+    those from the table's years first."""
+    found = {}
+    years = year_range(row["year"]) or (0, 9999)
+    for number in re.split(r"[/,()]| or ", row["cat"]):
+        if not re.search(r"\d{2}", number):
+            continue
+        results = discogs.discogs_get("/database/search", {
+            "type": "release", "release_title": album["title"].split(":")[0],
+            "catno": number.strip(), "format": "Vinyl", "per_page": 50})
+        time.sleep(discogs.REQUEST_DELAY)
+        for item in (results or {}).get("results", []):
+            year = int(item.get("year") or 0)
+            found[item["id"]] = (not years[0] <= year <= years[1], f"{item['id']}: {item.get('year', 'no year')}, {item.get('country', '')}, "
+                                 f"{item.get('catno', '')}, {', '.join(item.get('format', []))}")
+    return [text for _, text in sorted(found.values(), key=lambda f: f[0])][:10]
+
+
+def explain(links, releases, errors, warnings):
+    """Details for each flagged table row, to help pick the right release."""
+    flagged = " ".join(errors + warnings)
+    lines = []
+    for link in links:
+        release = releases.get(link["id"])
+        for row in link["rows"]:
+            if f"line {row['line']}, release {link['id']}:" not in flagged and not any(
+                    f"line {link['line']}, release {link['id']}:" in e for e in errors):
+                continue
+            lines.append(f"- **{link['album']['slug']} line {row['line']}** ({row['cat']}, {row['year']})")
+            if release:
+                lines.append(f"  - {link['id']} is {describe(release)}")
+            try:
+                lines += [f"  - option {s}" for s in suggest(link["album"], row)]
+            except Exception as e:
+                lines.append(f"  - search failed: {e}")
+    return lines
+
+
+def report(errors, warnings, details, checked):
     lines = [f"Checked {checked} Discogs releases: {len(errors)} errors, {len(warnings)} to review."]
     for heading, items in (("Errors", errors), ("To review", warnings)):
         if items:
             lines += ["", f"### {heading}", ""] + [f"- {item}" for item in items]
+    if details:
+        lines += ["", "### Possible matches", ""] + details
     text = "\n".join(lines)
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
@@ -196,7 +250,7 @@ def main():
             errors += found[0]
             warnings += found[1]
     warnings += [f"release {r}: lookup failed, not checked" for r in failed]
-    report(errors, warnings, len(releases))
+    report(errors, warnings, explain(links, releases, errors, warnings), len(releases))
 
     if len(failed) > MAX_FAILED_SHARE * len(release_ids):
         print(f"ERROR: {len(failed)} of {len(release_ids)} lookups failed.")
