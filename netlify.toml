@@ -1,6 +1,11 @@
 [build]
   command = "pip install markdown && python3 build.py"
   publish = "."
+  # Production deploys cost Netlify credits, so pushes to main don't deploy
+  # unless the newest commit (or merge) changes .netlify-deploy.
+  # Exit 0 skips the build, exit 1 runs it. If git can't compare, it skips.
+  # Pull request previews don't use deploy credits and still build.
+  ignore = '[ "$BRANCH" = main ] && { git diff --quiet HEAD^ HEAD -- .netlify-deploy; [ $? -ne 1 ]; }'
 
 [build.environment]
   PYTHON_VERSION = "3.11"

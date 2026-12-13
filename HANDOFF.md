@@ -4,7 +4,7 @@
 **Status:** 86 album guides, all live. 51 of 86 pass the mechanical audit; the other 35 predate the September 2026 style rules (see Thread F). Mobile-responsive.
 **Repository:** https://github.com/Jazz-vinyl-club/jazzvinylguide (main branch)
 **Site:** https://jazzvinylguide.com
-**Deployment:** Netlify. Recorded as manual deploys, with autodeploy off to manage build credits, but **confirm this in the Netlify dashboard**. On December 12 the live site was already serving the December 7 market data, so either someone deployed after that commit or autodeploy is on. `netlify.toml` does not set this either way.
+**Deployment:** Netlify (pushes to `main` don't deploy, to save credits; see "To deploy" below)
 
 This document is committed to the repo root so any future session (in any chat, any Claude Project) can `git pull` and read it fresh, rather than relying on a stale attachment. **If you're starting a new chat for a specific piece of this project, read the "Open Threads" section below first** — it's written so each thread can be picked up independently.
 
@@ -69,7 +69,14 @@ python3 build.py <slug>       # builds just one album (faster iteration)
 
 This reads all 86 `.md` files, converts Markdown → HTML, generates `sitemap.xml`, resolves cover art (see below), and writes everything to the repo root / `albums/`. **No external API calls required for a basic build** — but a full build *does* call the iTunes Search API (for cover art fallback on albums without a working mbid), which degrades gracefully if unreachable. Guide dates and update logs come from the local git history, so no GitHub token is needed.
 
-**Push to `main`** → go to the Netlify dashboard and trigger a manual deploy (see the note on deploy mode at the top).
+**Push to `main`** does not deploy. Each production deploy costs Netlify credits, so the `ignore` rule in `netlify.toml` skips it. Only deploy when the site owner asks.
+
+**To deploy**, change `.netlify-deploy` in the last commit pushed to `main`. Everything merged since the last deploy goes live together:
+
+```bash
+echo "deploy trigger $(date +%s)" > .netlify-deploy
+git commit -m "Deploy site" .netlify-deploy && git push origin main
+```
 
 ---
 
@@ -235,7 +242,7 @@ git status                                          # then add only the files yo
 git add <files> && git commit -m "message"
 git fetch origin && git rebase origin/main            # main moves weekly; rebase, do not merge
 git push origin main
-# then, if autodeploy is off: trigger a deploy from the Netlify dashboard
+# this does not deploy: see "To deploy" above
 ```
 
 ---
