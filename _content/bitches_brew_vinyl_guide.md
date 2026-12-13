@@ -67,7 +67,7 @@ Introduced almost simultaneously with the album's release. Early red/orange pres
 
 ### Quadraphonic SQ matrix pressing (1971)
 
-Columbia issued a quad mix in SQ (Stereo Quadraphonic) matrix format in 1971. Decodable with an SQ decoder for full four-channel playback; plays as enhanced stereo without one. A curio for collectors of the format.
+Columbia issued a quad mix in SQ (Stereo Quadraphonic) matrix format in 1971, as GQ 30997. Decodable with an SQ decoder for full four-channel playback; plays as enhanced stereo without one. A curio for collectors of the format.
 
 ---
 
@@ -81,7 +81,7 @@ Discogs community is broadly positive: "Really good pressing. For the money, I t
 
 ### Mobile Fidelity UltraDisc One-Step 55th Anniversary 2LP (2025) – current summit
 
-**Cat. MFSL UD1S-109** | Format: 2×180g, 33⅓, box set, **5,000 numbered copies. Same DSD 64 mastering by Krieg Wunderlich. Pressed at Fidelity Record Pressing on 180g black vinyl** – MoFi specifically auditioned multiple vinyl formulations and chose 180g black over MoFi SuperVinyl for this title.
+**Cat. UD1S 2-039** | Format: 2×180g, 33⅓, box set, **5,000 numbered copies. Same DSD 64 mastering by Krieg Wunderlich. Pressed at Fidelity Record Pressing on 180g black vinyl** – MoFi specifically auditioned multiple vinyl formulations and chose 180g black over MoFi SuperVinyl for this title.
 
 The One-Step process cuts stampers directly from lacquers, bypassing the standard father-mother-stamper chain, giving a lower noise floor and finer groove resolution. MoFi on the vinyl choice: "After closely auditioning Bitches Brew on several different vinyl profiles... the music on this 1970 album translates with superior definition, clarity, presence, dynamics, and balance on this format."
 
@@ -129,12 +129,12 @@ Not a pressing of the studio album, so it doesn't appear in the tier table below
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | MoFi UltraDisc One-Step 55th | MFSL UD1S-109 | 2025 | Stereo, 33⅓, 2×180g | Orig tapes → DSD 64 → Wunderlich, FRP | 5,000 copies; lowest noise floor | [Discogs](https://www.discogs.com/release/33848460-Miles-Davis-Bitches-Brew) |
+| **S** | MoFi UltraDisc One-Step 55th | UD1S 2-039 | 2025 | Stereo, 33⅓, 2×180g | Orig tapes → DSD 64 → Wunderlich, FRP | 5,000 copies; lowest noise floor | [Discogs](https://www.discogs.com/release/33848460-Miles-Davis-Bitches-Brew) |
 | **A** | Original two-eye 360 Sound (TH / Pitman / SM) | GP 26 | 1970 | Stereo, 33⅓ | Original 1970 Columbia mix | –1J matrices; "T"/"P"/"S" deadwax; Sanctuary error = earliest | [TH](https://www.discogs.com/release/9782567-Miles-Davis-Bitches-Brew) · [Pitman](https://www.discogs.com/release/12032942-Miles-Davis-Bitches-Brew) · [SM](https://www.discogs.com/release/37006-Miles-Davis-Bitches-Brew) |
 | **A** | Japanese CBS/Sony 28AP 2151~2 | 28AP 2151~2 | 1981 | Stereo, 33⅓, 2LP | CBS/Sony Japan; Big Jazz Fusion 23 series | 4.95/5 Discogs avg; 977 wants; dead-quiet | [Discogs](https://www.discogs.com/release/2075721-Miles-Davis-Bitches-Brew) |
 | **B** | MoFi MFSL 2-439 180g 2LP | MFSL 2-439 | 2014/2023 | Stereo, 33⅓, 2×180g | Orig tapes → DSD 64 → Wunderlich, RTI/FRP | Disclosed DSD; widely praised | [Discogs](https://www.discogs.com/release/5804415-Miles-Davis-Bitches-Brew) |
-| **B** | Early red/orange Columbia ring label | GP/PG 26 | 1970–75 | Stereo, 33⅓ | Period Columbia lacquer | Sonically close to two-eye | [Discogs](https://www.discogs.com/release/11481689-Miles-Davis-Bitches-Brew) |
-| **C** | Quadraphonic SQ matrix | GP 26 | 1971 | Quad/stereo, 33⅓ | Original Columbia quad mix | SQ decodable; curio | [Discogs](https://www.discogs.com/release/1157814-Miles-Davis-Bitches-Brew) |
+| **B** | Early red/orange Columbia ring label | GP 26 / PG 26 | 1970–75 | Stereo, 33⅓ | Period Columbia lacquer | Sonically close to two-eye | [Discogs](https://www.discogs.com/release/11481689-Miles-Davis-Bitches-Brew) |
+| **C** | Quadraphonic SQ matrix | GQ 30997 | 1971 | Quad/stereo, 33⅓ | Original Columbia quad mix | SQ decodable; curio | [Discogs](https://www.discogs.com/release/1157814-Miles-Davis-Bitches-Brew) |
 | **C** | Columbia Legacy 40th Anniversary | Various | 2010 | Stereo, 33⅓ | Digital remaster | Decent at low price | – |
 | **D** | Late 1970s+ Columbia reprints | PG 26 | 1975+ | Stereo, 33⅓ | Later-gen Columbia lacquer | Thin vinyl; inferior sound | – |
 | **F** | Generic EU reissues (DOL, etc.) | Various | 2000s+ | Various | Digital; unlicensed | Avoid | – |

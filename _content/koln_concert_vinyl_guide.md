@@ -80,7 +80,7 @@ This is a commemorative package rather than a sonic upgrade.
 
 ## US and Japanese pressings
 
-The [US Polydor pressing](https://www.discogs.com/release/1259362-Keith-Jarrett-The-K%C3%B6ln-Concert), catalogue 2-25002, was mastered at Sterling Sound and pressed at various US plants from ECM-supplied masters. Owners describe it as slightly drier than the German pressings.
+The [US Polydor pressing](https://www.discogs.com/release/1259362-Keith-Jarrett-The-K%C3%B6ln-Concert), catalogue ECM 1064/65, was mastered at Sterling Sound and pressed at various US plants from ECM-supplied masters. Owners describe it as slightly drier than the German pressings.
 
 The [Japanese Polydor and Trio pressing](https://www.discogs.com/release/490628-Keith-Jarrett-The-K%C3%B6ln-Concert), catalogue PA-6053 and PA-6054, was distributed by Trio-Kenwood. It has Japanese liner notes and an Eicher interview printed on the obi.
 
@@ -108,7 +108,7 @@ Several generic vinyl reissues from the 2000s onwards were pressed from digital 
 | **A** | ECM original, "ECM Records" label | ECM 1064/65 ST | 1975 | Stereo, 33⅓, 2LP | Original 1975 mastering | First pressing. "Urheber-" rim text, laminated gatefold, short runout | [Discogs](https://www.discogs.com/release/8735978-Keith-Jarrett-The-K%C3%B6ln-Concert) |
 | **A** | ECM original, "ECM" label | ECM 1064/65 ST | 1976–77 | Stereo, 33⅓, 2LP | Same metalwork as the first pressing | "Alle" rim text, matte gatefold. A sonic equivalent of the first pressing | [Discogs](https://www.discogs.com/release/14010199-Keith-Jarrett-The-K%C3%B6ln-Concert) |
 | **B** | ECM 50th Anniversary | ECM 1064/65 | 2025 | Stereo, 33⅓, 2×180g | Daniel Krieger, SST. Source not disclosed | Tip-on gatefold, booklet, art print. Critically received as compressed | [Discogs](https://www.discogs.com/release/35912773-Keith-Jarrett-The-K%C3%B6ln-Concert) |
-| **C** | Polydor (US) | 2-25002 | 1975–78 | Stereo, 33⅓, 2LP | Sterling Sound, from ECM-supplied masters | Drier tonally per owner reports | [Discogs](https://www.discogs.com/release/1259362-Keith-Jarrett-The-K%C3%B6ln-Concert) |
+| **C** | Polydor (US) | ECM 1064/65 | 1975–78 | Stereo, 33⅓, 2LP | Sterling Sound, from ECM-supplied masters | Drier tonally per owner reports | [Discogs](https://www.discogs.com/release/1259362-Keith-Jarrett-The-K%C3%B6ln-Concert) |
 | **C** | Polydor and Trio (Japan) | PA-6053 / PA-6054 | 1975–76 | Stereo, 33⅓, 2LP | Licensed Japanese pressing | Quiet vinyl. One owner finds it too perfect against the German original | [Discogs](https://www.discogs.com/release/490628-Keith-Jarrett-The-K%C3%B6ln-Concert) |
 | **D** | Non-German European pressings | Various | 1970s–80s | Stereo, 33⅓, 2LP | Copy tapes, local plants | Variable. The 2010 Pallas beats most at the same price | – |
 

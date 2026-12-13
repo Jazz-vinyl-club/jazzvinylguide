@@ -80,11 +80,11 @@ Classic Records issued *Time Out* in 1995 as single-LP editions:
 
 Both were standard double-sided single LPs at 33⅓rpm.
 
-### Classic Records 4×45rpm single-sided box (2000 and 2008)
+### Classic Records 4×45rpm single-sided box (2002 and 2008)
 
-**2000 edition (200g Quiex SV-P):** Same Bernie Grundman mastering, now on 4×single-sided LPs at 45rpm. One track per side, in the Classic Records single-sided format. Widely considered the best-sounding Classic edition.
+**2002 edition (200g Quiex SV-P):** Same Bernie Grundman mastering, now on 4×single-sided LPs at 45rpm. One track per side, in the Classic Records single-sided format. Widely considered the best-sounding Classic edition.
 
-**2008 edition (Clarity SV-P II clear vinyl):** Same Bernie Grundman mastering and same metal stampers as the 2000 Quiex SV-P. The only difference is the vinyl compound – Clarity SV-P II omits carbon black, producing a clear disc. Some collectors find this more analytically neutral; others prefer the Quiex warmth. The mastering is identical.
+**2008 edition (Clarity SV-P II clear vinyl):** Same Bernie Grundman mastering and same metal stampers as the 2002 Quiex SV-P. The only difference is the vinyl compound – Clarity SV-P II omits carbon black, producing a clear disc. Some collectors find this more analytically neutral; others prefer the Quiex warmth. The mastering is identical.
 
 Note: Both 4LP boxes reused the 1995 single-LP jacket artwork with "Copyright 1995" – this caused widespread dating confusion; the 4LP 45rpm format was first released in 2000, not 1995.
 
@@ -144,9 +144,9 @@ The 33rpm version delivers the same Grundman mastering at slightly reduced groov
 
 **$$$ (Mid-range):** The [**AP APJ 8192-45 45rpm 2LP**](https://www.discogs.com/release/3791080) – the complete audiophile treatment. Wayne Garcia's "edition to own" verdict holds.
 
-**$$$$ (Premium):** A [**clean NM stereo six-eye CS 8192, no CBS**](https://www.discogs.com/release/1981546-The-Dave-Brubeck-Quartet-Time-Out) – Fred Plaut's original lacquer from the 30th Street Studio. The original has a specific air around the instruments, particularly Morello's drums, that reissues approximate but don't quite replicate.
+**$$$$ (Premium):** A [**clean NM stereo six-eye CS 8192, no CBS**](https://www.discogs.com/release/4327349-The-Dave-Brubeck-Quartet-Time-Out) – Fred Plaut's original lacquer from the 30th Street Studio. The original has a specific air around the instruments, particularly Morello's drums, that reissues approximate but don't quite replicate.
 
-**$$$$ (Premium):** A [**Classic Records 200g Quiex SV-P 4LP 45rpm (2000 edition)**](https://www.discogs.com/release/1981546-The-Dave-Brubeck-Quartet-Time-Out) – the best Classic edition. For mono listeners: the [**Dutch Fontana 682 065 TL**](https://www.discogs.com/release/3518844-The-Dave-Brubeck-Quartet-Time-Out) is a mono pressing (TL = mono in the Fontana catalogue) praised by LJC for exceptional pressing quality.
+**$$$$ (Premium):** A [**Classic Records 200g Quiex SV-P 4LP 45rpm (2002 edition)**](https://www.discogs.com/release/5575735-The-Dave-Brubeck-Quartet-Time-Out) – the best Classic edition. For mono listeners: the [**Dutch Fontana 682 065 TL**](https://www.discogs.com/release/3518844-The-Dave-Brubeck-Quartet-Time-Out) is a mono pressing (TL = mono in the Fontana catalogue) praised by LJC for exceptional pressing quality.
 
 ---
 
@@ -164,14 +164,14 @@ The 33rpm version delivers the same Grundman mastering at slightly reduced groov
 |---|---|---|---|---|---|---|---|
 | **S** | AP 45rpm 2LP | APJ 8192-45 | 2012 | Stereo, 45rpm, 2×180–200g | Original tapes → Bernie Grundman, AAA, QRP | Garcia 5/5; piano/bass authority | [Discogs](https://www.discogs.com/release/3791080-The-Dave-Brubeck-Quartet-Time-Out) |
 | **S** | Original six-eye stereo, no CBS | CS 8192 | 1959 | Stereo, 33⅓ | Scully/Westrex lacquer, Fred Plaut | Early matrix, no CBS | [Discogs](https://www.discogs.com/release/4327349-The-Dave-Brubeck-Quartet-Time-Out) |
-| **A** | Classic Records 200g Quiex SV-P 4LP 45rpm | CS 8192 (Classic) | 2000 | Stereo, 45rpm, 4×200g | Original tapes → Bernie Grundman, AAA | Best Classic edition; 4 single-sided LPs | [Discogs](https://www.discogs.com/release/5575735-The-Dave-Brubeck-Quartet-Time-Out) |
+| **A** | Classic Records 200g Quiex SV-P 4LP 45rpm | CS 8192-45QPC | 2002 | Stereo, 45rpm, 4×200g | Original tapes → Bernie Grundman, AAA | Best Classic edition; 4 single-sided LPs | [Discogs](https://www.discogs.com/release/5575735-The-Dave-Brubeck-Quartet-Time-Out) |
 | **B** | Dutch Fontana mono | 682 065 TL | c.1960 | **Mono**, 33⅓ | Philips Holland pressing | TL = mono in Fontana catalogue; LJC comparison vs CBS six-eye (not no-CBS original) | [Discogs](https://www.discogs.com/release/3518844-The-Dave-Brubeck-Quartet-Time-Out) |
 | **B** | AP 33rpm 180g | AAPJ 8192 | 2015 | Stereo, 33⅓, 180g | Original tapes → Bernie Grundman, AAA, QRP | Best-value modern; note cover typo says 45rpm | [Discogs](https://www.discogs.com/release/7632519-The-Dave-Brubeck-Quartet-Time-Out) |
 | **B** | Original six-eye mono, no CBS | CL 1397 | 1959 | Mono, 33⅓ | Scully/Westrex lacquer, Fred Plaut | Discrete mono mix; unified ensemble | [Discogs](https://www.discogs.com/release/4078103-The-Dave-Brubeck-Quartet-Time-Out) |
 | **B** | Classic Records 180g 33rpm | CS 8192 (Classic) | 1995 | Stereo, 33⅓, 180g/200g | Original tapes → Bernie Grundman, AAA | Original Classic single-LP edition | [Discogs](https://www.discogs.com/release/3858513-The-Dave-Brubeck-Quartet-Time-Out) |
-| **B** | Classic Records Clarity SV-P II 4LP 45rpm | CS 8192 (Classic) | 2008 | Stereo, 45rpm, 4×200g clear | Original tapes → Bernie Grundman, AAA | Same stampers as 2000 Quiex edition; clear vinyl; some prefer Quiex warmth | [Discogs](https://www.discogs.com/release/6190224-The-Dave-Brubeck-Quartet-Time-Out) |
+| **B** | Classic Records Clarity SV-P II 4LP 45rpm | CS 8192-45 | 2008 | Stereo, 45rpm, 4×200g clear | Original tapes → Bernie Grundman, AAA | Same stampers as 2002 Quiex edition; clear vinyl; some prefer Quiex warmth | [Discogs](https://www.discogs.com/release/3906248-The-Dave-Brubeck-Quartet-Time-Out) |
 | **C** | CBS six-eye stereo | CS 8192 | 1961–62 | Stereo, 33⅓ | Later stampers; CBS overprint | Noticeably inferior | [Discogs](https://www.discogs.com/release/2261853-The-Dave-Brubeck-Quartet-Time-Out) |
-| **C** | Holland CBS/Columbia represses | CBS 32792 | 1970s–80s | Stereo, 33⅓ | Repress lacquers | Well-regarded by some Discogs users | [Discogs](https://www.discogs.com/release/1981546-The-Dave-Brubeck-Quartet-Time-Out) |
+| **C** | Holland CBS/Columbia represses | CBS 32792 | 1970s–80s | Stereo, 33⅓ | Repress lacquers | Well-regarded by some Discogs users | [Discogs](https://www.discogs.com/release/1644362-The-Dave-Brubeck-Quartet-Time-Out) |
 | **D** | 1970s–80s US Columbia represses | CS 8192 | 1970s–80s | Stereo, 33⅓ | Later Columbia lathes | Thinner, brighter; budget listening only | – |
 | **D** | Music On Vinyl import | Various | 2010s | Stereo, 33⅓, 180g | Licensed reissue | Consistently reported as noisy; not recommended over AP editions | – |
 | **F** | EU grey-market (DOL, Waxtime, Vinyl Passion) | Various | 2000s+ | Various | Digital rip, unlicensed | Not licensed; avoid; typically under $20 | – |

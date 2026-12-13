@@ -25,7 +25,7 @@ Van Gelder was still recording at the converted living room in his parents' hous
 
 **Tape provenance:** The original Van Gelder mono master tapes are held in the Concord Music Group archive (Concord acquired the Fantasy/Prestige catalogue). Analogue Productions worked under licence from Concord for their Prestige mono series. The DCC Compact Classics release (1995) also drew on the original analog masters. All credentialed modern reissues have used the original tapes; the DCC and AP both confirm this in their liner documentation.
 
-**The mono imperative:** Van Gelder was recording mono at Hackensack – he did not begin stereo recording until Englewood Cliffs. Any "stereo" copy is electronically rechanneled. The green-label Prestige rechanneled reissues create artificial panning that distorts the ensemble balance and should always be avoided. The AP 45rpm two-disc set (r3197967) is tagged "Stereo" on Discogs, which appears to be a cataloguing error – the AP Prestige series for this title was consistently mono, and the matrix confirms KPG mono mastering.
+**The mono imperative:** Van Gelder was recording mono at Hackensack – he did not begin stereo recording until Englewood Cliffs. Any "stereo" copy is electronically rechanneled. The green-label Prestige rechanneled reissues create artificial panning that distorts the ensemble balance and should always be avoided.
 
 **The RVG stamp:** Van Gelder hand-etched "RVG" in the deadwax of every pressing made from his original metalwork. This confirms the pressing is from original metalwork, not a later re-cut from tape. Prestige licensed several European labels using original metal parts (not tape copies), so European pressings with "RVG" hand-etched are sonically equivalent to US originals. If "RVG" is stamped rather than hand-etched, it indicates a later re-cut.
 
@@ -96,9 +96,9 @@ The 2022 repress (r22729826) uses 180g rather than 200g vinyl; matrix and master
 
 **Catalogue note:** Acoustic Sounds lists the current product under cat# APRJ 7079; early references show PRLP 7079. Both refer to the same Kevin Gray mastering.
 
-### DCC Compact Classics GZS-1062 180g 33rpm (1995) – the tube-cut predecessor
+### DCC Compact Classics LPZ-2008 180g 33rpm (1995) – the tube-cut predecessor
 
-**Cat. GZS-1062** | Format: single 180g LP, 33⅓, mono. **Mastered by Steve Hoffman on an all-vacuum tube cutting system; pressed on 100% Pure Virgin Vinyl by RTI.** Under licence from Fantasy. [Discogs r4085008](https://www.discogs.com/release/4085008-Sonny-Rollins-Saxophone-Colossus)
+**Cat. LPZ-2008** | Format: single 180g LP, 33⅓, mono. **Mastered by Steve Hoffman on an all-vacuum tube cutting system; pressed on 100% Pure Virgin Vinyl by RTI.** Under licence from Fantasy. [Discogs r4085008](https://www.discogs.com/release/4085008-Sonny-Rollins-Saxophone-Colossus)
 
 The DCC was the audiophile benchmark before the AP series. VinylReviews: "The DCC Heavy Vinyl pressing is a nice record. It's dramatically better than the '80s OJC." The Skeptical Audiophile confirms strong performance. Some copies are numbered.
 
@@ -106,7 +106,7 @@ The DCC was the audiophile benchmark before the AP series. VinylReviews: "The DC
 
 ### Analogue Productions 45rpm 2LP (2004) – the predecessor
 
-AP's earlier Prestige 45rpm series included *Saxophone Colossus* as a two-disc 45rpm set. Kevin Gray mastering, QRP pressing. [Discogs r3197967](https://www.discogs.com/release/3197967-Sonny-Rollins-Saxophone-Colossus) – note: this release is tagged "Stereo" on Discogs, which appears to be a cataloguing error; the AP Prestige series was mono for this title, and the deadwax matrix confirms KPG mono mastering. VinylReviews found the later 33rpm surpasses it in soundstage and depth; still excellent.
+AP's earlier Prestige 45rpm series included *Saxophone Colossus* as a two-disc 45rpm set. Kevin Gray mastered it at AcousTech, and it was pressed at RTI. [Discogs r3197967](https://www.discogs.com/release/3197967-Sonny-Rollins-Saxophone-Colossus) lists it as mono, catalogue AJAZ 7079. VinylReviews found the later 33rpm surpasses it in soundstage and depth; still excellent.
 
 ### OJC-291 1987 pressing – the budget analogue option
 
@@ -140,7 +140,7 @@ DOL releases are generally regarded with scepticism due to their unlicensed, dig
 
 **$$ (Affordable):** The [**AP 2022 repress APRJ 7079 180g**](https://www.discogs.com/release/22729826-Sonny-Rollins-Saxophone-Colossus) – Kevin Gray, AAA, QRP; still available new; definitive modern pressing.
 
-**$$$ (Mid-range):** The [**DCC GZS-1062**](https://www.discogs.com/release/4085008-Sonny-Rollins-Saxophone-Colossus) – Steve Hoffman tube-cut, all-analogue. Strong advocates; a genuine alternative to the AP for those who prefer tube mastering character.
+**$$$ (Mid-range):** The [**DCC LPZ-2008**](https://www.discogs.com/release/4085008-Sonny-Rollins-Saxophone-Colossus) – Steve Hoffman tube-cut, all-analogue. Strong advocates; a genuine alternative to the AP for those who prefer tube mastering character.
 
 **$$$$ (Premium):** A clean [**Bergenfield second pressing**](https://www.discogs.com/release/7230759-Sonny-Rollins-Saxophone-Colossus) with RVG hand-etched – original Van Gelder metalwork at a fraction of first-pressing price; sonically considered equivalent.
 
@@ -154,8 +154,8 @@ DOL releases are generally regarded with scepticism due to their unlicensed, dig
 |---|---|---|---|---|---|---|---|
 | **S** | AP 200g/180g mono 33rpm | APRJ 7079 | 2013/2022 | Mono, 33⅓, 200g/180g | Orig tapes → Kevin Gray, AAA, QRP | "Sonny Rollins nirvana"; gatefold tip-on | [r4403277](https://www.discogs.com/release/4403277-Sonny-Rollins-Saxophone-Colossus) / [r22729826](https://www.discogs.com/release/22729826-Sonny-Rollins-Saxophone-Colossus) |
 | **A** | Original yellow label, 446 W. 50th | PRLP 7079 | 1957 | Mono, 33⅓ | RVG / Abbey Manufacturing | First pressing; RVG hand-etched; groove wear pervasive | [Discogs](https://www.discogs.com/release/3934932-Sonny-Rollins-Saxophone-Colossus) |
-| **A** | DCC GZS-1062 180g | GZS-1062 | 1995 | Mono, 33⅓, 180g | Orig tapes → Steve Hoffman, tube cut, RTI | Tube-cut character; strong advocates | [Discogs](https://www.discogs.com/release/4085008-Sonny-Rollins-Saxophone-Colossus) |
-| **A** | AP 45rpm 2LP | APRJ 7079 | 2004 | Mono, 45rpm, 2×180g | Orig tapes → Kevin Gray, AAA, QRP | Excellent; superseded by 33rpm for soundstage; check mono tag | [Discogs](https://www.discogs.com/release/3197967-Sonny-Rollins-Saxophone-Colossus) |
+| **A** | DCC LPZ-2008 180g | LPZ-2008 | 1995 | Mono, 33⅓, 180g | Orig tapes → Steve Hoffman, tube cut, RTI | Tube-cut character; strong advocates | [Discogs](https://www.discogs.com/release/4085008-Sonny-Rollins-Saxophone-Colossus) |
+| **A** | AP 45rpm 2LP | AJAZ 7079 | 2004 | Mono, 45rpm, 2×180g | Orig tapes → Kevin Gray, AAA, RTI | Excellent; superseded by 33rpm for soundstage | [Discogs](https://www.discogs.com/release/3197967-Sonny-Rollins-Saxophone-Colossus) |
 | **B** | Bergenfield NJ second pressing | PRLP 7079 | c.1958 | Mono, 33⅓ | RVG / Abbey Manufacturing | Same metalwork as first press; much cheaper | [Discogs](https://www.discogs.com/release/7230759-Sonny-Rollins-Saxophone-Colossus) |
 | **B** | UK Esquire 32-045 | 32-045 | c.1958 | Mono, 33⅓ | RVG / Abbey metal parts | RVG hand-etched; shallow but genuine; £80–£200 | [Discogs](https://www.discogs.com/release/3934957-Sonny-Rollins-Saxophone-Colossus) |
 | **B** | Danish Metronome | Various | c.1957–60 | Mono, 33⅓ | RVG / Abbey metal parts | RVG confirmed hand-etched; excellent sound | [Discogs](https://www.discogs.com/release/7219516-Sonny-Rollins-Saxophone-Colossus) |
@@ -173,6 +173,6 @@ DOL releases are generally regarded with scepticism due to their unlicensed, dig
 - LondonJazzCollector, "Sonny Rollins: Saxophone Colossus (1956) Esquire": [https://londonjazzcollector.wordpress.com/2014/09/21/sonny-rollins-saxophone-colossus-1956-esquire/](https://londonjazzcollector.wordpress.com/2014/09/21/sonny-rollins-saxophone-colossus-1956-esquire/)
 - Deep Groove Mono, "Vinyl Spotlight: Sonny Rollins, Saxophone Colossus (Prestige 7079/7326) 'Gold Label' RVG Mono Pressing": [https://dgmono.com/2018/05/30/vinyl-spotlight-sonny-rollins-saxophone-colossus-prestige-gold-label-mono-reissue/](https://dgmono.com/2018/05/30/vinyl-spotlight-sonny-rollins-saxophone-colossus-prestige-gold-label-mono-reissue/)
 - The Skeptical Audiophile, Hot Stamper listing/review: [https://ontherecord.co/2025/04/28/copy-sonny-rollins-saxophone-colossus-dcc-and-cd-and-ojc/](https://ontherecord.co/2025/04/28/copy-sonny-rollins-saxophone-colossus-dcc-and-cd-and-ojc/)
-- Discogs release and community listings for all pressings referenced in the tier table above (original PRLP 7079 yellow label and Bergenfield pressings, AP mono 33rpm and 45rpm, DCC GZS-1062, UK Esquire, Danish Metronome, Dutch Artone, French Barclay, OJC-291, DOL773HB, PRLP 7326 gold label)
+- Discogs release and community listings for all pressings referenced in the tier table above (original PRLP 7079 yellow label and Bergenfield pressings, AP mono 33rpm and 45rpm, DCC LPZ-2008, UK Esquire, Danish Metronome, Dutch Artone, French Barclay, OJC-291, DOL773HB, PRLP 7326 gold label)
 - YouTube, 45 RPM Audiophile, "My Most Exciting Comparison So Far: Saxophon Colossus - US Original vs. Danish 1st vs. AP Prestige!": [https://www.youtube.com/watch?v=5HQmrg3wUmU](https://www.youtube.com/watch?v=5HQmrg3wUmU)
 - YouTube, Top 5 Records, "Sonny Rollins - Saxophone Colossus - Analogue Productions Vs Van Gelder Og Stamper (on NL vinyl)": [https://www.youtube.com/watch?v=9A6PhsBmE7M](https://www.youtube.com/watch?v=9A6PhsBmE7M)

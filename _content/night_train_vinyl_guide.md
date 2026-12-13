@@ -38,7 +38,7 @@ Near-mint originals remain attainable. The album sold well, so surviving copies 
 
 ## Verve Acoustic Sounds Series (2023)
 
-The [Acoustic Sounds edition](https://www.discogs.com/release/25980667-The-Oscar-Peterson-Trio-Night-Train), catalogue AVER 79601, is a 180g LP in a tip-on gatefold with a rice-paper inner sleeve. Ryan K. Smith mastered it at Sterling Sound from the original analog tapes, and it was pressed at Quality Record Pressings.
+The [Acoustic Sounds edition](https://www.discogs.com/release/25980667-The-Oscar-Peterson-Trio-Night-Train), catalogue B0033796-01, is a 180g LP in a tip-on gatefold with a rice-paper inner sleeve. Ryan K. Smith mastered it at Sterling Sound from the original analog tapes, and it was pressed at Quality Record Pressings.
 
 Owner reception is largely enthusiastic, describing dead-silent vinyl and strong harmonic richness. A meaningful number report warped copies, one of them going through four before keeping the least affected. A seller with an easy return policy matters here.
 
@@ -80,7 +80,7 @@ Owners report some later 1970s and 1980s [European Polydor-distributed pressings
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **A** | Verve Acoustic Sounds Series | AVER 79601 | 2023 | Stereo, 33⅓, 180g | Ryan K. Smith, Sterling Sound, from the original tapes. Pressed at QRP | Tip-on gatefold. Warped copies reported by a number of buyers | [Discogs](https://www.discogs.com/release/25980667-The-Oscar-Peterson-Trio-Night-Train) |
+| **A** | Verve Acoustic Sounds Series | B0033796-01 (SKU: AVER 79601) | 2023 | Stereo, 33⅓, 180g | Ryan K. Smith, Sterling Sound, from the original tapes. Pressed at QRP | Tip-on gatefold. Warped copies reported by a number of buyers | [Discogs](https://www.discogs.com/release/25980667-The-Oscar-Peterson-Trio-Night-Train) |
 | **A** | Speakers Corner | 009 8538 | 1998 | Stereo, 33⅓, 180g | Original analog tape | Out of print. Cleaner ride cymbal, less body than the Acoustic Sounds cut | [Discogs](https://www.discogs.com/release/372109-The-Oscar-Peterson-Trio-Night-Train) |
 | **A** | ORG Music 45rpm 2LP | ORG029 | 2009 | Stereo, 45rpm, 2×180g | Bernie Grundman, from the original tape. Pressed at Pallas | Numbered, 2,500 copies. Six tracks beyond the original LP | [Discogs](https://www.discogs.com/release/2657162-The-Oscar-Peterson-Trio-Night-Train) |
 | **B** | Verve original, stereo | V6-8538 | 1963 | Stereo, 33⅓ | Original 1963 mastering | Black Verve "T" labels. Attainable in clean condition | [Discogs](https://www.discogs.com/release/2705676-The-Oscar-Peterson-Trio-Night-Train) |

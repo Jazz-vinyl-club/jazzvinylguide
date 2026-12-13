@@ -6,7 +6,7 @@
 
 Both the original mono (A-5) and stereo (AS-5) are highly regarded. The stereo is the more commonly collected version; the mono is preferred by those who favour midrange density. All major modern reissues – Analogue Productions, Speakers Corner, and the Acoustic Sounds Series – are derived from the original analogue master tapes and differ primarily in character rather than quality. The Acoustic Sounds 180g (2021) is the current reference; the Speakers Corner (2003) is often preferred for its warmer character.
 
-**Best early pressing for audiophiles:** [Original Impulse! AS-5 stereo, orange/black label, Van Gelder stamp](https://www.discogs.com/release/12434112-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) – abstract cover (first state) or revised blue portrait cover.
+**Best early pressing for audiophiles:** [Original Impulse! AS-5 stereo, orange/black label, Van Gelder stamp](https://www.discogs.com/release/3188298-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) – abstract cover (first state) or revised blue portrait cover.
 
 **Best modern pressing for audiophiles:** [Acoustic Sounds Series 180g (2021)](https://www.discogs.com/release/19292413-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) – Ryan K. Smith, Sterling Sound, AAA, QRP.
 
@@ -54,7 +54,7 @@ The mono presents a more concentrated midrange and a tighter ensemble sound. Pre
 
 The stereo issue is the more commonly encountered and more widely collected of the two. Same orange/black label design, same RVG/Van Gelder stamp in deadwax. Matrix: **AS-5-A** / **AS-5-B**.
 
-The two cover states (abstract and revised blue portrait) both appear on original pressings. [Discogs r12434112](https://www.discogs.com/release/12434112-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) documents the revised cover variant with AS-5-A / AS-5-B matrices on the labels. The abstract cover first state is documented separately.
+The two cover states (abstract and revised blue portrait) both appear on original pressings. [Discogs r1172029](https://www.discogs.com/release/1172029-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) documents the revised cover variant with AS-5-A / AS-5-B matrices on the labels. The abstract cover first state is documented separately.
 
 ### Later Impulse! pressings
 
@@ -112,7 +112,7 @@ A 1981 Japanese pressing of *The Blues and the Abstract Truth* exists on the ABC
 
 **$$$$ (Premium):** The [**AP 45rpm 200g QRP (2010)**](https://www.discogs.com/release/2940887-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) – the upgraded pressing on quieter 200g QRP vinyl. Hi-Fi+ Recording = 10/10.
 
-**$$$$$ (Grail / Rare):** An original [**Impulse! AS-5 stereo orange/black label**](https://www.discogs.com/release/12434112-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) in honest VG+ with Van Gelder stamp – the definitive analogue original; blue portrait or abstract cover both acceptable.
+**$$$$$ (Grail / Rare):** An original [**Impulse! AS-5 stereo orange/black label**](https://www.discogs.com/release/3188298-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) in honest VG+ with Van Gelder stamp – the definitive analogue original; blue portrait or abstract cover both acceptable.
 
 ---
 
@@ -122,12 +122,12 @@ A 1981 Japanese pressing of *The Blues and the Abstract Truth* exists on the ABC
 |---|---|---|---|---|---|---|---|
 | **S** | Acoustic Sounds Series 180g | AS-5 | 2021 | Stereo, 33⅓, 180g | Orig tapes → Ryan K. Smith, Sterling Sound, AAA, QRP | Universally praised | [Discogs](https://www.discogs.com/release/19292413-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
 | **A** | AP 45rpm 2LP 200g QRP | AAIMP 5 | 2010 | Stereo, 45rpm, 2×200g | Orig tapes → Kevin Gray & Hoffman, AcousTech, AAA, QRP | Hi-Fi+ 10/10 | [Discogs](https://www.discogs.com/release/2940887-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
-| **A** | Original AS-5 stereo, orange/black label | AS-5 | 1961 | Stereo, 33⅓ | RVG / original Impulse! lacquer | Van Gelder stamp; abstract or portrait cover | [Discogs](https://www.discogs.com/release/12434112-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
+| **A** | Original AS-5 stereo, orange/black label | A-5-S / AS-5 | 1961 | Stereo, 33⅓ | RVG / original Impulse! lacquer | Van Gelder stamp; abstract or portrait cover | [Discogs](https://www.discogs.com/release/3188298-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
 | **B** | Speakers Corner 180g | IMP A-5 | 2003 | Stereo, 33⅓, 180g | Orig tapes → Kevin Gray, Pallas | Warmer/fuller than Acoustic Sounds | [Discogs](https://www.discogs.com/release/1700545-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
 | **B** | AP 45rpm 2LP 180g RTI | AAIMP 5 | 2009 | Stereo, 45rpm, 2×180g | Orig tapes → Kevin Gray & Hoffman, AcousTech, AAA, RTI | 1,500 numbered | [Discogs](https://www.discogs.com/release/3775239-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
 | **B** | Original A-5 mono, orange/black label | A-5 | 1961 | Mono, 33⅓ | RVG / original Impulse! lacquer | Van Gelder stamp; preferred for midrange density | [Discogs](https://www.discogs.com/release/3898087-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
 | **C** | Japanese ABC/Impulse! pressing | Various | 1981 | Stereo, 33⅓ | Licensed Japanese pressing | Dead-quiet vinyl | [Discogs](https://www.discogs.com/release/7218138) |
-| **C** | Later Impulse! black/red rim pressings | AS-5 | c.1968+ | Stereo, 33⅓ | RVG (if stamped) | Check deadwax | [Discogs](https://www.discogs.com/release/1172029-Oliver-Nelson-The-Blues-And-The-Abstract-Truth) |
+| **C** | Later Impulse! black/red rim pressings | AS-5 | c.1968+ | Stereo, 33⅓ | RVG (if stamped) | Check deadwax | – |
 | **D** | ABC/MCA/GRP reissues | Various | 1970s–90s | Stereo, 33⅓ | Various | Not recommended over Acoustic Sounds | – |
 | **F** | Generic EU reissues (DOL, Waxtime, etc.) | Various | 2000s+ | Various | Digital, unlicensed | Avoid | – |
 

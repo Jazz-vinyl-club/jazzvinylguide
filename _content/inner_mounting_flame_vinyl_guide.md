@@ -55,7 +55,7 @@ Released November 3, 1971. Single LP with gatefold sleeve and purple 9" × 10" S
 
 **Pitman, New Jersey:** [r9971709](https://www.discogs.com/release/9971709-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) and [r19608823](https://www.discogs.com/release/19608823-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) – The Pitman plant is generally considered on par with Terre Haute for this title. One reviewer: "As AAA as it gets if you're orthodox about it." Purple insert included.
 
-**Santa Maria, California:** [r14551678](https://www.discogs.com/release/14551678-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) – West Coast pressing; well reviewed but collector consensus gives a slight edge to Terre Haute and Pitman.
+**Santa Maria, California:** [r23477279](https://www.discogs.com/release/23477279-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) – West Coast pressing; well reviewed but collector consensus gives a slight edge to Terre Haute and Pitman.
 
 **Condition note:** Original pressings were extremely popular and were often played hard. Finding a genuinely VG+ or NM copy requires patience. The slightly distorted character noted by reviewers on any pressing is inherent to the recording, not a pressing defect. NM originals command a real premium over VG+ copies, with the exact gap varying by pressing plant and condition.
 
@@ -75,7 +75,7 @@ Discogs community is sharply divided. Positive: "Perfect pressing, nice packagin
 
 ### Friday Music 180g clear vinyl – the brighter modern alternative
 
-**Cat. KC 31067** | Format: 180g clear LP, 33⅓, stereo, gatefold. **Mastered by Joe Reagoso at Friday Music Studios, from the original analogue master tapes. Pressed at RTI.**
+**Cat. FRM 31067** | Format: 180g clear LP, 33⅓, stereo, gatefold. **Mastered by Joe Reagoso at Friday Music Studios, from the original analogue master tapes. Pressed at RTI.**
 
 The character is brighter and more present than the Speakers Corner – described by one reviewer comparing both as "lighter and brighter... for those with dull systems or well worn hearing will likely want to go that way." This is not a criticism in context: the original recording has an energetic, slightly forward quality and this cut renders this honestly. One Discogs reviewer: "I was going to mention I thought Friday Music version kicked ass." Gatefold jacket. [Discogs](https://www.discogs.com/release/9485353-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame)
 
@@ -118,11 +118,11 @@ A 1972 UK and Netherlands pressing (**CBS S 64717**) followed roughly a year aft
 | **A** | Original US Columbia KC 31067, Terre Haute (TH) | KC 31067 | 1971 | Stereo, 33⅓ | AAA, Don Puluse/Columbia | "IT" deadwax; purple insert | [Discogs](https://www.discogs.com/release/557286-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
 | **A** | Original US Columbia KC 31067, Pitman (NJ) | KC 31067 | 1971 | Stereo, 33⅓ | AAA, Don Puluse/Columbia | Purple insert; "as AAA as it gets" | [Discogs](https://www.discogs.com/release/9971709-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
 | **B** | Speakers Corner 180g | SC 31067 | 2008 | Stereo, 33⅓, 180g | Orig tapes → Heinz Gäde, HCB-EBS, Pallas | Pure analogue; quiet signal level; divided reviews | [Discogs](https://www.discogs.com/release/1718798-The-Mahavishnu-Orchestra-with-John-McLaughlin-The-Inner-Mounting-Flame) |
-| **B** | Friday Music 180g clear vinyl | KC 31067 | 2015 | Stereo, 33⅓, 180g | Orig tapes → Joe Reagoso, RTI | Brighter character; gatefold | [Discogs](https://www.discogs.com/release/9485353-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
+| **B** | Friday Music 180g clear vinyl | FRM 31067 | 2015 | Stereo, 33⅓, 180g | Orig tapes → Joe Reagoso, RTI | Brighter character; gatefold | [Discogs](https://www.discogs.com/release/9485353-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
 | **B** | Japanese CBS/Sony SOPL series | SOPL-10 | 1971–72 | Stereo, 33⅓ | Licensed Japanese pressing | Early SOPL = simultaneous with US; "sounds amazing" | [Discogs](https://www.discogs.com/release/4183685-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
 | **C** | UK/Netherlands CBS pressing | S 64717 | 1972 | Stereo, 33⅓ | Licensed European pressing, plain orange label | Made in England; 1st UK issue; no specific audiophile distinction documented | [Discogs](https://www.discogs.com/release/519402-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
-| **C** | Japanese CBS/Sony 1976 reissue | 25AP 655 | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | Good quality; easier to find | [Discogs](https://www.discogs.com/release/2623855-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
-| **C** | Original US Columbia, Santa Maria (SM) | KC 31067 | 1971 | Stereo, 33⅓ | AAA, Don Puluse/Columbia | Slight collector preference for TH/Pitman | [Discogs](https://www.discogs.com/release/14551678-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
+| **C** | Japanese CBS/Sony 1976 reissue | 23AP 97 | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | Good quality; easier to find | [Discogs](https://www.discogs.com/release/2623855-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
+| **C** | Original US Columbia, Santa Maria (SM) | KC 31067 | 1971 | Stereo, 33⅓ | AAA, Don Puluse/Columbia | Slight collector preference for TH/Pitman | [Discogs](https://www.discogs.com/release/23477279-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame) |
 | **C** | 1970s US Columbia reissue | PC 31067 | 1970s | Stereo, 33⅓ | Columbia domestic reissue | Budget option; early stampers competitive | [Discogs](https://www.discogs.com/release/4923574-Mahavishnu-Orchestra-The-Inner-Mounting-Flame) |
 | **D** | Generic EU budget reissues (DOL, MOV, etc.) | Various | 2000s+ | Various | Digital or unverified | Not recommended; typically under $20 | – |
 
@@ -131,4 +131,4 @@ A 1972 UK and Netherlands pressing (**CBS S 64717**) followed roughly a year aft
 - Discogs (master): [https://www.discogs.com/master/72307-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame](https://www.discogs.com/master/72307-The-Mahavishnu-Orchestra-With-John-McLaughlin-The-Inner-Mounting-Flame)
 - Wikipedia, "The Inner Mounting Flame": [https://en.wikipedia.org/wiki/The_Inner_Mounting_Flame](https://en.wikipedia.org/wiki/The_Inner_Mounting_Flame)
 - Progrography, "Review: The Mahavishnu Orchestra with John McLaughlin: The Inner Mounting Flame (1971)": [https://progrography.com/mahavishnu-orchestra/review-the-mahavishnu-orchestra-with-john-mclaughlin-the-inner-mounting-flame-1971/](https://progrography.com/mahavishnu-orchestra/review-the-mahavishnu-orchestra-with-john-mclaughlin-the-inner-mounting-flame-1971/)
-- Discogs release and community listings for all pressings referenced in the tier table above (original KC 31067 Terre Haute/Pitman/Santa Maria, Speakers Corner SC 31067, Friday Music, Japanese CBS/Sony SOPL-10 and 25AP 655, UK/Netherlands CBS S 64717, 1970s US reissue PC 31067)
+- Discogs release and community listings for all pressings referenced in the tier table above (original KC 31067 Terre Haute/Pitman/Santa Maria, Speakers Corner SC 31067, Friday Music, Japanese CBS/Sony SOPL-10 and 23AP 97, UK/Netherlands CBS S 64717, 1970s US reissue PC 31067)

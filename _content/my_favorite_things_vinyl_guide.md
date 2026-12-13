@@ -11,7 +11,7 @@ The stereo mix is hard-panned – saxophone and piano split far left and right �
 
 **Best early pressing for audiophiles:** [Original mono Atlantic A-1361 white-fan label](https://www.discogs.com/master/46560-John-Coltrane-My-Favorite-Things) – ankh deadwax, no ® symbol; hum-free, unified ensemble.
 
-**Best modern pressing for audiophiles:** [ORG Music ORGM-1080 45rpm 2LP](https://www.discogs.com/release/5109867-John-Coltrane-My-Favorite-Things) – Bernie Grundman, AAA, Pallas; the decade-long benchmark.
+**Best modern pressing for audiophiles:** [ORG Music ORGM-1080 45rpm 2LP](https://www.discogs.com/release/4381329-John-Coltrane-My-Favorite-Things) – Bernie Grundman, AAA, Pallas; the decade-long benchmark.
 
 **Best-value modern:** [Rhino/Atlantic 60th Anniversary R1 666923](https://www.discogs.com/release/23290832-John-Coltrane-My-Favorite-Things) – Kevin Gray, AAA, includes the rediscovered mono master.
 
@@ -116,7 +116,7 @@ With only 300 copies and ERC's customary audiophile-grade process, this is a col
 
 **1975 Monarch pressing (stereo):** One Discogs community member who compared the ORG 45 and AP 45 concluded they prefer the 1975 Monarch pressing above both: "the high-pitched instruments and piano sound much fresher." This is a minority but noteworthy view; the vintage lacquer character of mid-1970s Atlantic reissues occasionally earns passionate defenders.
 
-**Japanese pressings:** Atlantic Japan/Victor Japan pressings from the late 1970s–early 1980s (P-6030A, P-7505A series) carry the standard praise for Japanese vinyl quality – dead-quiet surfaces, faithful reproduction. One Discogs reviewer: "Such a clean sounding pressing on my good sound system. Love the sound stage." Typically found with obi strip.
+**Japanese pressings:** Warner-Pioneer pressings from the 1970s (P-6030A from 1971, P-7505A from 1976) carry the standard praise for Japanese vinyl quality – dead-quiet surfaces, faithful reproduction. One [owner of the 1976 pressing](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things): "Such a clean sounding pressing on my good sound system. Love the sound stage." Typically found with obi strip.
 
 **Back-catalogue 33rpm Rhino (late 1990s–2000s):** Standard-weight, variable quality. The Tom Port/Better Records community occasionally finds standout copies but overall these are not recommended over the 2010 Grundman 180g.
 
@@ -162,7 +162,7 @@ The 2022 Kevin Gray 60th Anniversary 2LP gives most listeners their best practic
 
 **$$$ (Mid-range):** The [**AP Atlantic 75 45rpm 2LP (AAPA 011-45)**](https://www.discogs.com/release/30049555-John-Coltrane-My-Favorite-Things) is the current new-production pinnacle for stereo listening, combining Ryan K. Smith's Sterling Sound mastering with QRP pressing and Stoughton packaging. Buy this if you want the best available stereo presentation from new stock.
 
-**$$$$$ (Grail / Rare):** The [**ORG Music 45rpm 2LP (ORGM-1080)**](https://www.discogs.com/release/5109867-John-Coltrane-My-Favorite-Things) on the resale market remains competitive with the AP as a pure-sonic proposition, if you can accept the poor jacket. Grundman's take on this recording has a loyal following. A [**NM white-fan mono A-1361**](https://www.discogs.com/release/13040821-John-Coltrane-My-Favorite-Things) original also becomes accessible in this range – the holy grail for mono enthusiasts, offering a listening experience the modern reissues approximate but cannot fully replicate.
+**$$$$$ (Grail / Rare):** The [**ORG Music 45rpm 2LP (ORGM-1080)**](https://www.discogs.com/release/4381329-John-Coltrane-My-Favorite-Things) on the resale market remains competitive with the AP as a pure-sonic proposition, if you can accept the poor jacket. Grundman's take on this recording has a loyal following. A [**NM white-fan mono A-1361**](https://www.discogs.com/release/13040821-John-Coltrane-My-Favorite-Things) original also becomes accessible in this range – the holy grail for mono enthusiasts, offering a listening experience the modern reissues approximate but cannot fully replicate.
 
 **$$$$$ (Grail / Rare):** Genuine [**first-pressing white-fan mono with ankh deadwax**](https://www.discogs.com/release/13040821-John-Coltrane-My-Favorite-Things) in NM condition; or the **ERC true mono** if a copy can be found. Both represent the highest collector tier for this album.
 
@@ -178,15 +178,15 @@ The 2022 Kevin Gray 60th Anniversary 2LP gives most listeners their best practic
 | **S** | ERC true mono | ERC 2021 | 2021 | Mono, 33⅓ | Original mono master tape, ERC London lacquer | 300 copies | – |
 | **S** | Rhino High Fidelity mono | 2026 SYEOR breakout | 2025/2026 | Mono, 33⅓, 180g | Original mono master tape → Kevin Gray, Optimal | New/independent cut vs. 60th Anniversary; near-identical, marginally quieter | – |
 | **A** | AP Atlantic 75 45rpm 2LP | AAPA 011-45 | 2024 | Stereo, 45rpm, 2×180g | Original master → Ryan K. Smith, AAA, QRP | Current stereo pinnacle | [Discogs](https://www.discogs.com/release/30049555-John-Coltrane-My-Favorite-Things) |
-| **A** | ORG Music 45rpm 2LP | ORGM-1080 | 2013 | Stereo, 45rpm, 2×180g | Original tapes → Bernie Grundman, AAA, Pallas | Former benchmark; poor jacket | [Discogs](https://www.discogs.com/release/5109867-John-Coltrane-My-Favorite-Things) |
+| **A** | ORG Music 45rpm 2LP | ORGM-1080 | 2013 | Stereo, 45rpm, 2×180g | Original tapes → Bernie Grundman, AAA, Pallas | Former benchmark; poor jacket | [Discogs](https://www.discogs.com/release/4381329-John-Coltrane-My-Favorite-Things) |
 | **A** | Rhino 60th Anniv. 2LP (Stereo+Mono) | R1 666923 | 2022 | Mono + Stereo, 33⅓, 2×180g | Original tapes → Kevin Gray at Cohearent, Optimal | Best value; includes original mono master | [Discogs](https://www.discogs.com/release/23290832-John-Coltrane-My-Favorite-Things) |
 | **B** | Original mono white-fan, with ® | A-1361 | 1961 | Mono, 33⅓ | Second mono pressing | Very close to first | [Discogs](https://www.discogs.com/release/4632226-John-Coltrane-My-Favorite-Things) |
 | **B** | Rhino/Grundman 180g 33rpm | SD-1361 | 2010 | Stereo, 33⅓, 180g | Original tapes → Bernie Grundman, AAA, Optimal | Better packaged than ORG; same mastering | [Discogs](https://www.discogs.com/release/3897169-John-Coltrane-My-Favorite-Things) |
 | **C** | Original stereo SD-1361 white-fan | SD-1361 | 1961 | Stereo, 33⅓ | 1961 Atlantic lacquer | Hard-panned; vintage character | [Discogs](https://www.discogs.com/release/4186775-John-Coltrane-My-Favorite-Things) |
-| **C** | Japanese Warner-Pioneer P-7505A | P-7505A | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | "Sounds like it was recorded yesterday" | [Discogs](https://www.discogs.com/release/4055226-John-Coltrane-My-Favorite-Things) |
-| **C** | Japanese Warner-Pioneer P-6030A | P-6030A | 1972 | Stereo, 33⅓ | Licensed Japanese pressing | Earlier pressing; ¥1,800 obi; "phenomenal pressing" | [Discogs](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things) |
+| **C** | Japanese Warner-Pioneer P-7505A | P-7505A | 1976 | Stereo, 33⅓ | Licensed Japanese pressing | "Such a clean sounding pressing" | [Discogs](https://www.discogs.com/release/2929861-John-Coltrane-My-Favorite-Things) |
+| **C** | Japanese Warner-Pioneer P-6030A | P-6030A | 1971 | Stereo, 33⅓ | Licensed Japanese pressing | Earlier pressing; ¥1,800 obi; "phenomenal pressing" | [Discogs](https://www.discogs.com/release/16879950-John-Coltrane-My-Favorite-Things) |
 | **C** | Black-fan mono or stereo variants | A-1361 / SD-1361 | 1962–66 | Mono or stereo, 33⅓ | Later Atlantic lacquers | Still decent; often oversold as "originals" | [Discogs](https://www.discogs.com/release/8509196-John-Coltrane-My-Favorite-Things) |
-| **D** | 1970s orange/green Atlantic represses | SD-1361 | 1970s | Stereo, 33⅓ | Oil-crisis vinyl; late lacquers | Budget listening only | [Discogs](https://www.discogs.com/release/410609-John-Coltrane-My-Favorite-Things) |
+| **D** | 1970s orange/green Atlantic represses | SD-1361 | 1970s | Stereo, 33⅓ | Oil-crisis vinyl; late lacquers | Budget listening only | [Discogs](https://www.discogs.com/release/2952915-John-Coltrane-My-Favorite-Things) |
 | **F** | EU grey-market (DOL, Waxtime, etc.) | Various | 2010s+ | Various | CD/digital rip | Not licensed; no tape access | – |
 | **F** | Black-fan pressings sold as "originals" | A-1361 / SD-1361 | 1962–66 | Varies | Later lacquers | Often misrepresented; verify white fan for true originals | – |
 
