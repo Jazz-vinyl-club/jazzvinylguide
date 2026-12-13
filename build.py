@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-import json, os, re, sys, urllib.request, urllib.error, urllib.parse
-from datetime import datetime
+import functools, json, os, re, subprocess, sys, urllib.request, urllib.error, urllib.parse
+from datetime import datetime, timezone
 
 try:
     import markdown
@@ -14,7 +14,6 @@ OUTPUT_DIR    = BASE_DIR
 ALBUMS_FILE   = os.path.join(BASE_DIR, "albums.json")
 MARKET_FILE   = os.path.join(BASE_DIR, "market_data.json")
 GITHUB_BASE   = "https://github.com/Jazz-vinyl-club/jazzvinylguide/edit/main/_content"
-GITHUB_API    = "https://api.github.com/repos/Jazz-vinyl-club/jazzvinylguide/commits"
 
 # Low-to-high, matches fetch_market_data.py's CONDITIONS list exactly --
 # both must stay in sync since this reads that script's output. Kept as the
@@ -334,22 +333,57 @@ def get_itunes_cover_url(artist, title, cache):
         print(f"    (iTunes cover lookup failed for {artist} - {title}: {e})")
         return None
 
-def get_last_updated(content_file):
-    """Fetch last commit date for a file from GitHub API, as an ISO-8601
-    date (YYYY-MM-DD) -- used for machine-readable metadata (sitemap
-    <lastmod>, structured-data dateModified), not for display."""
+def run_git(*args, timeout=120):
+    """Run git in the repo and return its output. Raises on any failure."""
+    return subprocess.run(["git", *args], cwd=BASE_DIR, capture_output=True,
+                          encoding="utf-8", timeout=timeout, check=True).stdout
+
+
+@functools.lru_cache(maxsize=None)
+def full_history_available():
+    """True if this checkout has the full commit history. A shallow clone is
+    completed first; if that fails, history is left blank rather than shown
+    with wrong dates, and the build log says why."""
     try:
-        url = f"{GITHUB_API}?path=_content/{content_file}&per_page=1"
-        req = urllib.request.Request(url, headers={"Accept": "application/vnd.github.v3+json"})
-        with urllib.request.urlopen(req, timeout=5) as r:
-            commits = json.loads(r.read())
-            if commits:
-                date_str = commits[0]['commit']['committer']['date']
-                dt = datetime.strptime(date_str, "%Y-%m-%dT%H:%M:%SZ")
-                return dt.strftime("%Y-%m-%d")
-    except Exception:
-        pass
-    return None
+        if run_git("rev-parse", "--is-shallow-repository").strip() == "true":
+            print("  Shallow checkout: fetching full git history...")
+            run_git("fetch", "--unshallow", "--quiet", "origin")
+        return True
+    except (OSError, subprocess.SubprocessError) as e:
+        detail = (getattr(e, "stderr", "") or str(e)).strip()
+        print(f"  WARNING: commit history unavailable, so guide dates and "
+              f"update logs will be blank: {detail}")
+        return False
+
+
+@functools.lru_cache(maxsize=None)
+def get_commits(content_file):
+    """Every commit that changed a content file, most recent first, read from
+    the local git checkout. Empty if the history isn't available."""
+    if not full_history_available():
+        return []
+    try:
+        log = run_git("log", "-z", "--format=%H%n%ct%n%B", "--", f"_content/{content_file}")
+    except (OSError, subprocess.SubprocessError) as e:
+        print(f"  WARNING: could not read history for {content_file}: {e}")
+        return []
+    commits = []
+    for record in filter(None, log.split("\0")):
+        sha, timestamp, message = record.split("\n", 2)
+        commits.append({
+            "sha": sha[:7],
+            "when": datetime.fromtimestamp(int(timestamp), timezone.utc),
+            "message": message.strip(),
+        })
+    return commits
+
+
+def get_last_updated(content_file):
+    """Date (YYYY-MM-DD) of the last commit to a content file, or None. Used
+    for machine-readable dates (sitemap <lastmod>, structured-data
+    dateModified), not for display."""
+    commits = get_commits(content_file)
+    return commits[0]["when"].strftime("%Y-%m-%d") if commits else None
 
 def site_header():
     return '''<header class="site-header">
@@ -647,39 +681,12 @@ def build_album(album, last_updated=None, all_albums=None, itunes_cache=None):
     print(f"  ✓ albums/{slug}.html")
 
 
-def fetch_full_commit_history(filename):
-    """Fetch full commit history (sha, date, message) for a content file from GitHub API.
-    Returns a list of dicts, most recent first. Empty list on any failure."""
-    try:
-        tok = os.environ.get("GITHUB_TOKEN", "")
-        api_url = GITHUB_API + "?path=_content/" + filename + "&per_page=100"
-        hdr = {"Accept": "application/vnd.github.v3+json"}
-        if tok:
-            hdr["Authorization"] = "token " + tok
-        req = urllib.request.Request(api_url, headers=hdr)
-        with urllib.request.urlopen(req, timeout=10) as r:
-            commits = json.loads(r.read())
-        out = []
-        for c in commits:
-            date_str = c["commit"]["committer"]["date"]
-            dt = datetime.strptime(date_str, "%Y-%m-%dT%H:%M:%SZ")
-            out.append({
-                "sha": c["sha"][:7],
-                "date": dt.strftime("%B %d, %Y"),
-                "time": dt.strftime("%H:%M UTC"),
-                "message": c["commit"]["message"],
-            })
-        return out
-    except Exception:
-        return []
-
-
 def build_changelog(album):
     """Build the hidden per-album changelog page at /albums/<slug>-changelog.html.
     Not linked from primary nav; reachable from status.html and a subtle link
     on the album page itself."""
     slug, title = album["slug"], album["title"]
-    commits = fetch_full_commit_history(album["content_file"])
+    commits = get_commits(album["content_file"])
     if not commits:
         rows = "<tr><td colspan=\"3\">No commit history available.</td></tr>"
     else:
@@ -692,8 +699,8 @@ def build_changelog(album):
                 for m in c["message"].split("\n") if m.strip()
             )
             rows += (
-                "<tr><td class=\"changelog-date\">" + c["date"] + "<br>"
-                "<span class=\"changelog-time\">" + c["time"] + "</span></td>"
+                "<tr><td class=\"changelog-date\">" + c["when"].strftime("%B %d, %Y") + "<br>"
+                "<span class=\"changelog-time\">" + c["when"].strftime("%H:%M UTC") + "</span></td>"
                 "<td class=\"changelog-version\">" + version_label
                 + " <span class=\"changelog-sha\">(" + c["sha"] + ")</span></td>"
                 "<td class=\"changelog-notes\">" + msg_html + "</td></tr>\n"
@@ -714,24 +721,15 @@ def build_changelog(album):
     print(f"  ✓ albums/{slug}-changelog.html")
 
 
-def fetch_commit_history(filename):
-    """Fetch full commit history for a content file from GitHub API."""
-    try:
-        import os as _os
-        tok = _os.environ.get("GITHUB_TOKEN", "")
-        api_url = GITHUB_API + "?path=_content/" + filename + "&per_page=100"
-        hdr = {"Authorization": "token " + tok, "Accept": "application/vnd.github.v3+json"}
-        req = urllib.request.Request(api_url, headers=hdr)
-        with urllib.request.urlopen(req, timeout=10) as r:
-            commits = json.loads(r.read())
-        if not commits:
-            return None, None, []
-        first = commits[-1]["commit"]["committer"]["date"][:10]
-        last  = commits[0]["commit"]["committer"]["date"][:10]
-        messages = [c["commit"]["message"].lower() for c in commits]
-        return first, last, messages
-    except Exception:
+def summarize_history(content_file):
+    """First and last commit dates plus lowercased messages, for the status page."""
+    commits = get_commits(content_file)
+    if not commits:
         return None, None, []
+    first = commits[-1]["when"].strftime("%Y-%m-%d")
+    last = commits[0]["when"].strftime("%Y-%m-%d")
+    return first, last, [c["message"].lower() for c in commits]
+
 
 def classify_status(first, last, messages):
     """Dynamically classify a guide's status from its commit history."""
@@ -748,7 +746,7 @@ def build_status(albums):
     print("  Building status page...")
     rows = ""
     for a in albums:
-        first, last, messages = fetch_commit_history(a["content_file"])
+        first, last, messages = summarize_history(a["content_file"])
         updated, is_rewrite, is_manual_fc, is_auto_fc = classify_status(first, last, messages)
         d = last or ""
         if is_rewrite:
@@ -768,7 +766,6 @@ def build_status(albums):
         rows += ("<tr><td>" + link + history_link + "</td><td>" + a["artist"] + "</td>"
                  + "<td class=\"status-date\">" + (first or "&#8212;") + "</td>"
                  + dc + fc + "</tr>\n")
-    from datetime import datetime, timezone
     gen = datetime.now(timezone.utc).strftime("%B %d, %Y at %H:%M UTC")
     body = (
         "<div class=\"status-page\">"
@@ -811,7 +808,6 @@ def print_build_provenance():
     """Print what this build is actually reading, so a deploy log proves which
     content was compiled. A stale checkout or cache shows up here immediately."""
     import hashlib
-    import subprocess
     try:
         head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=BASE_DIR,
                               capture_output=True, text=True).stdout.strip()
@@ -845,11 +841,6 @@ def main():
         print("Building all pages...")
         build_index(albums, itunes_cache=itunes_cache)
         build_status(albums)
-        # One GitHub API call per album, not two (build_album's Article
-        # dateModified and build_sitemap's <lastmod> used to each fetch this
-        # independently - up to 100 calls in one build, well past GitHub's
-        # 60/hour unauthenticated rate limit, so most silently failed and
-        # lastmod/dateModified were near-always empty).
         lastmod_by_file = {a['content_file']: get_last_updated(a['content_file']) for a in albums}
         build_sitemap(albums, lastmod_by_file)
         for a in albums:
