@@ -4,7 +4,7 @@
 **Status:** 50 album guides complete, fact-checked, price-cleaned, and SEO-optimized. Mechanical audit passing all checks (50/50). Mobile-responsive. New branding live.
 **Repository:** https://github.com/Jazz-vinyl-club/jazzvinylguide (main branch)
 **Site:** https://jazzvinylguide.com
-**Deployment:** Netlify (manual deploy — autodeploy is off to manage build credits; push to `main`, then trigger a deploy from the Netlify dashboard)
+**Deployment:** Netlify (pushes to `main` don't deploy, to save credits; see "To deploy" below)
 
 This document is committed to the repo root so any future session (in any chat, any Claude Project) can `git pull` and read it fresh, rather than relying on a stale attachment. **If you're starting a new chat for a specific piece of this project, read the "Open Threads" section below first** — it's written so each thread can be picked up independently.
 
@@ -59,7 +59,14 @@ python3 build.py <slug>       # builds just one album (faster iteration)
 
 This reads all 50 `.md` files, converts Markdown → HTML, generates `sitemap.xml`, resolves cover art (see below), and writes everything to the repo root / `albums/`. **No external API calls required for a basic build** — but a full build *does* call the iTunes Search API (for cover art fallback on albums without a working mbid), which degrades gracefully if unreachable. Guide dates and update logs come from the local git history, so no GitHub token is needed.
 
-**Push to `main`** → go to the Netlify dashboard and trigger a manual deploy (autodeploy is intentionally off).
+**Push to `main`** does not deploy. Each production deploy costs Netlify credits, so the `ignore` rule in `netlify.toml` skips it. Only deploy when the site owner asks.
+
+**To deploy**, change `.netlify-deploy` in the last commit pushed to `main`. Everything merged since the last deploy goes live together:
+
+```bash
+echo "deploy trigger $(date +%s)" > .netlify-deploy
+git commit -m "Deploy site" .netlify-deploy && git push origin main
+```
 
 ---
 
@@ -188,7 +195,7 @@ python3 build.py                                    # full local build
 python3 scripts/full_audit.py                       # mechanical audit, all 50
 python3 scripts/full_audit.py --no-network           # skip live link checks
 git add -A && git commit -m "message" && git push origin main
-# then: trigger a manual deploy from the Netlify dashboard
+# this does not deploy: see "To deploy" above
 ```
 
 ---
