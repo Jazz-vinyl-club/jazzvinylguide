@@ -62,7 +62,7 @@ The original 2017 pressing with its Impex seal intact commands a modest premium 
 
 ## Other reissues
 
-[Columbia Special Products JCS 8765](https://www.discogs.com/release/2665083-Thelonious-Monk-Monks-Dream) (1973) is a budget-line "Collectors' Series" reissue, distinct from the standard-catalogue CS 8765. No sound reviews of it have surfaced.
+[Columbia Special Products JCS 8765](https://www.discogs.com/release/2662321-Thelonious-Monk-Monks-Dream) (1973) is a budget-line "Collectors' Series" reissue, distinct from the standard-catalogue CS 8765. No sound reviews of it have surfaced.
 
 That distinction matters when buying secondhand, since both carry 8765 in the catalogue number.
 
@@ -84,7 +84,7 @@ Later 1970s and 1980s Columbia reissues on orange and subsequent label designs w
 | **A** | Impex Records 180g | IMP6014 | 2017 | Stereo, 33⅓, 180g | Kevin Gray, Cohearent Audio, from the original tapes. Pressed at RTI | HiFi+ 10/10. Fremer 9/10. Sealed first pressing carries a premium | [Discogs](https://www.discogs.com/release/11537615-The-Thelonious-Monk-Quartet-Monks-Dream) |
 | **B** | Columbia original, stereo | CS 8765 | 1963 | Stereo, 33⅓ | Original 1963 mastering | Two-eye "360 Sound" labels. Attainable given the large original run | [Discogs](https://www.discogs.com/release/1465575-The-Thelonious-Monk-Quartet-Monks-Dream) |
 | **B** | Columbia original, mono | CL 1965 | 1963 | Mono, 33⅓ | Original 1963 mastering | Two-eye labels | [Discogs](https://www.discogs.com/release/735430-The-Thelonious-Monk-Quartet-Monks-Dream) |
-| **C** | Columbia Special Products, "Collectors' Series" | JCS 8765 | 1973 | Stereo, 33⅓ | Budget reissue line | No sound reviews found. Easily confused with CS 8765 | [Discogs](https://www.discogs.com/release/2665083-Thelonious-Monk-Monks-Dream) |
+| **C** | Columbia Special Products, "Collectors' Series" | JCS 8765 | 1973 | Stereo, 33⅓ | Budget reissue line | No sound reviews found. Easily confused with CS 8765 | [Discogs](https://www.discogs.com/release/2662321-Thelonious-Monk-Monks-Dream) |
 | **C** | Later Columbia reissues | CS 8765 | 1970s–80s | Stereo, 33⅓ | Later-generation metalwork | Budget listening copies | – |
 
 ## References

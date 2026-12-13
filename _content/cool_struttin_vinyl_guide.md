@@ -6,7 +6,7 @@
 
 Originals are among the most expensive records in the Blue Note catalogue, so the practical question is which alternative to buy. Three modern editions exist, two from Music Matters and one from Blue Note, all cut by Kevin Gray. A later Liberty-era pressing is a fourth route that keeps Rudy Van Gelder's original mono cut.
 
-**Best early pressing for audiophiles:** An original [Blue Note BLP 1588 or BST 81588](https://www.discogs.com/release/6502013), scarce and expensive.
+**Best early pressing for audiophiles:** An original [Blue Note BLP 1588 or BST 81588](https://www.discogs.com/release/1445362), scarce and expensive.
 
 **Best modern pressing for audiophiles:** Contested between the Music Matters 45rpm, the Music Matters 33⅓ and the Blue Note Classic Vinyl Edition.
 
@@ -60,14 +60,14 @@ The price gap is real, with Music Matters copies well past $100 against roughly 
 
 **$$$$:** A Liberty-era pressing with the RVG stamp confirmed, or the [Music Matters 33⅓ edition](https://elusivedisc.com/sonny-clark-cool-struttin-180g-lp).
 
-**$$$$$:** The [Music Matters 45rpm](https://elusivedisc.com/sonny-clark-cool-struttin-numbered-limited-edition-180g-45rpm-2lp/), or an original [BLP 1588 or BST 81588](https://www.discogs.com/release/6502013).
+**$$$$$:** The [Music Matters 45rpm](https://elusivedisc.com/sonny-clark-cool-struttin-numbered-limited-edition-180g-45rpm-2lp/), or an original [BLP 1588 or BST 81588](https://www.discogs.com/release/1445362).
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
 | **S** | Music Matters 45rpm | BST 81588 (MM) | – | Stereo, 45rpm, 2×180g | Kevin Gray and Steve Hoffman, AcousTech. Pressed at RTI | Numbered, 3,500 copies | – |
-| **A** | Blue Note original | BLP 1588 / BST 81588 | 1958 | Mono and stereo, 33⅓ | Rudy Van Gelder | First pressing. Second most valuable title in the catalogue by auction activity | [Discogs](https://www.discogs.com/release/6502013) |
+| **A** | Blue Note original | BLP 1588 / BST 81588 | 1958 | Mono and stereo, 33⅓ | Rudy Van Gelder | First pressing. Second most valuable title in the catalogue by auction activity | [Discogs](https://www.discogs.com/release/1445362) |
 | **A** | Music Matters 33⅓ | BST 81588 (MM) | 2014 | Stereo, 33⅓, 180g | Kevin Gray, Cohearent Audio | Separate, later single-LP edition | – |
 | **A** | Blue Note Classic Vinyl Edition | BST 81588 | 2021 | Stereo, 33⅓, 180g | Kevin Gray, all-analog. Pressed at Optimal | Same engineer and tapes as Music Matters. Not tested in the volume-matched comparison | – |
 | **B** | Liberty-era pressing with RVG stamp | BLP 1588 | c. 1966 onwards | Mono, 33⅓ | Rudy Van Gelder, original cut retained | Check for the RVG stamp in the dead wax | – |

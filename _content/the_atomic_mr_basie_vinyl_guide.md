@@ -46,7 +46,7 @@ The [Classic Records 200g QUIEX SV-P pressing](https://www.discogs.com/release/3
 
 A 180g reissue catalogued JWR 4500 appears on the [Discogs master](https://www.discogs.com/master/303975-Count-Basie-Orchestra-The-Atomic-Mr-Basie). Owner comments report a different track sequence from the original, with four tracks moved between sides. It is not the 1958 program in its 1958 order.
 
-A [2019 180g coloured-vinyl edition](https://www.discogs.com/release/13406201-Count-Basie-The-Atomic-Mr-Basie), catalogue 144489.1151.009, is listed as orange. One owner reports receiving white vinyl with heavy surface noise. A [2009 180g reissue](https://www.discogs.com/release/2683284-Count-Basie-The-Atomic-Mr-Basie) also exists, with no published review found.
+A [2019 180g coloured-vinyl edition](https://www.discogs.com/release/13406201-Count-Basie-The-Atomic-Mr-Basie), from WaxTime In Color, catalogue 950671, is listed as orange. One owner reports receiving white vinyl with heavy surface noise. A [2009 180g reissue](https://www.discogs.com/release/2683284-Count-Basie-The-Atomic-Mr-Basie) also exists, with no published review found.
 
 ## Buyer's guide by budget
 
@@ -62,9 +62,9 @@ A [2019 180g coloured-vinyl edition](https://www.discogs.com/release/13406201-Co
 |---|---|---|---|---|---|---|---|
 | **A** | Classic Records 200g QUIEX SV-P | R-52003 (Classic reissue) | – | Mono, 33⅓, 200g | Bernie Grundman, confirmed by "BG" in the runout | Super Vinyl Profile pressing | [Discogs](https://www.discogs.com/release/3080100) |
 | **A** | Roulette (US original) | R-52003 | 1958 | Mono, 33⅓ | Roulette lacquer | First pressing. Eleven tracks in the original sequence | [Discogs](https://www.discogs.com/release/2000393) |
-| **C** | Coloured-vinyl reissue | 144489.1151.009 | 2019 | 33⅓, 180g | Not credited | Listed as orange. One owner reports white vinyl and heavy noise | [Discogs](https://www.discogs.com/release/13406201-Count-Basie-The-Atomic-Mr-Basie) |
+| **C** | Coloured-vinyl reissue | 950671 | 2019 | 33⅓, 180g | Not credited | Listed as orange. One owner reports white vinyl and heavy noise | [Discogs](https://www.discogs.com/release/13406201-Count-Basie-The-Atomic-Mr-Basie) |
 | **–** | Roulette stereo original | SR-52003 | 1958 | Stereo, 33⅓ | Roulette lacquer | Not rated. No published comparison with the mono | – |
-| **–** | UK Columbia mono | 33SX-series | 1958 | Mono, 33⅓ | EMI, licensed from Roulette | Not rated. Green/gold labels, flip-back sleeve. Check track count | [Discogs](https://www.discogs.com/release/1207884-Count-Basie-The-Atomic-Mr-Basie) |
+| **–** | UK Columbia mono | 33SX 1084 | 1958 | Mono, 33⅓ | EMI, licensed from Roulette | Not rated. Green/gold labels, flip-back sleeve. Check track count | [Discogs](https://www.discogs.com/release/1207884-Count-Basie-The-Atomic-Mr-Basie) |
 | **–** | UK Columbia, first stereo | SCX-series | 1959 | Stereo, 33⅓ | EMI, licensed from Roulette | Not rated. Mint green labels | [Discogs](https://www.discogs.com/release/13261336-Count-Basie-The-Atomic-Mr-Basie) |
 | **–** | 180g reissue | JWR 4500 | – | 33⅓, 180g | Not credited | Not rated. Resequenced against the original LP | – |
 | **–** | 180g reissue | – | 2009 | 33⅓, 180g | Not credited | Not rated. No published review found | [Discogs](https://www.discogs.com/release/2683284-Count-Basie-The-Atomic-Mr-Basie) |

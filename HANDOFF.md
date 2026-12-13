@@ -67,7 +67,7 @@ python3 build.py              # builds everything: index, all 86 albums, changel
 python3 build.py <slug>       # builds just one album (faster iteration)
 ```
 
-This reads all 86 `.md` files, converts Markdown → HTML, generates `sitemap.xml`, resolves cover art (see below), and writes everything to the repo root / `albums/`. **No external API calls required for a basic build** — but a full build *does* call the GitHub API (for `dateModified`/changelog dates) and the iTunes Search API (for cover art fallback on albums without a working mbid). Both degrade gracefully if unreachable.
+This reads all 86 `.md` files, converts Markdown → HTML, generates `sitemap.xml`, resolves cover art (see below), and writes everything to the repo root / `albums/`. **No external API calls required for a basic build** — but a full build *does* call the iTunes Search API (for cover art fallback on albums without a working mbid), which degrades gracefully if unreachable. Guide dates and update logs come from the local git history, so no GitHub token is needed.
 
 **Push to `main`** → go to the Netlify dashboard and trigger a manual deploy (see the note on deploy mode at the top).
 
@@ -126,7 +126,7 @@ Two separate systems, don't confuse them:
 
 ## Known Gotchas (things that bit us in July 2026 — worth knowing before you hit them again)
 
-1. **GitHub API rate limits.** Unauthenticated requests cap at 60/hour/IP. An earlier version of `build.py` called `get_last_updated()` twice per album (once for sitemap `lastmod`, once for structured-data `dateModified`) — up to 100 calls in one build. Fixed by computing it once and passing it through, but `build_changelog()`/`build_status()` still make their own separate, larger calls per album and will compete for the same quota. If `lastmod`/`dateModified` come back mostly empty on a given build, this is why — not a bug, just quota exhaustion. Re-run later or authenticate.
+1. **Guide dates need full git history.** `build.py` reads `lastmod`/`dateModified`, changelogs and the status page from `git log`. If the checkout is shallow, it fetches the rest first. If that fails, those dates are left blank and the build log prints a `WARNING`.
 
 2. **iTunes Search API CORS is unreliable.** Don't rely on a pure client-side `fetch()` to it for anything that needs to work reliably — resolve it server-side at build time instead (see `get_itunes_cover_url()` in `build.py`).
 

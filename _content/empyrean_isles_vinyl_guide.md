@@ -4,9 +4,9 @@
 
 *Empyrean Isles* was recorded on June 17, 1964 at Van Gelder Studio in Englewood Cliffs, New Jersey. Alfred Lion produced and Rudy Van Gelder engineered. Herbie Hancock plays piano, with Freddie Hubbard on cornet rather than his usual trumpet, Ron Carter on bass and Tony Williams on drums. Blue Note released it that November as BLP 4175 in mono and BST 84175 in stereo.
 
-Two things distinguish the pressings here. The mono and stereo originals carry different label eras despite a shared release date, because Blue Note's sale to Liberty happened mid-stream. And a 1991 Jazz Heritage reissue is the only vinyl source for the alternate takes, which are usually assumed to be CD-only.
+Two things distinguish the pressings here. The original stereo is easy to confuse with the 1966 Liberty pressing, which keeps the same catalogue number and the Van Gelder stamp. And a 1991 Jazz Heritage reissue is the only vinyl source for the alternate takes, which are usually assumed to be CD-only.
 
-**Best early pressing for audiophiles:** An [original BST 84175 stereo pressing](https://www.discogs.com/release/6798808-Herbie-Hancock-Empyrean-Isles) on Liberty labels, with the Van Gelder stamp.
+**Best early pressing for audiophiles:** An [original BST 84175 stereo pressing](https://www.discogs.com/release/6743152-Herbie-Hancock-Empyrean-Isles) on "New York, USA" labels, with the Van Gelder stamp and Plastylite "P".
 
 **Best modern pressing for audiophiles:** The [Music Matters 33⅓ edition](https://www.discogs.com/release/6771572-Herbie-Hancock-Empyrean-Isles), mastered by Kevin Gray at Cohearent Audio, limited to 3,500 copies.
 
@@ -36,9 +36,9 @@ That pressing is not an audiophile cut and is rarely discussed. It is the only v
 
 ## Original Blue Note pressings (1964)
 
-The mono and stereo originals sit in different label eras despite sharing a release date. Blue Note's transition to Liberty ownership happened while this title was being manufactured.
+Both originals predate Blue Note's sale to Liberty. Copies with Liberty labels are later pressings.
 
-[BLP 4175](https://www.discogs.com/release/1102285-Herbie-Hancock-Empyrean-Isles) in mono carries blue and white "New York, USA" labels. [BST 84175](https://www.discogs.com/release/6798808-Herbie-Hancock-Empyrean-Isles) in stereo carries "A Division of Liberty Records, Inc." labels.
+[BLP 4175](https://www.discogs.com/release/1102285-Herbie-Hancock-Empyrean-Isles) in mono carries blue and white "New York, USA" labels. [BST 84175](https://www.discogs.com/release/6743152-Herbie-Hancock-Empyrean-Isles) in stereo carries the same labels, with the Van Gelder stamp and a Plastylite "P" in the dead wax. A [1966 stereo pressing](https://www.discogs.com/release/6798808-Herbie-Hancock-Empyrean-Isles) carries "A Division of Liberty Records, Inc." labels.
 
 Which mono variant is the true first pressing is disputed. Fred Cohen's Blue Note collector's guide holds that a non-deep-groove copy is the first pressing, against the assumption that deep-groove copies came earliest.
 
@@ -86,14 +86,14 @@ Sound reports on it range from mixed to acceptable. It is a budget curiosity rat
 
 **$$$$:** The [Music Matters 33⅓ edition](https://www.discogs.com/release/6771572-Herbie-Hancock-Empyrean-Isles) on the secondary market.
 
-**$$$$$:** An original [BST 84175 stereo](https://www.discogs.com/release/6798808-Herbie-Hancock-Empyrean-Isles) on Liberty labels, with the stamp confirmed.
+**$$$$$:** An original [BST 84175 stereo](https://www.discogs.com/release/6743152-Herbie-Hancock-Empyrean-Isles) on "New York, USA" labels, with the stamp and "P" confirmed.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
 | **S** | Music Matters 33⅓ | MMBST-84175 | 2015 | Stereo, 33⅓, 180g | Kevin Gray, Cohearent Audio, from the original tapes. Pressed at RTI | 3,500 copies, out of print. Gatefold with session photos | [Discogs](https://www.discogs.com/release/6771572-Herbie-Hancock-Empyrean-Isles) |
-| **A** | Blue Note original, stereo | BST 84175 | 1964 | Stereo, 33⅓ | Rudy Van Gelder | Liberty labels. Some copies carry the RVG stamp on side 2 only | [Discogs](https://www.discogs.com/release/6798808-Herbie-Hancock-Empyrean-Isles) |
+| **A** | Blue Note original, stereo | BST 84175 | 1964 | Stereo, 33⅓ | Rudy Van Gelder | "New York, USA" labels, RVG stamp and Plastylite "P" | [Discogs](https://www.discogs.com/release/6743152-Herbie-Hancock-Empyrean-Isles) |
 | **A** | Blue Note original, mono | BLP 4175 | 1964 | Mono, 33⅓ | Rudy Van Gelder | "New York, USA" labels. Cohen's guide holds the non-deep-groove copy is the first pressing | [Discogs](https://www.discogs.com/release/1102285-Herbie-Hancock-Empyrean-Isles) |
 | **B** | Blue Note Classic Vinyl | 4859562 | 2023 | Stereo, 33⅓, 180g | Kevin Gray, Cohearent Audio. Pressed at Optimal | Rated among the best in the series by one owner for low noise | [Discogs](https://www.discogs.com/release/26441327-Herbie-Hancock-Empyrean-Isles) |
 | **B** | Jazz Heritage reissue | 912944X | 1991 | Stereo, 33⅓ | Expanded reissue | The only vinyl source for the alternate "One Finger Snap" and "Oliloqui Valley" takes | [Discogs](https://www.discogs.com/release/4831551) |

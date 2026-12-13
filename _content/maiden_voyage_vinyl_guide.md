@@ -8,7 +8,7 @@ The stereo is widely preferred for this title – Tony Williams's drumming and t
 
 **Best early pressing for audiophiles:** [Original Blue Note BST 84195 stereo, New York USA label](https://www.discogs.com/release/1407692-Herbie-Hancock-Maiden-Voyage) – deep groove (Side A), Van Gelder stamp, Plastylite ear.
 
-**Best modern pressing for audiophiles:** [Music Matters SRX 33rpm AAA stereo 180g](https://www.discogs.com/release/14993652-Herbie-Hancock-Maiden-Voyage) – Kevin Gray, QRP, gatefold tip-on.
+**Best modern pressing for audiophiles:** [Music Matters SRX 33rpm AAA stereo 180g](https://www.discogs.com/release/14993652-Herbie-Hancock-Maiden-Voyage) – Kevin Gray, RTI, gatefold tip-on.
 
 **Best-value modern:** [Blue Note Classic Vinyl BST 84195 180g (2021)](https://www.discogs.com/release/20316430-Herbie-Hancock-Maiden-Voyage) – Kevin Gray, Optimal, 180g.
 
@@ -58,7 +58,7 @@ Note: r1907831 on Discogs is listed as Mono (DG Side 1) – the stereo original 
 
 ### Music Matters SRX 33rpm AAA stereo 180g – the pre-Classic Vinyl benchmark
 
-**Cat. MM33 BNST-84195** (SRX pressing) | Format: 180g LP, 33⅓, stereo, gatefold tip-on jacket. **Mastered by Kevin Gray at Cohearent Audio, AAA, from the original stereo master tape. Pressed at QRP.** Music Matters' *Maiden Voyage* is consistently praised and now out of print. Discogs owners: "This pressing sounds incredible. I own an 1965 original and to my ears you couldn't ask for a better sounding repress." Secondary market prices have risen accordingly.
+**Cat. MMBST-84195** (SRX pressing) | Format: 180g LP, 33⅓, stereo, gatefold tip-on jacket. **Mastered by Kevin Gray at Cohearent Audio, AAA, from the original stereo master tape. Pressed at RTI.** Music Matters' *Maiden Voyage* is consistently praised and now out of print. Discogs owners: "This pressing sounds incredible. I own an 1965 original and to my ears you couldn't ask for a better sounding repress." Secondary market prices have risen accordingly.
 
 ### Analogue Productions AP-84195 45rpm 2LP (2010) – the earlier audiophile benchmark
 
@@ -96,7 +96,7 @@ A separate, more basic reissue line from the Classic Vinyl series: 140g LP, sing
 
 **$$$ (Mid-range):** The [**King "Masterpiece Special Replica" 200g (1983)**](https://www.discogs.com/release/6454559-Herbie-Hancock-Maiden-Voyage) – premium Japanese pressing, thick vinyl, replica US presentation.
 
-**$$$$ (Premium):** The [**Music Matters SRX 33rpm AAA (MM33 BNST-84195)**](https://www.discogs.com/release/14993652-Herbie-Hancock-Maiden-Voyage) – the current definitive modern version, better than the AP per Stereophile. Worth seeking.
+**$$$$ (Premium):** The [**Music Matters SRX 33rpm AAA (MMBST-84195)**](https://www.discogs.com/release/14993652-Herbie-Hancock-Maiden-Voyage) – the current definitive modern version, better than the AP per Stereophile. Worth seeking.
 
 **$$$$ (Premium):** The [**AP 45rpm AP-84195**](https://www.discogs.com/release/3327141-Herbie-Hancock-Maiden-Voyage) if found at a good price – excellent pressing, slightly behind the Music Matters on sound but still a serious option.
 
@@ -110,7 +110,7 @@ A separate, more basic reissue line from the Classic Vinyl series: 140g LP, sing
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **S** | Music Matters SRX 33rpm AAA stereo | MM33 BNST-84195 | 2019 | Stereo, 33⅓, 180g | Orig stereo tape → Kevin Gray, AAA, QRP | Stereophile: best modern version | [Discogs](https://www.discogs.com/release/14993652-Herbie-Hancock-Maiden-Voyage) |
+| **S** | Music Matters SRX 33rpm AAA stereo | MMBST-84195 | 2020 | Stereo, 33⅓, 180g | Orig stereo tape → Kevin Gray, AAA, RTI | Stereophile: best modern version | [Discogs](https://www.discogs.com/release/14993652-Herbie-Hancock-Maiden-Voyage) |
 | **A** | AP 45rpm 2LP | AP-84195 | 2010 | Stereo, 45rpm, 2×180g | Safety copy of orig tapes → Kevin Gray & Hoffman, AcousTech, RTI | 2,500 copies | [Discogs](https://www.discogs.com/release/3327141-Herbie-Hancock-Maiden-Voyage) |
 | **A** | Original BST 84195 stereo, NY USA label | BST 84195 | 1965 | Stereo, 33⅓ | RVG / Plastylite; native stereo | Deep groove Side A; VAN GELDER + ear required | [Discogs](https://www.discogs.com/release/1407692-Herbie-Hancock-Maiden-Voyage) |
 | **A** | Original BLP 4195 mono, NY USA label | BLP 4195 | 1965 | Mono, 33⅓ | RVG / Plastylite; native mono | Deep groove Side A | [Discogs](https://www.discogs.com/release/1907831-Herbie-Hancock-Maiden-Voyage) |

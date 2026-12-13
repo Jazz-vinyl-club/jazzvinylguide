@@ -96,9 +96,9 @@ A US pressing manufactured for Manhattan Records and Capitol Industries/EMI by E
 
 **$ (Budget):** The [**Blue Note Classic Vinyl BST 84185 (2020)**](https://www.discogs.com/release/16953990-The-Horace-Silver-Quintet-Song-For-My-Father) – the most affordable current option. Kevin Gray mastering, Optimal pressing. Buy with a return policy given documented QC variation; the title-track warble is present here.
 
-**$$ (Affordable):** A [**Liberty-era pressing with Van Gelder stamp**](https://www.discogs.com/release/4231572-The-Horace-Silver-Quintet-Song-For-My-Father) for an affordable period-metal copy without Classic Vinyl QC risk.
+**$$ (Affordable):** A [**Liberty-era pressing with Van Gelder stamp**](https://www.discogs.com/release/13397650-The-Horace-Silver-Quintet-Song-For-My-Father) for an affordable period-metal copy without Classic Vinyl QC risk.
 
-**$$ (Affordable):** A [**King Records GXF-3017 Japanese pressing (1977)**](https://www.discogs.com/release/3936547-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) for a quiet vintage alternative.
+**$$ (Affordable):** A [**King Records GXF-3017 Japanese pressing (1977)**](https://www.discogs.com/release/3492925-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) for a quiet vintage alternative.
 
 **$$$$ (Premium):** The [**Music Matters 45rpm 2LP (MMBST-84185, 2010)**](https://www.discogs.com/release/2721587-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) – the only pressing that specifically fixes the title track's warble, on the secondary market now that it's out of print.
 
@@ -114,9 +114,9 @@ A US pressing manufactured for Manhattan Records and Capitol Industries/EMI by E
 | **A** | Original BLP 4185 mono, NY USA label | BLP 4185 | 1965 | Mono, 33⅓ | RVG / Plastylite | VAN GELDER + ear required; free of warble issue | [Discogs](https://www.discogs.com/release/2019742-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) |
 | **A** | Original BST 84185 stereo, NY USA label | BST 84185 | 1965 | Stereo, 33⅓ | RVG / Plastylite | DG Side 1 only; free of warble issue | [Discogs](https://www.discogs.com/release/2400742-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) |
 | **B** | Blue Note Classic Vinyl 180g | BST 84185 | 2020 | Stereo, 33⅓, 180g | Orig tape → Kevin Gray, Optimal | Title-track warble present; separate QC issues documented | [Discogs](https://www.discogs.com/release/16953990-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) |
-| **B** | Japanese King Records pressing | GXF-3017 | 1977 | Stereo, 33⅓ | Licensed Japanese pressing | Quiet vintage vinyl | [Discogs](https://www.discogs.com/release/3936547-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) |
+| **B** | Japanese King Records pressing | GXF-3017 | 1977 | Stereo, 33⅓ | Licensed Japanese pressing | Quiet vintage vinyl | [Discogs](https://www.discogs.com/release/3492925-The-Horace-Silver-Quintet-Song-For-My-Father-Cantiga-Para-Meu-Pai) |
 | **C** | 1984 DMM reissue | Various | 1984 | Stereo, 33⅓ | DMM (Direct Metal Mastering), EMI France | Overlooked; genuinely decent per direct listening | [Discogs](https://www.discogs.com/release/12418756-The-Horace-Silver-Quintet-Song-For-My-Father) |
-| **C** | Liberty-era pressing (with VG stamp) | BST 84185 | 1966–71 | Stereo, 33⅓ | RVG (if stamped) | Check deadwax | [Discogs](https://www.discogs.com/release/4231572-The-Horace-Silver-Quintet-Song-For-My-Father) |
+| **C** | Liberty-era pressing (with VG stamp) | BST 84185 | 1966–71 | Stereo, 33⅓ | RVG (if stamped) | Check deadwax | [Discogs](https://www.discogs.com/release/13397650-The-Horace-Silver-Quintet-Song-For-My-Father) |
 | **D** | Generic European reissues | Various | 1970s+ | Stereo, 33⅓ | Various | Not recommended | – |
 
 ## References

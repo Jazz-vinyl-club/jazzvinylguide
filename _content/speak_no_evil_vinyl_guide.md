@@ -8,7 +8,7 @@ The session was a perfectionist one – LondonJazzCollector documents that [two 
 
 **Best early pressing for audiophiles:** [Original BST 84194 stereo, New York USA label, with Plastylite ear](https://www.discogs.com/release/382469-Wayne-Shorter-Speak-No-Evil) – VAN GELDER stamp; the collector benchmark.
 
-**Best modern pressing:** [Music Matters 45rpm 2LP stereo (MMBST-84194, 2012)](https://www.discogs.com/release/3771718-Wayne-Shorter-Speak-No-Evil) – Kevin Gray / Steve Hoffman, RTI; or the [33rpm SRX stereo (2020)](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) – Kevin Gray, QRP. Both are AAA from the original stereo tape.
+**Best modern pressing:** [Music Matters 45rpm 2LP stereo (MMBST-84194, 2012)](https://www.discogs.com/release/3771718-Wayne-Shorter-Speak-No-Evil) – Kevin Gray / Steve Hoffman, RTI; or the [33rpm SRX stereo (2020)](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) – Kevin Gray, RTI. Both are AAA from the original stereo tape.
 
 **Best-value modern:** [Blue Note Classic Vinyl BST 84194 (2021)](https://www.discogs.com/release/16941774-Wayne-Shorter-Speak-No-Evil) – Kevin Gray, Optimal, 180g; widely available and consistently praised.
 
@@ -77,7 +77,7 @@ Out of print.
 
 ### Music Matters 33rpm stereo – standard and SRX editions
 
-**Cat. MMBST-84194** | The [2015 standard 33rpm](https://www.discogs.com/release/15015100-Wayne-Shorter-Speak-No-Evil) uses Kevin Gray's mastering from the original stereo tape, pressed at **RTI**. The [2020 SRX pressing](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) uses the same Kevin Gray mastering, pressed at **QRP**, with a different vinyl formulation. Both are excellent and considerably more affordable than the 45rpm.
+**Cat. MMBST-84194** | The [2015 standard 33rpm](https://www.discogs.com/release/7719091-Wayne-Shorter-Speak-No-Evil) uses Kevin Gray's mastering from the original stereo tape, pressed at **RTI**. The [2020 SRX pressing](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) repeats that Kevin Gray cut, also pressed at **RTI**, on a different vinyl formulation. Both are excellent and considerably more affordable than the 45rpm.
 
 ### Blue Note Classic Vinyl 180g (2021) – the accessible modern option
 
@@ -103,11 +103,11 @@ Limited to 3,000 copies. 180g blue vinyl ([r31430060](https://www.discogs.com/re
 
 **$ (Budget):** The [**Blue Note Classic Vinyl BST 84194 (2021)**](https://www.discogs.com/release/16941774-Wayne-Shorter-Speak-No-Evil) – Kevin Gray, 180g, Optimal. The recommended starting point; consistently flat and quiet, and among the best-received releases in the series.
 
-**$$$$ (Premium):** The [**Music Matters 33rpm SRX stereo (2020)**](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) if found at a reasonable price. Same Kevin Gray mastering, QRP pressing, superior pressing quality to the Classic Vinyl.
+**$$$$ (Premium):** The [**Music Matters 33rpm SRX stereo (2020)**](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) if found at a reasonable price. Same Kevin Gray mastering, RTI pressing, superior pressing quality to the Classic Vinyl.
 
 **$$$$$ (Grail / Rare):** The [**Music Matters 45rpm 2LP (MMBST-84194, 2012)**](https://www.discogs.com/release/3771718-Wayne-Shorter-Speak-No-Evil) on the secondary market – the audiophile statement for this album in stereo; luxurious presentation. Also in this range: a [**New York USA label stereo BST 84194 (with Plastylite)**](https://www.discogs.com/release/382469-Wayne-Shorter-Speak-No-Evil) in honest VG+ condition – the vintage collector option with Van Gelder's original tube-era lacquer.
 
-**$$$$$ (Grail / Rare):** NM [**first pressing BST 84194 with Plastylite**](https://www.discogs.com/release/382469-Wayne-Shorter-Speak-No-Evil) in genuine NM condition – for the collector who wants both provenance and the original Van Gelder cut. Or a [**BLP 4194 first mono pressing**](https://www.discogs.com/release/5052985-Wayne-Shorter-Speak-No-Evil) for the compressed, organic mono experience.
+**$$$$$ (Grail / Rare):** NM [**first pressing BST 84194 with Plastylite**](https://www.discogs.com/release/382469-Wayne-Shorter-Speak-No-Evil) in genuine NM condition – for the collector who wants both provenance and the original Van Gelder cut. Or a [**BLP 4194 first mono pressing**](https://www.discogs.com/release/1198887-Wayne-Shorter-Speak-No-Evil) for the compressed, organic mono experience.
 
 ---
 
@@ -117,9 +117,9 @@ Limited to 3,000 copies. 180g blue vinyl ([r31430060](https://www.discogs.com/re
 |---|---|---|---|---|---|---|---|
 | **S** | Music Matters 45rpm 2LP stereo | MMBST-84194 | 2012 | Stereo, 45rpm, 2×180g | Orig stereo tape → Kevin Gray / Steve Hoffman, RTI | Audiophile pinnacle; "luxurious widescreen presentation" (LJC) | [Discogs](https://www.discogs.com/release/3771718-Wayne-Shorter-Speak-No-Evil) |
 | **A** | Original BST 84194 stereo, NY USA + Plastylite | BST 84194 | 1966 | Stereo, 33⅓ | RVG / Plastylite; native stereo tape | VAN GELDER + Plastylite ear required | [Discogs](https://www.discogs.com/release/382469-Wayne-Shorter-Speak-No-Evil) |
-| **A** | Original BLP 4194 mono, NY USA label | BLP 4194 | 1966 | Mono, 33⅓ | RVG / Plastylite; native mono tape | "Organic vitality unique to VG mono mastering" (LJC) | [Discogs](https://www.discogs.com/release/5052985-Wayne-Shorter-Speak-No-Evil) |
-| **B** | Music Matters 33rpm stereo (2015) | MMBST-84194 | 2015 | Stereo, 33⅓, 180g | Orig stereo tape → Kevin Gray, RTI | Same mastering as 45rpm | [Discogs](https://www.discogs.com/release/15015100-Wayne-Shorter-Speak-No-Evil) |
-| **B** | Music Matters 33rpm SRX stereo (2020) | MMBST-84194 | 2020 | Stereo, 33⅓, 180g | Orig stereo tape → Kevin Gray, QRP | SRX vinyl formulation | [Discogs](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) |
+| **A** | Original BLP 4194 mono, NY USA label | BLP 4194 | 1966 | Mono, 33⅓ | RVG / Plastylite; native mono tape | "Organic vitality unique to VG mono mastering" (LJC) | [Discogs](https://www.discogs.com/release/1198887-Wayne-Shorter-Speak-No-Evil) |
+| **B** | Music Matters 33rpm stereo (2015) | MMBST-84194 | 2015 | Stereo, 33⅓, 180g | Orig stereo tape → Kevin Gray, RTI | Separate cut from the 45rpm, 3,500 copies | [Discogs](https://www.discogs.com/release/7719091-Wayne-Shorter-Speak-No-Evil) |
+| **B** | Music Matters 33rpm SRX stereo (2020) | MMBST-84194 | 2020 | Stereo, 33⅓, 180g | Orig stereo tape → Kevin Gray, RTI | Same cut as the 2015 33rpm on SRX vinyl | [Discogs](https://www.discogs.com/release/15529480-Wayne-Shorter-Speak-No-Evil) |
 | **B** | Original BST 84194, NY USA (no Plastylite) | BST 84194 | 1966 | Stereo, 33⅓ | RVG, no Plastylite; second pressing | Sonically very close to first | [Discogs](https://www.discogs.com/release/16727037-Wayne-Shorter-Speak-No-Evil) |
 | **B** | Blue Note Classic Vinyl 180g | BST 84194 | 2021 | Stereo, 33⅓, 180g | Orig tape → Kevin Gray, Optimal | Excellent value; "hard to improve on the original" | [Discogs](https://www.discogs.com/release/16941774-Wayne-Shorter-Speak-No-Evil) |
 | **B** | Blue Note 85th Anniversary blue vinyl | BST 84194 | 2024 | Stereo, 33⅓, 180g | Same Kevin Gray cut as Classic Vinyl | 3,000 copies; collectible colour, no sonic advantage | [Discogs](https://www.discogs.com/release/31430060-Wayne-Shorter-Speak-No-Evil) |

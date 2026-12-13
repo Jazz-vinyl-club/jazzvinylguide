@@ -50,7 +50,7 @@ This title has one of the most closely-debated reissue histories in the whole Ri
 
 ### Analogue Productions HQ-180 (1992) – Doug Sax's benchmark
 
-**Format: 180g LP, stereo.** **Mastered by Doug Sax at The Mastering Lab, all-analog.** Long considered the standard-bearer specifically for the "thwack and sizzle" of LaFaro's bass and Motian's drums – multiple reviewers (including Tracking Angle's Michael Fremer, comparing all four pressings directly in 2023) still rate it at or near the top for sheer visceral excitement, even against much newer competition. [Discogs](https://www.discogs.com/release/2415967-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby)
+**Format: 180g LP, stereo.** **Mastered by Doug Sax at The Mastering Lab, all-analog.** Long considered the standard-bearer specifically for the "thwack and sizzle" of LaFaro's bass and Motian's drums – multiple reviewers (including Tracking Angle's Michael Fremer, comparing all four pressings directly in 2023) still rate it at or near the top for sheer visceral excitement, even against much newer competition. [Discogs](https://www.discogs.com/release/7325630-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby)
 
 ### Analogue Productions 45rpm box (1997/2010) – Kevin Gray & Steve Hoffman
 
@@ -78,7 +78,7 @@ Numerous colored-vinyl and budget European reissues circulate (yellow, purple, t
 
 **$$ (Affordable):** The [**Craft Recordings OJC (2023)**](https://www.discogs.com/release/27345327-Bill-Evans-Trio-Waltz-For-Debby) – the best-value modern pressing and, per most direct comparisons, close to the best-sounding overall.
 
-**$$$$ (Premium):** The [**Analogue Productions HQ-180 (1992, Doug Sax)**](https://www.discogs.com/release/2415967-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby) on the secondary market – still preferred by some listeners for its rhythm-section excitement.
+**$$$$ (Premium):** The [**Analogue Productions HQ-180 (1992, Doug Sax)**](https://www.discogs.com/release/7325630-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby) on the secondary market – still preferred by some listeners for its rhythm-section excitement.
 
 **$$$$ (Premium):** The [**Analogue Productions UHQR (2024)**](https://www.discogs.com/release/31288886-Bill-Evans-Trio-Waltz-For-Debby) for the current reference edition, if budget allows.
 
@@ -91,7 +91,7 @@ Numerous colored-vinyl and budget European reissues circulate (yellow, purple, t
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
 | **S** | Analogue Productions UHQR | AUHQR 0018-45 | 2024 | Stereo, 45rpm, 2×200g Clarity | Orig tape → Kevin Gray, Cohearent, QRP | Current reference; 5,000 copies | [Discogs](https://www.discogs.com/release/31288886-Bill-Evans-Trio-Waltz-For-Debby) |
-| **S** | Analogue Productions HQ-180 | APJ 009 | 1992 | Stereo, 180g | Orig tape → Doug Sax, The Mastering Lab | Benchmark for bass/drum excitement | [Discogs](https://www.discogs.com/release/2415967-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby) |
+| **S** | Analogue Productions HQ-180 | APJ 009 | 1992 | Stereo, 180g | Orig tape → Doug Sax, The Mastering Lab | Benchmark for bass/drum excitement | [Discogs](https://www.discogs.com/release/7325630-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby) |
 | **A** | Craft Recordings OJC | CR00617 | 2023 | Stereo, 180g | Orig tape → Kevin Gray, Cohearent, RTI | Best value modern; rated "best-sounding" by some | [Discogs](https://www.discogs.com/release/27345327-Bill-Evans-Trio-Waltz-For-Debby) |
 | **A** | Original Riverside stereo | RLP 9399 | 1962 | Stereo, 33⅓ | Original 1962 mastering | Deep groove; genuine stereo, not rechanneled | [Discogs](https://www.discogs.com/release/13975220-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby) |
 | **A** | Original Riverside mono | RLP 399 | 1962 | Mono, 33⅓ | Original 1962 mastering | Deep groove | [Discogs](https://www.discogs.com/release/3415732-Bill-Evans-Trio-With-Scott-LaFaro-Paul-Motian-Waltz-For-Debby) |

@@ -27,7 +27,7 @@ Miles Davis, for his part, was not a fan. In a 1964 *DownBeat* Blindfold Test he
 
 **Dolphy's death:** On June 29, 1964, while on tour with Mingus in West Berlin, Dolphy collapsed and died from a diabetic coma. He was 36 and had told Mingus, before a concert in Oslo, that he intended to stay in Europe permanently. His fiancée Joyce Mordecai was working in the Paris ballet scene; Mingus later named the blues they had been performing "So Long Eric." *Out to Lunch!* reached record shops two months after his death.
 
-**Tape provenance:** The original Alfred Lion–era tapes are in the Blue Note/Universal archive in excellent condition. Both Music Matters (2009) and the Blue Note Classic Vinyl Series (2021) confirmed working from the original mono master tape; Kevin Gray's two cuts – over a decade apart – show strong consistency, suggesting the tapes have been well maintained.
+**Tape provenance:** The original Alfred Lion–era tapes are in the Blue Note/Universal archive in excellent condition. Both Music Matters (2009) and the Blue Note Classic Vinyl Series (2021) confirmed working from the original master tapes; Kevin Gray's two cuts – over a decade apart – show strong consistency, suggesting the tapes have been well maintained.
 
 **The Reid Miles cover:** The clock on the cover – found by Miles in a shop window near the Blue Note office, in [one account](https://thejazzword.wordpress.com/2014/04/03/back-to-blue-eric-dolphys-out-to-lunch-1964/) – shows not no hands but **seven hands**, a detail that mirrors the album's refusal to be anchored to conventional time. It is consistently ranked among the greatest jazz album covers ever designed.
 
@@ -73,7 +73,7 @@ However, [LJC's own position evolved](https://londonjazzcollector.wordpress.com/
 
 ### Blue Note Classic Vinyl 180g (2021) – the recommended budget option
 
-**Cat. BLP 4163** | Format: 180g LP, 33⅓, mono. **Mastered by Kevin Gray at Cohearent Audio, from the original mono master tape. Pressed at Optimal in Germany.** The same Kevin Gray mastering chain at an accessible price point, with Optimal's typically quiet surfaces. The [Blue Note store](https://store.bluenote.com/products/eric-dolphy-out-to-lunch-lp-blue-note-classic-vinyl-series) describes it as "all-analog, mastered by Kevin Gray directly from the original master tapes." Some QC variation has been reported across the Classic Vinyl series generally; this title is generally well-regarded. [One detailed four-way comparison](https://www.youtube.com/watch?v=5VTjvMnlLPc) against a 1966 Liberty pressing, a 1977 Japanese pressing, and the considerably pricier Music Matters 45rpm found this pressing shockingly close to it – "if the 45 beats it out it is not by much" – making a strong case that most buyers don't need to spend more to get most of what the premium pressings offer.
+**Cat. BST 84163** | Format: 180g LP, 33⅓, stereo. **Mastered by Kevin Gray at Cohearent Audio, from the original master tapes. Pressed at Optimal in Germany.** The same Kevin Gray mastering chain at an accessible price point, with Optimal's typically quiet surfaces. The [Blue Note store](https://store.bluenote.com/products/eric-dolphy-out-to-lunch-lp-blue-note-classic-vinyl-series) describes it as "all-analog, mastered by Kevin Gray directly from the original master tapes." Some QC variation has been reported across the Classic Vinyl series generally; this title is generally well-regarded. [One detailed four-way comparison](https://www.youtube.com/watch?v=5VTjvMnlLPc) against a 1966 Liberty pressing, a 1977 Japanese pressing, and the considerably pricier Music Matters 45rpm found this pressing shockingly close to it – "if the 45 beats it out it is not by much" – making a strong case that most buyers don't need to spend more to get most of what the premium pressings offer.
 
 ### Japanese King GXF-3009 (1977) – the vintage alternative
 
@@ -91,7 +91,7 @@ However, [LJC's own position evolved](https://londonjazzcollector.wordpress.com/
 
 ## Buyer's guide by budget
 
-**$ (Budget):** The [**Blue Note Classic Vinyl BLP 4163 (2021)**](https://www.discogs.com/release/20348707-Eric-Dolphy-Out-To-Lunch) – Kevin Gray mastering, Optimal pressing, mono. The correct entry point and excellent value; also the top modern recommendation for most collectors, since this title has never been part of the Tone Poet series.
+**$ (Budget):** The [**Blue Note Classic Vinyl BST 84163 (2021)**](https://www.discogs.com/release/20348707-Eric-Dolphy-Out-To-Lunch) – Kevin Gray mastering, Optimal pressing, stereo. The correct entry point and excellent value; also the top modern recommendation for most collectors, since this title has never been part of the Tone Poet series.
 
 **$$$$ (Premium):** The [**Music Matters 45rpm mono (2009)**](https://www.discogs.com/release/2736558-Eric-Dolphy-Out-To-Lunch) on the secondary market – the finest available version, with the added resolution of the 45rpm format.
 
@@ -105,10 +105,10 @@ However, [LJC's own position evolved](https://londonjazzcollector.wordpress.com/
 |---|---|---|---|---|---|---|---|
 | **S** | Music Matters 45rpm mono | MMBST-84163-(45) | 2009 | Mono, 45rpm, 2×180g | Orig mono tape → Kevin Gray & Steve Hoffman, AAA | OOP; the finest available version | [Discogs](https://www.discogs.com/release/2736558-Eric-Dolphy-Out-To-Lunch) |
 | **A** | Original BLP 4163 mono, NY USA label | BLP 4163 | 1964 | Mono, 33⅓ | RVG / Plastylite | VAN GELDER stamp + ear required; deep groove | [Discogs](https://www.discogs.com/release/662848-Eric-Dolphy-Out-To-Lunch) |
-| **B** | Blue Note Classic Vinyl 180g | BLP 4163 | 2021 | Mono, 33⅓, 180g | Orig tape → Kevin Gray, Optimal | Best value; not part of the Tone Poet series | [Discogs](https://www.discogs.com/release/20348707-Eric-Dolphy-Out-To-Lunch) |
+| **B** | Blue Note Classic Vinyl 180g | BST 84163 | 2021 | Stereo, 33⅓, 180g | Orig tape → Kevin Gray, Optimal | Best value; not part of the Tone Poet series | [Discogs](https://www.discogs.com/release/20348707-Eric-Dolphy-Out-To-Lunch) |
 | **B** | Original BST 84163 stereo, NY USA label | BST 84163 | 1964 | Stereo, 33⅓ | RVG / Plastylite | Authentic period pressing; hard-panned; mono preferred for listening | [Discogs](https://www.discogs.com/release/1464211-Eric-Dolphy-Out-To-Lunch) |
 | **B** | Japanese King GXF-3009 | GXF-3009 | 1977 | Mono, 33⅓ | Licensed Japanese pressing | Quiet surfaces, warm character | [Discogs](https://www.discogs.com/release/2216318-Eric-Dolphy-Out-To-Lunch) |
-| **C** | Liberty-era BLP 4163 / BST 84163 | BLP/BST 4163 | 1966–70 | Mono or stereo, 33⅓ | RVG (if stamped) | Check deadwax for VG stamp | [Discogs](https://www.discogs.com/release/2790342-Eric-Dolphy-Out-To-Lunch) |
+| **C** | Liberty-era BLP 4163 / BST 84163 | BLP 4163 / BST 84163 | 1966–70 | Mono or stereo, 33⅓ | RVG (if stamped) | Check deadwax for VG stamp | [Discogs](https://www.discogs.com/release/3154633-Eric-Dolphy-Out-To-Lunch) |
 | **D** | 1970s–90s Blue Note/EMI reissues | Various | Various | Various | Dubs or digital transfers | Avoid; Classic Vinyl is better at the same or lower price | – |
 
 ## References

@@ -58,7 +58,7 @@ A meaningful minority of collectors who own both an original and this pressing s
 
 ## The 2013 "complete concert" reissue
 
-A vinyl reissue, catalogue [DOX904](https://www.discogs.com/release/15625375-Duke-Ellington-Ellington-at-Newport), advertises the complete Newport concert on vinyl for the first time, drawing on the material assembled for the 1999 CD.
+A vinyl reissue, catalogue [DOX904](https://www.discogs.com/release/6229346-Duke-Ellington-Ellington-at-Newport), advertises the complete Newport concert on vinyl for the first time, drawing on the material assembled for the 1999 CD.
 
 It belongs to the wave of European small-label reissues of recent years, likely sourced digitally rather than from analog tape. Its licensing status is not clearly documented. Such releases are commonly sold through major retailers under a legal framework that differs from US copyright law.
 
@@ -78,7 +78,7 @@ No bootleg or notably compromised pressing of this title is widely documented.
 
 ## Buyer's guide by budget
 
-**$:** The [DOX904 reissue](https://www.discogs.com/release/15625375-Duke-Ellington-Ellington-at-Newport), for the expanded and more accurate concert rather than the original's reconstruction, likely digitally sourced.
+**$:** The [DOX904 reissue](https://www.discogs.com/release/6229346-Duke-Ellington-Ellington-at-Newport), for the expanded and more accurate concert rather than the original's reconstruction, likely digitally sourced.
 
 **$$:** The [Mobile Fidelity MOFI 1-035](https://www.discogs.com/release/4271873-Duke-Ellington-And-His-Orchestra-Ellington-At-Newport), for a quiet modern pressing.
 
@@ -90,7 +90,7 @@ No bootleg or notably compromised pressing of this title is widely documented.
 |---|---|---|---|---|---|---|---|
 | **A** | Columbia original, six-eye | CL 934 | 1956 | Mono, 33⅓ | Original 1956 Columbia mastering | Attainable given the large original run. Preferred by some for Ellington's spoken introductions | [Discogs](https://www.discogs.com/release/689458-Duke-Ellington-And-His-Orchestra-Ellington-At-Newport) |
 | **A** | Mobile Fidelity numbered mono | MOFI 1-035 | 2013 | Mono, 33⅓ | Krieg Wunderlich and Rob LoVerde, from the original tapes. Pressed at RTI | Quiet pressing. A minority find it flatter on Ellington's voice than an original | [Discogs](https://www.discogs.com/release/4271873-Duke-Ellington-And-His-Orchestra-Ellington-At-Newport) |
-| **B** | "Complete concert" 2LP reissue | DOX904 | 2013 | Stereo, 33⅓, 2LP | Compiled from the 1999 Complete reissue material | Likely digital source, licensing not documented. The fuller concert on vinyl | [Discogs](https://www.discogs.com/release/15625375-Duke-Ellington-Ellington-at-Newport) |
+| **B** | "Complete concert" 2LP reissue | DOX904 | 2013 | Stereo, 33⅓, 2LP | Compiled from the 1999 Complete reissue material | Likely digital source, licensing not documented. The fuller concert on vinyl | [Discogs](https://www.discogs.com/release/6229346-Duke-Ellington-Ellington-at-Newport) |
 | **–** | CBS/Sony (Japan) | SOPN-150 | c. 1975 | Mono, 33⅓ | Licensed Japanese pressing | Not rated. Shorter selection than the US LP. No published comparison | [Discogs](https://www.discogs.com/release/3630941-Duke-Ellington-And-His-Orchestra-Ellington-At-Newport) |
 | **–** | Columbia stereo reissue | CS 8648 | 1963 | Rechannelled stereo, 33⅓ | Reprocessed from the 1956 mono production | Not rated. No discrete stereo recording exists | – |
 
