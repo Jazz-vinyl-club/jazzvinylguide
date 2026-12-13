@@ -202,6 +202,52 @@ a:hover { color: var(--paper); }
   .albums-sort { width: 100%; flex-wrap: wrap; }
   .albums-sort__btn { padding: 0.55rem 0.9rem; font-size: 0.8rem; }
 
+  /* Tier table: eight columns cannot fit a phone, so each pressing becomes
+     a card. Cells stack with a label on the left; the header row shrinks to
+     the three sort controls (Tier, Year, Market). */
+  .album-content .tier-table-wrap { width: 100% !important; overflow-x: visible; }
+  .album-content .tier-table,
+  .album-content .tier-table thead,
+  .album-content .tier-table tbody { display: block; }
+  .album-content .tier-table thead tr { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+  .album-content .tier-table thead th { display: none; }
+  .album-content .tier-table thead th:nth-child(1),
+  .album-content .tier-table thead th:nth-child(4),
+  .album-content .tier-table thead th:nth-child(8) {
+    display: block; flex: 1; width: auto; padding: 0.8rem 0.5rem; text-align: center;
+    font-size: 0.72rem; color: var(--gold); border: 1px solid var(--border); border-radius: 4px;
+  }
+  .album-content .tier-table tbody tr {
+    display: block; padding: 0.85rem 1rem; margin-bottom: 0.85rem;
+    border: 1px solid var(--border); border-radius: 4px;
+  }
+  .album-content .tier-table tbody td,
+  .album-content .tier-table tbody td:nth-child(n) {
+    display: block; position: relative; min-height: 1.9rem;
+    width: auto; padding: 0.3rem 0 0.3rem 6.25rem; border-bottom: none; font-size: 0.875rem;
+    word-break: normal; overflow-wrap: anywhere;
+  }
+  .album-content .tier-table tbody tr:hover td { background: transparent; }
+  .album-content .tier-table tbody td::before {
+    position: absolute; left: 0; top: 0.3rem;
+    font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--grey-light); padding-top: 0.2rem;
+  }
+  .album-content .tier-table tbody td:nth-child(1)::before { content: "Tier"; }
+  .album-content .tier-table tbody td:nth-child(2)::before { content: "Pressing"; }
+  .album-content .tier-table tbody td:nth-child(3)::before { content: "Cat#"; }
+  .album-content .tier-table tbody td:nth-child(4)::before { content: "Year"; }
+  .album-content .tier-table tbody td:nth-child(5)::before { content: "Format"; }
+  .album-content .tier-table tbody td:nth-child(6)::before { content: "Source"; }
+  .album-content .tier-table tbody td:nth-child(7)::before { content: "Notes"; }
+  .album-content .tier-table tbody td:nth-child(8)::before { content: "Market"; }
+  .album-content .tier-table tbody td:nth-child(2) { color: var(--paper); font-weight: 600; }
+  .market-summary-link, .market-summary-none, .market-price, .market-cond-label { font-size: 0.75rem; }
+
+  /* Long bare URLs (mostly in References) must wrap, or they make the
+     whole page scroll sideways. */
+  .album-summary, .album-content { overflow-wrap: anywhere; }
+
   /* Back link's 2.5rem top padding was tuned for the desktop header's
      taller vertical rhythm; on mobile it reads as a large empty gap
      before any visible content. */
