@@ -8,7 +8,7 @@ Both sources were recorded in mono, but Columbia sold the American LP only in el
 
 **Best early pressing for audiophiles:** The original 1968 [Columbia CS 9655](https://www.discogs.com/release/6293734) with two-eye labels, which is rechannelled stereo.
 
-**Best modern pressing for audiophiles:** The 1980 Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/15287262). It is chosen for its mono format, since no review of its sound was found.
+**Best modern pressing for audiophiles:** The 1980 Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/11892330). It is chosen for its mono format, since no review of its sound was found.
 
 **Best-value modern:** A clean copy of the same Japanese pressing. Dealers list it at prices close to the American LPs.
 
@@ -44,19 +44,19 @@ The white-label mono promo from 1968 is the only American mono version found. It
 
 ## Mono pressings outside the United States
 
-[CBS/Sony 20AP 1842](https://www.discogs.com/release/15287262) is a Japanese reissue from 1980, listed on Discogs as mono. It avoids the American rechannelling if that listing is right. A promo version has the same number.
+[CBS/Sony 20AP 1842](https://www.discogs.com/release/11892330) is a Japanese reissue from 1980, listed on Discogs as mono. It avoids the American rechannelling if that listing is right. A promo version has the same number.
 
 CBS 52601 is the British edition. The [list of versions on Discogs](https://www.discogs.com/master/529742) has two undated entries under that number and marks only one of them as mono. Check the sleeve and label of a particular copy before buying it as a mono pressing.
 
 ## Buyer's guide by budget
 
-**$:** The Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/15287262) for mono. A clean [1968 CS 9655](https://www.discogs.com/release/6293734) is the choice for an original. Ask the seller about surface noise, because solo piano hides very little of it.
+**$:** The Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/11892330) for mono. A clean [1968 CS 9655](https://www.discogs.com/release/6293734) is the choice for an original. Ask the seller about surface noise, because solo piano hides very little of it.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **–** | CBS/Sony (Japan) | 20AP 1842 | 1980 | Mono, 33⅓ | Not credited | Not rated. Listed as mono. Promo copies share the number | [Discogs](https://www.discogs.com/release/15287262) |
+| **–** | CBS/Sony (Japan) | 20AP 1842 | 1980 | Mono, 33⅓ | Not credited | Not rated. Listed as mono. Promo copies share the number | [Discogs](https://www.discogs.com/release/11892330) |
 | **–** | Columbia original, two-eye label | CS 9655 | 1968 | Rechannelled stereo, 33⅓ | Not credited | Not rated. First issue of the compilation | [Discogs](https://www.discogs.com/release/6293734) |
 | **–** | Columbia reissue | CS 9655 | – | Rechannelled stereo, 33⅓ | Not credited | Not rated. Later label, marked as rechannelled | [Discogs](https://www.discogs.com/release/9386055) |
 | **–** | Columbia repress | PC 9655 | – | Stereo, 33⅓ | Pressed at Carrollton, Georgia | Not rated. Digitised by the Internet Archive | [Discogs](https://www.discogs.com/release/6024878) |
