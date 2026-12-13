@@ -10,7 +10,7 @@ The *Body and Soul* LP is a compilation RCA Victor released in 1964 as LPV-501, 
 
 **Best modern pressing for audiophiles:** None confirmed. No audiophile vinyl edition of this material was found.
 
-**Best-value modern:** [RCA Victor LPV-501](https://www.discogs.com/release/3247739), an inexpensive mono LP that is easy to find.
+**Best-value modern:** [RCA Victor LPV-501](https://www.discogs.com/release/3247739), the original LP compilation, in mono.
 
 ## Recording history and tape provenance
 
@@ -18,7 +18,7 @@ Hawkins had spent five years working in Europe and returned to the United States
 
 "Body and Soul" was added at the end. Hawkins later recalled that recording supervisor Leonard Joy had taken a call from someone who heard him play it at Kelly's Stable. Joy asked for a single take. The account is in John Chilton's biography, quoted by [Mike Zirpolo at Swing & Beyond](https://swingandbeyond.com/2016/11/01/body-and-soul-1939-coleman-hawkins/).
 
-Hawkins plays tenor saxophone, with Tommy Lindsay and Joe Guy on trumpets and Earl Hardy on trombone. Jackie Fields and Eustis Moore play alto saxophones, Gene Rodgers piano, William Oscar Smith bass and Arthur Herbert drums. Rodgers said he made up the piano introduction on the spot.
+Hawkins plays tenor saxophone, with Tommy Lindsay and Joe Guy on trumpets and Earl Hardy on trombone. Jackie Fields and Eustis Moore play alto saxophones, Gene Rodgers piano, William Oscar Smith bass and Arthur Herbert drums.
 
 [Stephen Rush's essay for the Library of Congress](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/BodyAndSoul.pdf) describes Hawkins improvising on the harmony while all but ignoring the written melody. Some listeners hear it as a forerunner of bebop.
 
@@ -46,7 +46,7 @@ A 78 needs a turntable that runs at that speed and a wider stylus than an LP use
 
 Owners in a [Steve Hoffman Forums thread on the series](https://forums.stevehoffman.tv/threads/rca-victor-vintage-series.328065/) describe its sound in similar terms. One hears a dry mono sound with little or no added reverb. A collector with 52 titles says RCA kept the series in mono and used minimal noise reduction. The member who started the thread singles out the Hawkins LP as one they liked.
 
-Most of those comments are about the series as a whole. The A tier rests on these owners' reports, not on a direct comparison with another transfer.
+Most of those comments are about the series as a whole, not this record. Nothing published compares LPV-501 with another transfer, so it is not rated.
 
 ## German and French RCA editions
 
@@ -58,13 +58,13 @@ A [Steve Hoffman Forums member](https://forums.stevehoffman.tv/threads/coleman-h
 
 ## Buyer's guide by budget
 
-**$:** [RCA Victor LPV-501](https://www.discogs.com/release/3247739) for the full 1939 to 1956 program. The French [RCA 730.625](https://www.discogs.com/release/6418784) is the alternative for the earlier recordings alone. An original [Bluebird B-10523](https://www.discogs.com/release/6759565) also usually sells at this level. Pay for condition and ask about cracks and groove wear.
+**$:** [RCA Victor LPV-501](https://www.discogs.com/release/3247739) for the full 1939 to 1956 program. The French [RCA 730.625](https://www.discogs.com/release/6418784) is the alternative for the earlier recordings alone. For the original issue, a [Bluebird B-10523](https://www.discogs.com/release/6759565) 78 is the choice. Pay for condition and ask about cracks and groove wear.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **A** | RCA Victor Vintage Series | LPV-501 | 1964 | Mono, 33⅓ | Engineer not credited. Pressed at Indianapolis | Sixteen tracks, 1939 to 1956. Owners describe dry mono sound with little processing | [Discogs](https://www.discogs.com/release/3247739) |
+| **–** | RCA Victor Vintage Series | LPV-501 | 1964 | Mono, 33⅓ | Engineer not credited. Pressed at Indianapolis | Not rated. Sixteen tracks, 1939 to 1956. Series owners describe dry mono sound with little processing | [Discogs](https://www.discogs.com/release/3247739) |
 | **–** | RCA (France), *His Greatest Hits 1939-1947* | 730.625 | 1972 | Mono, 33⅓ | Engineer not credited | Not rated. Black and White series, Vol. 17. One owner reports a clean, unprocessed transfer. Covers 1939 to 1947 | [Discogs](https://www.discogs.com/release/6418784) |
 | **–** | RCA Victor (Germany) | LPM-501 | 1965 | Mono, 33⅓ | Remastered, engineer not credited | Not rated. Titled "Body & Soul" | [Discogs](https://www.discogs.com/release/3750686) |
 | **–** | Bluebird original | B-10523 | 1939 | Mono, 78rpm, 10-inch shellac | Direct-to-disc recording. Pressed at Indianapolis | Not rated. First issue, backed with "Fine Dinner" | [Discogs](https://www.discogs.com/release/6759565) |

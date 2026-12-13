@@ -4,13 +4,13 @@
 
 *Tales from the Hudson* was recorded in 1996 at the Power Station in New York. It is Michael Brecker's fourth album as a leader, produced by Brecker and George Whitty, with Pat Metheny co-producing. Impulse! released it on CD in June 1996. James Farber recorded and mixed it, and Greg Calbi is credited with the mastering.
 
-There is no vintage pressing to look for. The album came out on CD only, and the first vinyl edition was a Universal Music Korea 2LP dated December 2012. That limited edition remains the only vinyl version found. No Discogs seller had a copy listed in early December 2026, so availability and price matter more than any comparison of pressings.
+There is no vintage pressing to look for. The album came out on CD only, and the first vinyl edition was a Universal Music Korea 2LP dated December 2012. That limited edition remains the only vinyl version found. With nothing to compare it against, availability and condition matter more than any choice of pressing.
 
 **Best early pressing for audiophiles:** None exists. The album had no vinyl release in 1996.
 
 **Best modern pressing for audiophiles:** [Universal's Play 33⅓ Series 2LP](https://www.discogs.com/release/5833512), the only vinyl edition found.
 
-**Best-value modern:** The 1996 CD. The 2LP is scarce and expensive.
+**Best-value modern:** The 1996 CD. The 2LP was a limited edition.
 
 ## Recording history and tape provenance
 

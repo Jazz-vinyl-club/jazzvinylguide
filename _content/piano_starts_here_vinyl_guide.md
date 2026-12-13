@@ -4,13 +4,13 @@
 
 *Piano Starts Here* is a compilation Columbia assembled in 1968 from two unrelated Art Tatum sources. The first four tracks are solo sides recorded for Brunswick in New York on March 21, 1933. The other nine come from a Gene Norman "Just Jazz" concert at the Shrine Auditorium in Los Angeles in 1949. Columbia issued the pairing in June 1968 as CS 9655.
 
-Both sources were recorded in mono, but Columbia sold the American LP only in electronically rechannelled stereo. Mono LPs do exist elsewhere, including a Japanese CBS/Sony edition from 1980 and an undated British CBS pressing. No published comparison of these pressings was found, so none is rated. The choice is between rechannelled stereo and mono, then condition.
+Both sources were recorded in mono, but Columbia sold the American LP only in electronically rechannelled stereo. Mono LPs exist elsewhere. Discogs lists a 1980 Japanese CBS/Sony edition as mono, and marks one of two undated British CBS listings as mono. No published comparison of these pressings was found, so none is rated. The choice is between rechannelled stereo and mono, then condition.
 
 **Best early pressing for audiophiles:** The original 1968 [Columbia CS 9655](https://www.discogs.com/release/6293734) with two-eye labels, which is rechannelled stereo.
 
-**Best modern pressing for audiophiles:** The 1980 Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/11892330). It is chosen for its mono format, since no review of its sound was found.
+**Best modern pressing for audiophiles:** None confirmed. For mono, the 1980 Japanese [CBS/Sony 20AP 1842](https://www.discogs.com/release/11892330) is the edition to look for, but no review of its sound was found.
 
-**Best-value modern:** A clean copy of the same Japanese pressing. Dealers list it at prices close to the American LPs.
+**Best-value modern:** None confirmed. With no comparison of pressings, condition matters more than edition.
 
 ## Recording history and tape provenance
 
@@ -59,7 +59,7 @@ CBS 52601 is the British edition. The [list of versions on Discogs](https://www.
 | **–** | CBS/Sony (Japan) | 20AP 1842 | 1980 | Mono, 33⅓ | Not credited | Not rated. Listed as mono. Promo copies share the number | [Discogs](https://www.discogs.com/release/11892330) |
 | **–** | Columbia original, two-eye label | CS 9655 | 1968 | Rechannelled stereo, 33⅓ | Not credited | Not rated. First issue of the compilation | [Discogs](https://www.discogs.com/release/6293734) |
 | **–** | Columbia reissue | CS 9655 | – | Rechannelled stereo, 33⅓ | Not credited | Not rated. Later label, marked as rechannelled | [Discogs](https://www.discogs.com/release/9386055) |
-| **–** | Columbia repress | PC 9655 | – | Stereo, 33⅓ | Pressed at Carrollton, Georgia | Not rated. Digitised by the Internet Archive | [Discogs](https://www.discogs.com/release/6024878) |
+| **–** | Columbia repress | PC 9655 | – | Rechannelled stereo, 33⅓ | Pressed at Carrollton, Georgia | Not rated. Digitised by the Internet Archive | [Discogs](https://www.discogs.com/release/6024878) |
 | **–** | Columbia repress | CS 9655 | 1987 | Rechannelled stereo, 33⅓ | Mastered at Customatrix. Pressed at Pitman, New Jersey | Not rated. Marked as rechannelled | [Discogs](https://www.discogs.com/release/1126321) |
 | **–** | CBS (UK) | 52601 | – | Mono on one of two listings, 33⅓ | Not credited | Not rated. Check the label and sleeve for mono | – |
 | **–** | Columbia radio promo | CS 9655 | 1968 | Mono, 33⅓ | Not credited | Not rated. White label, stereo number. Not sold commercially | – |
