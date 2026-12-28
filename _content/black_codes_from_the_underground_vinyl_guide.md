@@ -4,7 +4,7 @@
 
 *Black Codes (From the Underground)* was recorded at RCA Studio A in New York in January 1985. Steve Epstein produced it, with George Butler as executive producer. The [credits on Wynton Marsalis's website](https://wyntonmarsalis.org/discography/title/black-codes) give the dates as January 11 and 14, while [Wikipedia](https://en.wikipedia.org/wiki/Black_Codes_(From_the_Underground)) lists January 7 to 11 and 14. Columbia released it in June 1985 as FC 40009, mastered by Vlado Meller.
 
-The session was recorded on a digital multitrack, so no pressing is analog from start to finish. Sources do not fully agree on what the reissues were cut from. Two modern editions exist beside the 1985 original, from ORG Music in 2014 and Vinyl Me, Please in 2023. Originals are common and usually cost about $10 to $15, so the reissues have to justify a much higher price.
+The session was recorded on a digital multitrack, so no pressing is analog from start to finish. Sources do not fully agree on what the reissues were cut from. Two modern editions exist beside the 1985 original, from ORG Music in 2014 and Vinyl Me, Please in 2023. Originals are easy to find and cost much less than either reissue, so the reissues have to justify the difference.
 
 **Best early pressing for audiophiles:** An original [Columbia FC 40009](https://www.discogs.com/release/395747), from either the Carrollton or the Pitman plant.
 
@@ -26,7 +26,7 @@ The credits do not say whether the finished mix went to digital or analog tape. 
 
 [Columbia FC 40009, Pitman pressing](https://www.discogs.com/release/14587364), came from the New Jersey plant. It has P markings in the runouts and several documented variants. One owner calls the sound quality excellent. No comparison between the two plants was found, so condition matters more than which one made the copy.
 
-[CBS 26686](https://www.discogs.com/release/1541225) is the European issue, pressed in the Netherlands. It has a printed inner sleeve and STEMRA rights markings. Prices are similar to the American LP, but no published sound report was found.
+[CBS 26686](https://www.discogs.com/release/1541225) is the European issue. It has a printed inner sleeve. No published sound report was found.
 
 CBS/Sony 28AP 3097 is the Japanese issue, also from 1985. The [list of versions on Discogs](https://www.discogs.com/master/65074) shows both regular and promo copies. No sound report was found for it either.
 
@@ -34,9 +34,9 @@ CBS/Sony 28AP 3097 is the Japanese issue, also from 1985. The [list of versions 
 
 [ORG Music ORGM-1096](https://www.discogs.com/release/5793563) is a 180g LP. [Dischord's listing](https://dischord.com/release/orgm1096/black-codes) says Bernie Grundman's studio remastered it from the original analog tapes and Pallas pressed it in Germany. The phrase "original analog tapes" can refer only to a mix or master tape, because the session itself was digital.
 
-Owners agree about the vinyl. One detailed review on the release page reports very quiet surfaces, a low noise floor and wide dynamic range. A buyer on [Amazon Spain](https://www.amazon.es/Black-Underground-Vinilo-Wynton-Marsalis/dp/B00HZMRWLG) also describes a silent background and very good sound.
+One detailed owner review on the [release page](https://www.discogs.com/release/5793563) reports very quiet surfaces, a low noise floor and wide dynamic range.
 
-A reviewer on [Amazon Canada](https://www.amazon.ca/Black-Codes-Underground-Wynton-Marsalis/dp/B085DRDYRL) compared it with the Columbia original. They heard slightly rounder bass and less strident cymbals from the reissue. They also said the original was very good, so the difference they describe is small.
+A reviewer on [Amazon Canada](https://www.amazon.ca/Black-Codes-Underground-Wynton-Marsalis/dp/B085DRDYRL) compared it with the Columbia original. They describe a silent background on the reissue, and heard slightly rounder bass and less strident cymbals from the reissue. They also said the original was very good, so the difference they describe is small.
 
 ## Vinyl Me, Please Classics (2023)
 
@@ -48,17 +48,17 @@ Owner reviews on the release page are positive about the sound and the pressing.
 
 **$:** A clean original [Columbia FC 40009](https://www.discogs.com/release/395747) from either plant. The [European CBS 26686](https://www.discogs.com/release/1541225) costs about the same.
 
-**$$:** The [ORG Music reissue](https://www.discogs.com/release/5793563), for quiet vinyl and a slightly smoother top end. Sealed copies are sometimes listed for far more. The [Vinyl Me, Please edition](https://www.discogs.com/release/27919077) is in the same range and adds the gatefold and booklet.
+**$$:** The [ORG Music reissue](https://www.discogs.com/release/5793563), for quiet vinyl and a slightly smoother top end. The [Vinyl Me, Please edition](https://www.discogs.com/release/27919077) is in the same range and adds the gatefold and booklet.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **A** | ORG Music | ORGM-1096 | 2014 | Stereo, 33⅓, 180g | Bernie Grundman, from analog tapes per the listing. Pressed at Pallas | Several owners report very quiet vinyl. One prefers it slightly to the original | [Discogs](https://www.discogs.com/release/5793563) |
+| **A** | ORG Music | ORGM-1096 | 2014 | Stereo, 33⅓, 180g | Bernie Grundman Studios, from analog tapes per the listing. Pressed at Pallas | Two owner reviews report very quiet vinyl. One hears slightly smoother highs than the original | [Discogs](https://www.discogs.com/release/5793563) |
 | **B** | Columbia original, Carrollton pressing | FC 40009 | 1985 | Stereo, 33⅓ | Vlado Meller, CBS Recording Studios | "VLADO" in the runout. Owner reviews positive | [Discogs](https://www.discogs.com/release/395747) |
 | **B** | Columbia original, Pitman pressing | FC 40009 | 1985 | Stereo, 33⅓ | Vlado Meller, CBS Recording Studios | Several runout variants. Owner reviews positive | [Discogs](https://www.discogs.com/release/14587364) |
 | **B** | Vinyl Me, Please Classics | 19658795151 | 2023 | Stereo, 33⅓, 180g | Ryan Smith, Sterling Sound, described as DAA. Pressed at GZ Media | Sound praised by owners. Gatefold photo poorly reproduced | [Discogs](https://www.discogs.com/release/27919077) |
-| **–** | CBS (Netherlands) | CBS 26686 | 1985 | Stereo, 33⅓ | Not credited | Not rated. Printed inner sleeve | [Discogs](https://www.discogs.com/release/1541225) |
+| **–** | CBS (Europe) | CBS 26686 | 1985 | Stereo, 33⅓ | Not credited | Not rated. Printed inner sleeve | [Discogs](https://www.discogs.com/release/1541225) |
 | **–** | CBS/Sony (Japan) | 28AP 3097 | 1985 | Stereo, 33⅓ | Not credited | Not rated. Promo copies share the number | – |
 
 ## References

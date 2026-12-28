@@ -8,7 +8,7 @@ Two things separate the LP editions, which are completeness and pitch. Columbia'
 
 **Best early pressing for audiophiles:** Columbia's *The Louis Armstrong Story* on the [Masterworks label, ML 4383 to ML 4386](https://www.discogs.com/release/4437331), from 1951. It is a selection, not a complete set.
 
-**Best modern pressing for audiophiles:** [Columbia CJ 45142](https://www.discogs.com/release/12765167), *Volume IV* of the Jazz Masterpieces series. It covers only the 1928 recordings with Earl Hines.
+**Best modern pressing for audiophiles:** [Columbia CJ 45142](https://www.discogs.com/release/12765167), *Volume IV* of the Jazz Masterpieces series. It covers only the 1928 recordings with Earl Hines. It is chosen for its corrected pitch, since no review of the LP itself was found.
 
 **Best-value modern:** Parlophone's [*His Greatest Years*](https://www.discogs.com/release/3941156), which covers the sessions across four inexpensive LPs. No published review of its sound was found.
 
@@ -30,7 +30,9 @@ ML 4383 has only 12 Hot Five tracks, so the set is a selection. A [Steve Hoffman
 
 [Columbia CL 851](https://www.discogs.com/release/2015156) began the June 1956 reissue, which ran to CL 854 with the same tracks and notes. [CL 852](https://www.discogs.com/release/2342408) is the Hot Seven volume and [CL 853](https://www.discogs.com/release/4296980) the Earl Hines one. The first copies have red and black six-eye labels. The series stayed in print into the 1970s with later labels, so the cover alone does not date a copy.
 
-Opinions on the later copies vary. One [forum listener](https://forums.stevehoffman.tv/threads/louis-armstrong-hot-fives-and-sevens-the-best-one.47579/) rates the 1970s Columbia repressings as the best LP option, though well short of a clean OKeh 78. [Riccardi](https://dippermouth.blogspot.com/2012/12/so-you-wanna-buy-hot-fives-and-hot.html) reports that some of Columbia's early LP reissues are in the wrong key, usually a little flat.
+Opinions on the later copies vary. Mastering engineer [Steve Hoffman](https://forums.stevehoffman.tv/threads/louis-armstrong-hot-fives-and-sevens-the-best-one.47579/) wrote in 2005 that the 1970s Columbia repressings sound the best, though well short of a clean OKeh 78. Another member of the thread also recommends the 1970s LPs. That conflicts with the preference there for the 1951 set.
+
+Columbia CL 851 and its companions may share a pitch fault. [Riccardi](https://dippermouth.blogspot.com/2012/12/so-you-wanna-buy-hot-fives-and-hot.html) reports that some of Columbia's early LP reissues are in the wrong key, usually a little flat.
 
 ## The complete European and Australian editions
 
@@ -40,15 +42,15 @@ PMC 1140 first pressings from 1961 have black and gold labels. A [1965 repress](
 
 [CBS 66801](https://www.discogs.com/release/7895537) is a French box of eight LPs titled *Intégrale V.S.O.P.*, from 1974. Its series was produced by Kurt Mohr and set out to cover everything Armstrong made for OKeh between 1925 and 1932. Single volumes had appeared from 1962, per the [museum's account](https://virtualexhibits.louisarmstronghouse.org/2026/01/07/hot-five-centennial-celebration-part-10-later-reissues-in-the-lp-and-cd-era/). The title stands for "Very Special Old Phonography."
 
-[World Records SM421/4](https://www.discogs.com/release/5568559) is a British box of four LPs from 1981, *The Louis Armstrong Legend 1925-29*. Its notes credit Chris Ellis as compiler and John Wadley with the remastering. No review of the sound was found.
+[World Records SM421/4](https://www.discogs.com/release/5568559) is a British box of four LPs, *The Louis Armstrong Legend 1925-29*. The release page dates it to 1981, while a [dealer listing](https://us.rarevinyl.com/products/louis-armstrong-the-louis-armstrong-legend-uk-vinyl-box-set-sm421-2-3-4-492760) gives 1978 and says it remasters the *His Greatest Years* albums. Its notes credit Chris Ellis as compiler and John Wadley with the remastering. No review of the sound was found.
 
 [Joker C 67/5](https://www.discogs.com/release/4403365) is an Italian box of five LPs from 1981, *"Satchmo" 1926-1928*. One [reader comment](https://dippermouth.blogspot.com/2012/12/so-you-wanna-buy-hot-fives-and-hot.html) on Riccardi's comparison of the CD sets praises its low surface noise and clear highs. The source of its transfers is not known.
 
 ## Columbia Jazz Masterpieces (1988–1989)
 
-[Columbia CJ 45142](https://www.discogs.com/release/12765167) is the fourth and last volume, with the Earl Hines recordings. [Riccardi](https://dippermouth.blogspot.com/2012/12/so-you-wanna-buy-hot-fives-and-hot.html) says the series was put right by this point. He describes the discs from here on as being in the correct keys.
+[Columbia CJ 45142](https://www.discogs.com/release/12765167) is the fourth and last volume, with the Earl Hines recordings. [Riccardi](https://dippermouth.blogspot.com/2012/12/so-you-wanna-buy-hot-fives-and-hot.html) says the series was put right by this point. He describes the discs from here on as being in the correct keys. He was writing about the CD versions, so his comments on sound may not carry over to the LP.
 
-[Columbia CJ 44422](https://www.discogs.com/release/2300029) is Volume III, covering May 1927 to June 1928. It falls between the faulty early volumes and the corrected fourth. Riccardi traces the pitch problem as far as "That's When I'll Come Back to You," from May 1927. The noise reduction applies to this volume as well.
+[Columbia CJ 44422](https://www.discogs.com/release/2300029) is Volume III, covering May 1927 to June 1928. It falls between the faulty early volumes and the corrected fourth. Writing about the CDs, Riccardi traces the pitch problem as far as "That's When I'll Come Back to You," from May 1927. The noise reduction applies to this volume as well.
 
 ## Pressings to avoid
 
@@ -71,11 +73,11 @@ Original OKeh 78s vary too much by title and condition to fit one band. They nee
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
 | **A** | Columbia Masterworks, *The Louis Armstrong Story* Volumes I–IV | ML 4383, ML 4384, ML 4385, ML 4386 | 1951 | Mono, 33⅓, 4 LPs sold singly | Compiled by George Avakian | Preferred by forum listeners to later Columbia pressings. Some tracks slightly flat. Link is to Volume I | [Discogs](https://www.discogs.com/release/4437331) |
-| **B** | Columbia, *The Louis Armstrong Story* Volumes 1–4 | CL 851, CL 852, CL 853, CL 854 | 1956 | Mono, 33⅓, 4 LPs sold singly | Same selection as 1951 | Six-eye labels on first copies. Link is to Volume 1 | [Discogs](https://www.discogs.com/release/2015156) |
-| **B** | Columbia Jazz Masterpieces, *Volume IV* | CJ 45142 | 1989 | Mono, 33⅓ | Digitally remastered | Earl Hines recordings from 1928, in the correct keys | [Discogs](https://www.discogs.com/release/12765167) |
+| **B** | Columbia, *The Louis Armstrong Story* Volumes 1–4 | CL 851, CL 852, CL 853, CL 854 | 1956 | Mono, 33⅓, 4 LPs sold singly | Same selection as 1951 | Six-eye labels on first copies. Steve Hoffman prefers the 1970s repressings. Link is to Volume 1 | [Discogs](https://www.discogs.com/release/2015156) |
 | **C** | Columbia Jazz Masterpieces, *The Hot Fives & Hot Sevens, Volume III* | CJ 44422 | 1989 | Mono, 33⅓ | Digitally remastered with noise reduction | Pitch errors reported on its earliest tracks | [Discogs](https://www.discogs.com/release/2300029) |
 | **D** | Columbia Jazz Masterpieces, *The Hot Fives, Volume I* | CJ 44049 | 1988 | Mono, 33⅓ | Digitally remastered with heavy noise reduction | Plays a half-step flat throughout | [Discogs](https://www.discogs.com/release/2300027) |
 | **D** | Columbia Jazz Masterpieces, *The Hot Fives & Hot Sevens, Volume II* | CJ 44253 | 1988 | Mono, 33⅓ | Digitally remastered with heavy noise reduction | Mostly a half-step flat | [Discogs](https://www.discogs.com/release/2300025) |
+| **–** | Columbia Jazz Masterpieces, *Volume IV* | CJ 45142 | 1989 | Mono, 33⅓ | Digitally remastered | Not rated. Earl Hines recordings from 1928. Correct keys reported for the CD version | [Discogs](https://www.discogs.com/release/12765167) |
 | **–** | Parlophone, *His Greatest Years* Volumes 1–4 (UK) | PMC 1140, PMC 1142, PMC 1146, PMC 1150 | 1961 | Mono, 33⅓, 4 LPs sold singly | Not credited | Not rated. First complete edition. Link is to Volume 1 | [Discogs](https://www.discogs.com/release/3941156) |
 | **–** | CBS, *Intégrale V.S.O.P.* (France) | CBS 66801 | 1974 | Mono, 33⅓, 8 LPs | Produced by Kurt Mohr | Not rated. Covers the OKeh recordings from 1925 to 1932 | [Discogs](https://www.discogs.com/release/7895537) |
 | **–** | World Records, *The Louis Armstrong Legend 1925-29* (UK) | SM421/4 | 1981 | Mono, 33⅓, 4 LPs | Remastered by John Wadley | Not rated | [Discogs](https://www.discogs.com/release/5568559) |
