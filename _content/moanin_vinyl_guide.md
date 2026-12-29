@@ -4,9 +4,9 @@
 
 *Moanin'* was recorded on October 30, 1958 at Rudy Van Gelder's Hackensack studio – a single session that produced one of the definitive hard bop albums, and one of Blue Note's best-engineered recordings. Van Gelder's Telefunken tube condensers captured Art Blakey's explosive drumming, Lee Morgan's trumpet, and Benny Golson's tenor with remarkable immediacy and presence. The album is known informally as *Moanin'* after its opening track, though its original 1959 release was self-titled.
 
-The central collector consideration here is the stereo panning: Van Gelder placed Morgan's trumpet hard left and Golson's tenor hard right, creating a wide channel separation that some find exhilarating and others find fatiguing. The mono original (BLP 4003) collapses this into a unified, punchy ensemble sound many prefer. Most modern reissues are stereo; a small number of audiophile mono reissues exist but are scarce and of uncertain provenance. *Moanin'* is also heavily bootlegged in the EU budget market – DOL, Waxtime, and similar grey-market pressings should be avoided entirely.
+The central collector consideration here is the stereo panning: Van Gelder placed Morgan's trumpet hard left and Golson's tenor hard right, creating a wide channel separation that some find exhilarating and others find fatiguing. The mono original (BLP 4003) collapses this into a unified, punchy ensemble sound many prefer. Most modern reissues are stereo; the main audiophile mono reissue is the 2004 Classic Records pressing, which is out of print. *Moanin'* is also heavily bootlegged in the EU budget market – DOL, Waxtime, and similar grey-market pressings should be avoided entirely.
 
-**Best early pressing for audiophiles:** [Original mono Blue Note BLP 4003](https://www.discogs.com/release/757945-Art-Blakey-And-The-Jazz-Messengers-Art-Blakey-And-The-Jazz-Messengers) – 47W63rd label, no ® INC, RVG + ear + Plastylite P; unified ensemble sound.
+**Best early pressing for audiophiles:** [Original mono Blue Note BLP 4003](https://www.discogs.com/release/757945-Art-Blakey-And-The-Jazz-Messengers-Art-Blakey-And-The-Jazz-Messengers) – 47W63rd label, no ® INC, RVG + Plastylite ear; unified ensemble sound.
 
 **Best modern pressing for audiophiles:** [Analogue Productions ABNJ 84003 45rpm 2LP, 2011 QRP repress](https://www.discogs.com/release/6401273-Art-Blakey-And-The-Jazz-Messengers-Moanin) – Gray/Hoffman AcousTech mastering, 200g QRP, the 45rpm stereo reference.
 
@@ -30,7 +30,7 @@ This was also, as Wikipedia notes, Blakey's first album for Blue Note in several
 The album has circulated under several names and catalogue numbers across its history, which creates confusion when buying:
 
 - **Original 1959 US mono LP: BLP 4003** (self-titled *Art Blakey and the Jazz Messengers*)
-- **Original 1959 US stereo LP: BST 84003** (same self-titled cover; stereo issues were released simultaneously with mono for some key Blue Note titles from this era, including *Moanin'*)
+- **Original 1959 US stereo LP: BST 84003** (same self-titled cover; released in May 1959, five months after the mono by [LJC's account](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/))
 - **1964 reissue: *Moanin'*** – Blue Note retitled the album using the popular opening track name; this is the "Moanin'" cover most collectors recognise. The original catalogue numbers **BST 84003** (stereo) and **BLP 4003** (mono) continued unchanged – Blue Note used a separate BST 84000 series for stereo releases corresponding to the BLP 4000 series mono releases (e.g., BLP 4003 → BST 84003)
 - All subsequent reissues use some variant of BST 84003 or BLP 4003 as their reference number
 
@@ -50,17 +50,16 @@ Blue Note first pressings from this era are identified through a combination of 
 
 ### Deadwax markers
 
-Three items in the run-out groove are essential for genuine Blue Note originals:
+Two items in the run-out groove are essential for genuine Blue Note originals:
 
 1. **"RVG"** – Rudy Van Gelder's hand-etched initials, stamped into the lacquer at the cutting session. This is non-negotiable for an original Van Gelder pressing.
-2. **The "ear"** – A distinctive hand-etched symbol (resembling a stylised ear) found in the run-out groove, indicating the record was pressed by **Plastylite Corporation**. It is a Plastylite pressing plant identifier, not a Van Gelder mark.
-3. **Plastylite "P"** – a hand-etched capital "P" in the run-out groove, also indicating manufacture by Plastylite Corporation in East Orange, New Jersey, Blue Note's primary pressing plant. Absent on some early copies pressed by alternative plants when Plastylite was at capacity.
+2. **The "ear"** – A distinctive hand-etched symbol found in the run-out groove. It is a stylised letter "P" for **Plastylite Corporation**, Blue Note's main pressing plant. The "ear" and the "Plastylite P" are two names for the same mark, so do not look for both.
 
 ### Matrix codes and the A vs A-1 question
 
-[LJC's 2023 deep-dive](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/) resolved a long-standing collector debate specific to BLP 4003. At his Scully cutting lathe, Van Gelder denominated his first acetate cut for each side simply "A" and "B" – BLP 4003-A / BLP 4003-B. If he recut an acetate, he added a "-1" suffix: BLP 4003-A1. For years, collectors assumed the "A" (no suffix) matrix was the true first pressing. LJC's conclusion after forensic examination of actual copies: **"The mystically elusive copies of BLP 4003-A/B apparently do not exist, or at least no one has ever spotted a copy... BLP 4003-A1/B1 clearly DO exist – in multiple iterations and as a matter of empirical certainty."** The A1 stamper appears on all known genuine first-era Plastylite copies. Some Discogs entries list "A" without the suffix, but this is likely misreading of a very faint "-1."
+[LJC's 2023 article](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/) examines a question specific to BLP 4003. Van Gelder marked his first cut of each side simply "A" and "B," and added "-1" if he cut a side again. In 2017 LJC thought every known copy had the A-1 matrix on side one. Readers then supplied photographs of a copy with a plain "A" matrix and the early label without INC or ®. LJC now concludes that **an original first pressing should have the plain "A" matrix and the faint-print 47 West 63rd label without INC or ®.** Copies marked A-1 come from a later cut, even when they carry the early label.
 
-A further complication: *Moanin'* sold unusually fast for a Blue Note title. When Plastylite ran out of capacity, Blue Note briefly used an additional pressing plant. [LJC identifies this](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/) as likely **Keel Manufacturing** in Hauppauge, Long Island, based on a "K" stamp in the deadwax in place of the Plastylite "P" – though the specific plant attribution for early 1960s Blue Note overflow pressings is debated among collectors. These copies have all other original markers (RVG, 47W63rd labels) but no Plastylite "P" and no Plastylite ear. [LJC](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/): "There is no question it is pressed from Van Gelder metal, but crucially, the expected Plastylite 'P' is missing." These are genuine Blue Note pressings but arguably not Plastylite originals.
+Some copies have the RVG stamp and 47 West 63rd labels but no Plastylite ear. One carried a stamp like a "K," which [LJC's 2017 article](https://londonjazzcollector.wordpress.com/2017/10/14/art-blakey-and-the-jazz-messengers-1958-blue-note/) links to **Keel Manufacturing** on Long Island. LJC first suggested an extra run made when Blue Note was short of capacity. In later comments on that page, LJC describes Liberty using Keel for reissues after 1966, with original metal and leftover labels. Treat a copy without the ear as a probable later pressing.
 
 ### The "9M" mark
 
@@ -68,21 +67,21 @@ Some early copies carry a faint "9M" marking on Side 1. This appears to be an ea
 
 ### Deep groove
 
-The deep groove – a raised circular ridge running around the label – is present on Blue Note pressings from the mid-1950s through approximately 1966. All genuine original BLP 4003 / BST 84003 pressings should have deep groove on both sides. Its absence from a supposedly "original" copy is a red flag.
+The deep groove – a circular channel pressed into the label area – is present on Blue Note pressings from the mid-1950s through approximately 1966. All genuine original BLP 4003 / BST 84003 pressings should have deep groove on both sides. Its absence from a supposedly "original" copy is a red flag.
 
 ### Stereo vs mono in the original
 
-The stereo BST 84003 was issued simultaneously with the mono BLP 4003 in 1959. Unlike *Kind of Blue* or *Mingus Ah Um*, where the mono was the primary artistic document and the stereo was supplementary, for Blue Note recordings of this era the situation is more nuanced. Van Gelder recorded in mono (single microphone perspective) with stereo achieved through deliberate multi-microphone placement – the stereo image on BST 84003 is real, not a fold-down, but it is also somewhat artificially wide. The instrument panning is notable: Lee Morgan's trumpet is separated to one channel, Benny Golson's tenor to the other, with Timmons's piano and the rhythm section in between. Some listeners find this exhilarating – a sense of the instruments arrayed before you. Others (and many audiophiles) find it distracting, particularly at high volume. The mono BLP 4003 collapses this into a unified, dense ensemble sound that many prefer for its coherence and impact.
+The stereo BST 84003 followed the mono in May 1959, according to the release dates [LJC cites](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/). Unlike *Kind of Blue* or *Mingus Ah Um*, where the mono was the primary artistic document and the stereo was supplementary, for Blue Note recordings of this era the situation is more nuanced. Van Gelder was recording to two-track tape by then but [still thinking in mono](https://londonjazzcollector.wordpress.com/2017/10/14/art-blakey-and-the-jazz-messengers-1958-blue-note/), in LJC's view. The stereo image on BST 84003 is real, not a fold-down, but it is wide. The instrument panning is notable: Lee Morgan's trumpet is separated to one channel, Benny Golson's tenor to the other, with Timmons's piano and the rhythm section in between. Some listeners find this exhilarating – a sense of the instruments arrayed before you. Others (and many audiophiles) find it distracting, particularly at high volume. The mono BLP 4003 collapses this into a unified, dense ensemble sound that many prefer for its coherence and impact.
 
-[LJC](https://londonjazzcollector.wordpress.com/2017/10/14/art-blakey-and-the-jazz-messengers-1958-blue-note/) on the sound of the mono 47W63rd label: "Truly lovely recording, one of Van Gelder's finest sessions." [The Skeptical Audiophile](https://ontherecord.co/2023/02/25/art-blakey-moanin-super-hot-stamper/), on a NM stereo 47W63rd label: "This vintage pressing has the kind of Tubey Magical Midrange that modern records can barely BEGIN to reproduce."
+[LJC](https://londonjazzcollector.wordpress.com/2023/12/01/art-blakey-blp-4003-moanin-1958-original-1st-pressing-status/) on the recording: "Truly lovely recording, one of Van Gelder's finest sessions." [The Skeptical Audiophile](https://ontherecord.co/2023/02/25/art-blakey-moanin-super-hot-stamper/), a record dealer, on a vintage stereo reissue it was selling: "This vintage Blue Note pressing has the kind of Tubey Magical Midrange that modern records can barely BEGIN to reproduce."
 
 ### Market values (NM condition)
 
-- NM **mono BLP 4003 47W63rd label** (47W63rd, no ® INC, RVG + ear + Plastylite P) commands the highest prices of any variant; white label promos command considerably more still
-- NM **mono BLP 4003 47W63rd label** (47W63rd with INC+®, RVG + ear + Plastylite P) sits well below the no-INC mono variant
+- NM **mono BLP 4003 47W63rd label** (47W63rd, no ® INC, RVG + Plastylite ear) commands the highest prices of any variant; white label promos command considerably more still
+- NM **mono BLP 4003 47W63rd label** (47W63rd with INC+®, RVG + Plastylite ear) sits well below the no-INC mono variant
 - NM **stereo BST 84003 47W63rd label** (47W63rd, no ® INC) sits between the two mono variants above
 - NM **stereo BST 84003 47W63rd label** (47W63rd with INC+®) is comparable to the with-INC mono variant
-- Keel plant copies (RVG + "K" instead of Plastylite P, no ear) are the most affordable of the genuine original-era pressings
+- Copies without the ear, including those attributed to Keel, are probably later pressings and are the most affordable with these labels
 
 ---
 
@@ -106,7 +105,7 @@ The 2011 repress on 200g QRP vinyl is widely considered sonically equal to or sl
 
 ### Music Matters Jazz 33rpm 180g LP (2014) – the definitive single-disc reissue
 
-**Cat. MMBST-84003** | Secondary Universal Music label: **B0020563-01**, Blue Note **ST-84003** ([Discogs r5851206](https://www.discogs.com/release/5851206-Art-Blakey-And-The-Jazz-Messengers-Moanin)) | Barcode: **693692999662**. Format: single 180g LP at 33⅓, luxurious laminated gatefold with session photos, limited to **2,500 copies**. **Mastered by Kevin Gray at Cohearent Audio, AAA, from the original analog master tapes.** Pressed at **RTI** (US). Stereo.
+**Cat. MMBST-84003** | Secondary Universal Music label: **B0020563-01**, Blue Note **ST-84003** ([Discogs r5851206](https://www.discogs.com/release/5851206-Art-Blakey-And-The-Jazz-Messengers-Moanin)) | Barcode: **693692999662**. Format: single 180g LP at 33⅓, luxurious laminated gatefold with session photos, limited to 2,500 or 3,500 copies (sources differ). **Mastered by Kevin Gray at Cohearent Audio, AAA, from the original analog master tapes.** Pressed at **RTI** (US). Stereo.
 
 Music Matters Jazz, run by Joe Harley and Ron Rambach, produced what is broadly considered the definitive modern 33rpm reissue of this album – and indeed of the entire Blue Note catalogue they touched. The Kevin Gray Cohearent Audio mastering is specifically praised for staying truer to the RVG spirit than the somewhat brighter AP AcousTech mastering. The matrix on the Music Matters pressing reflects Kevin Gray's Cohearent Audio work – the "JH" initials for Joe Harley's quality-control sign-off appear alongside Kevin Gray's "KG" or "KPG" mark. [Vinyl Gourmet](https://www.vinylgourmet.com/en/music/145-art-blakey-and-the-jazz-messengers-moanin-music-matters-180g-vinyl-lp-33rpm-limited-edition-blue-note-us.html): "Audiophile mastering from Original Analog Master Tapes by Kevin Gray at Cohearent Audio on 33rpm 180 grams virgin vinyl pressed at RTI." Vinyl Gourmet rating: Music 10/10, Sound 9.5/10.
 
@@ -122,9 +121,9 @@ A **Blue Note 85th Anniversary Edition on blue vinyl** (2024) was issued as Disc
 
 **Note:** *Moanin'* was **not issued in the Blue Note Tone Poet Vinyl Series** – a common collector misconception. Multiple Discogs owners comment "wish they gave this album the full lush treatment it deserves" and "wish this was a Blue Note Tone Poet release." As of this writing, no Tone Poet edition of BLP 4003 / BST 84003 has been announced.
 
-### Analogue Productions early mono 33rpm (c.1997) – the unverified sleeper
+### Classic Records mono 33⅓ (2004)
 
-Some Discogs community members reference an early Analogue Productions or associated-label 200g mono 33rpm pressing of *Moanin'*, mastered by Bernie Grundman. This is **not a confirmed Classic Records release** – Classic Records held licenses for Columbia, RCA Victor, Vanguard, and Verve, not Blue Note, so a "Classic Records" Blue Note edition would be anomalous. The Discogs comment "Can't touch my Classic Records true mono cut by Grundman" may refer to an early AP mono pressing or may be a label misattribution by the reviewer. If a Grundman mono 200g pressing of BLP 4003 exists from this era, it is most likely an early **Analogue Productions** edition from their 1990s–2000s Blue Note mono series (which used Stan Ricker and/or Grundman). Treat any copy claiming this provenance with care – verify the label and matrix before purchase. Difficult to find; commands a real premium if genuine Grundman mono when it surfaces.
+**Cat. BLP 4003.** [Classic Records](https://www.discogs.com/release/2725504) reissued the album in mono on 200g Quiex SV-P vinyl, mastered by Bernie Grundman. It belongs to the label's series of mono Blue Note reissues. A [2009 review at My Vinyl Review](http://myvinylreview.blogspot.com/2009/05/short-spin-art-blakey-and-jazz.html) praises its sound but finds it a little short of the 45rpm edition in detail and dynamics. This is the modern pressing to look for if the wide stereo panning bothers you.
 
 ### Japanese King Records GXF-series (1970s)
 
@@ -138,7 +137,7 @@ The stereo panning of BST 84003 deserves extended treatment because it defines t
 
 Van Gelder recorded Blakey's quintet with relatively hard left/right separation: Morgan's trumpet predominantly in one channel, Golson's tenor in the other, Timmons's piano and rhythm section in the centre. On the 45rpm AP pressing, this image is reproduced with exceptional clarity and width – Morgan and Golson trade and overlap with startling spatial separation. For some listeners this is revelatory. For others it is fatiguing: as one Discogs owner put it, "it's like two separate islands floating above the stage without any bridge between them."
 
-The mono BLP 4003 original collapses this completely – everything is in the centre, and the result is a different, unified presentation where the ensemble plays *together* rather than *across* the room. Many Discogs owners and LJC commenters explicitly prefer the mono for this reason. The early Analogue Productions Grundman mono reissue (unverified; see above) is the only known modern pressing that aims to offer this mono presentation, though its provenance is uncertain.
+The mono BLP 4003 original collapses this completely – everything is in the centre, and the result is a different, unified presentation where the ensemble plays *together* rather than *across* the room. Many Discogs owners and LJC commenters explicitly prefer the mono for this reason. The 2004 Classic Records reissue, cut by Bernie Grundman, is the modern way to hear the album in mono.
 
 For most buyers choosing among modern stereo reissues, the 33rpm format (Music Matters 33, Classic Vinyl 2021) tends to present the stereo image with slightly less clinical separation than the 45rpm (AP), which some find more relaxed and enjoyable.
 
@@ -186,11 +185,12 @@ For most listeners, the Blue Note Classic Vinyl Series covers the essential list
 |---|---|---|---|---|---|---|---|
 | **S** | Original mono, 47W63rd label, no ® | BLP 4003 | 1959 | Mono, 33⅓ | RVG lacquer, Plastylite, 47W63rd no INC | True first mono | [Discogs](https://www.discogs.com/release/757945-Art-Blakey-And-The-Jazz-Messengers-Art-Blakey-And-The-Jazz-Messengers) |
 | **S** | ABNJ 84003 AP 45rpm 2LP, QRP repress | ABNJ 84003 | 2011 | Stereo, 45rpm, 2×200g | Original tapes → Gray/Hoffman, AcousTech, QRP | 200g unnumbered; current 45rpm reference | [Discogs](https://www.discogs.com/release/6401273-Art-Blakey-And-The-Jazz-Messengers-Moanin) |
-| **A** | Music Matters 33rpm 180g | MMBST-84003 | 2014 | Stereo, 33⅓, 180g, gatefold | Original tapes → Kevin Gray, Cohearent, RTI | 2,500 copies; preferred everyday pressing | [Discogs](https://www.discogs.com/release/5851206-Art-Blakey-And-The-Jazz-Messengers-Moanin) |
+| **A** | Music Matters 33rpm 180g | MMBST-84003 | 2014 | Stereo, 33⅓, 180g, gatefold | Original tapes → Kevin Gray, Cohearent, RTI | Limited edition; preferred everyday pressing | [Discogs](https://www.discogs.com/release/5851206-Art-Blakey-And-The-Jazz-Messengers-Moanin) |
 | **A** | Original stereo, 47W63rd label, no ® | BST 84003 | 1959 | Stereo, 33⅓ | RVG lacquer, Plastylite, 47W63rd no INC | True first stereo; wide panning | [Discogs](https://www.discogs.com/release/4408872-Art-Blakey-And-The-Jazz-Messengers-Art-Blakey-And-The-Jazz-Messengers) |
 | **A** | AP 45rpm 2LP, original RTI | ABNJ 84003 | 2008 | Stereo, 45rpm, 2×180g | Original tapes → Gray/Hoffman, AcousTech, RTI | Original numbered edition | [Discogs](https://www.discogs.com/release/2942743-Art-Blakey-And-The-Jazz-Messengers-Moanin) |
 | **B** | Original mono, 47W63rd label, INC+® | BLP 4003 | 1959–61 | Mono, 33⅓ | RVG lacquer, Plastylite, 47W63rd INC | Second pressing era; excellent | [Discogs](https://www.discogs.com/release/757945-Art-Blakey-And-The-Jazz-Messengers-Art-Blakey-And-The-Jazz-Messengers) |
 | **B** | Original stereo, 47W63rd label, INC+® | BST 84003 | 1959–61 | Stereo, 33⅓ | RVG lacquer, Plastylite, 47W63rd INC | Still very good | [Discogs](https://www.discogs.com/release/4408872-Art-Blakey-And-The-Jazz-Messengers-Art-Blakey-And-The-Jazz-Messengers) |
+| **–** | Classic Records mono 200g | BLP 4003 | 2004 | Mono, 33⅓, 200g | Bernie Grundman | Not rated. Quiex SV-P vinyl | [Discogs](https://www.discogs.com/release/2725504) |
 | **B** | Japanese King Records GXF-3002 / 1983 repro | GXF-3002 / BST 84003 | 1977/1983 | Stereo | Japanese King Records pressing | "Sound is liquid gold"; OBI | [Discogs](https://www.discogs.com/release/6775238-Art-Blakey-And-The-Jazz-Messengers-Moanin) |
 | **C** | Blue Note Classic Vinyl 2021 | 0746568 | 2021 | Stereo, 33⅓, 180g | Original tapes → Kevin Gray, Optimal | Best-value modern; non-fill QC risk | [Discogs](https://www.discogs.com/release/18150907-Art-Blakey-The-Jazz-Messengers-Moanin) |
 | **D** | Liberty / UA / Capitol represses | BST 84003 | 1970s–80s | Stereo, 33⅓ | Copy tape, declining quality | Sonically inferior; budget listening only | – |
