@@ -2,74 +2,94 @@
 
 ## Summary
 
-This album was recorded over two sessions, on December 16 and 18, 1954, at Fine Sound Studios in New York, produced by Bob Shad. EmArcy released it in 1955 as MG-36004, titled simply *Sarah Vaughan*. Later reissues added "with Clifford Brown" to the title. The band has Herbie Mann on flute, Paul Quinichette on tenor saxophone, Jimmy Jones on piano, Joe Benjamin on bass and Roy Haynes on drums.
+This album was recorded in New York on December 16 and 18, 1954. EmArcy released it in 1955 as MG-36004, under the title *Sarah Vaughan*. The words "with Clifford Brown" were added on later reissues, so both titles describe the same record. The recording is mono, and any copy listed as stereo has been altered or mislabelled.
 
-The practical choice is between a 1955 original and the Verve Acoustic Sounds Series reissue. Claims about other audiophile editions need checking, since at least one widely repeated claim about a 45rpm reissue of this title does not hold up. Budget reissues vary considerably in quality, and coloured vinyl imports carry no mastering credits at all.
+Two audiophile reissues compete with the original. The 2021 Verve Acoustic Sounds edition was cut from the original analog tapes, and one critic prefers it to a first pressing. The 2004 Speakers Corner LP is out of print, but it still has loyal supporters. Clean 1955 copies are scarce and expensive, which makes the 2021 edition the practical choice for most buyers.
 
-**Best early pressing for audiophiles:** [EmArcy MG-36004](https://www.discogs.com/release/3050687), the 1955 mono original on the blue and silver drummer label.
+**Best early pressing for audiophiles:** [EmArcy MG-36004](https://www.discogs.com/release/3050687), the American mono original from 1955.
 
-**Best modern pressing for audiophiles:** The [Verve Acoustic Sounds Series edition](https://www.discogs.com/release/16840773), cut by Ryan K. Smith at Sterling Sound and pressed at Quality Record Pressings.
+**Best modern pressing for audiophiles:** The [Verve Acoustic Sounds AEMA 41301](https://www.discogs.com/release/16840773), cut by Ryan K. Smith from the original analog tapes.
 
-**Best-value modern:** A 1983 Mercury/EmArcy Japanese pressing.
+**Best-value modern:** The same [Verve Acoustic Sounds LP](https://www.discogs.com/release/16840773). Cheaper reissues exist, but none found names both its engineer and its source.
 
 ## Recording history and tape provenance
 
-Vaughan and Brown had reportedly discussed recording together for nearly three years. By the time the sessions happened both were on the same label, with Vaughan recording pop material for Mercury and jazz for its EmArcy subsidiary.
+Both sessions took place at Fine Sound in New York, according to the [Clifford Brown sessionography](https://www.jazzdisco.org/clifford-brown/discography/). Bob Shad produced them. Ernie Wilkins arranged and conducted. Vaughan recorded pop songs for Mercury at the time and jazz for EmArcy, its subsidiary.
 
-Brown, Quinichette and Mann do not appear on the album's best-known track. Vaughan performs "Embraceable You" with the rhythm section alone.
+The band has Brown on trumpet, Paul Quinichette on tenor saxophone and Herbie Mann on flute. Jimmy Jones plays piano, Joe Benjamin bass and Roy Haynes drums. Vaughan and Brown had known each other for almost three years, according to [Jazz History Online](https://jazzhistoryonline.com/sarah-vaughan/). They made no other studio album together, and Brown died in June 1956.
 
-This was the only studio meeting between Vaughan and Brown. He died in a car accident in June 1956, at 25.
+Four tracks come from December 16. They are "September Song," "Lullaby of Birdland," "I'm Glad There Is You" and "You're Not the Kind." The other five are from December 18. Vaughan sings "Embraceable You" with the rhythm section alone.
 
-## A reissue that does not exist
+The LP uses an edited version of "Lullaby of Birdland." An alternate take also survives and appears as a tenth track on some reissues. The original analog tapes still existed in 2021, when they were used for a new cutting.
 
-One source claims a 2019 Analogue Productions 45rpm reissue of this album, mastered by Kevin Gray. That claim does not survive a check against Analogue Productions' own catalogue.
+## Original EmArcy pressing (1955)
 
-Their confirmed Sarah Vaughan titles are APJ 191, *Crazy and Mixed Up*, and APJ 196, *Send in the Clowns* with the Count Basie Orchestra. Both are Pablo-label recordings from the 1980s, not this 1954 EmArcy session.
+[EmArcy MG-36004](https://www.discogs.com/release/3050687) is the American original. [Microgroove's label study](http://microgroove.jp/mercury/MG36004.shtml) shows a blue label with a silver rim. The matrix number on its copy begins YMG36004. That site describes the sound of the record as great.
 
-No Analogue Productions catalogue number for this title appears anywhere in that discography. A seller offering one is describing something else.
+MG-36004 was pressed more than once, so the label alone does not prove a first pressing. The runout number and stamper code should be compared with the listed variants. At least one repress came from an Indianapolis plant.
 
-## Original EmArcy pressings (1955)
+Condition matters more than small differences between early copies. Quiet vocals and slow tempos leave surface noise exposed. The 2021 reissue is the safer purchase unless a seller has played the original and graded it carefully.
 
-[EmArcy MG-36004](https://www.discogs.com/release/3050687) on the blue and silver drummer label is the first pressing. Owner reviews describe a forward, full and immediate sound typical of good mid-1950s EmArcy engineering.
+## Verve Acoustic Sounds Series (2021)
 
-Clean copies are hard to find. A well-loved vocal record of this age tends to have been played rather than shelved, so condition varies more than the label variant does.
+[Verve Acoustic Sounds AEMA 41301](https://www.discogs.com/release/16840773) was cut in mono by Ryan K. Smith at Sterling Sound. The [Acoustic Sounds store page](https://store.acousticsounds.com/d/154989/Sarah_Vaughan-Sarah_Vaughan-180_Gram_Vinyl_Record) names the original analog tapes as the source. Quality Record Pressings made the 180g LP, and Stoughton printed the gatefold jacket. It adds an alternate "Lullaby of Birdland" as a tenth track.
 
-## Verve Acoustic Sounds Series
+Fred Kaplan's [review in Stereophile](https://www.stereophile.com/content/may-2021-jazz-record-reviews) judges AEMA 41301 clearly better than an original pressing. It gives five stars for performance and three and a half for sound. The store page reprints the review with four and a half stars for sound. It also quotes Kaplan on a slight electronic haze in the recording.
 
-The [Acoustic Sounds edition](https://www.discogs.com/release/16840773) was cut by Ryan K. Smith at Sterling Sound from the original analog tapes. The "STERLING" etching in the runout confirms it. It is pressed on 180g at Quality Record Pressings, in a Stoughton gatefold tip-on jacket.
+Dennis D. Davis reviewed AEMA 41301 for Hi-Fi+. The [store page](https://store.acousticsounds.com/d/154989/Sarah_Vaughan-Sarah_Vaughan-180_Gram_Vinyl_Record) reprints that review, which gives nine out of ten for the recording and strong praise for the reissue.
 
-Stereophile rated [this edition](https://www.discogs.com/release/16840773) 5 out of 5 for performance and 3.5 for sonics. One retailer review states it sounds markedly better than the original pressing.
+The main complaint concerns the end of each side. A listener in a [Steve Hoffman Forums thread](https://forums.stevehoffman.tv/threads/verve-label-group-ume-announces-chad-kassem-supervised-all-analog-classic-jazz-reissue-series.967239/page-118) hears "Jim" and "It's Crazy" lose detail compared with the earlier tracks. An owner also reports that "It's Crazy" stops abruptly. It is not known whether that comes from the tape or the cutting.
 
-One owner report describes an abrupt cutoff at the end of "It's Crazy," as though the needle had been lifted early. Whether that is in the source tape or specific to some copies is unresolved.
+## Speakers Corner reissue (2004)
 
-## Japanese and European reissues
+[EmArcy MG 36004 from Speakers Corner](https://www.discogs.com/release/3281988) is a German mono reissue on 180g vinyl. A sticker on the sleeve promises pure analog mastering, and the LP was pressed by Pallas. Members of a [forum thread on the album](https://forums.stevehoffman.tv/threads/sarah-vaughans-debut-lp-for-emarcy-records.201913/) credit the cutting to Willem Makkee. No credit from the label itself was found.
 
-A 1983 Mercury/EmArcy Japanese pressing is well regarded by collectors for cleanliness and detail. No mastering credit for it has been confirmed.
+Most reports on the Speakers Corner LP are favorable. Listeners in the [same thread](https://forums.stevehoffman.tv/threads/sarah-vaughans-debut-lp-for-emarcy-records.201913/) praise its mastering and pressing. Owners rate it about 4.7 out of 5. One dissenting listener finds it veiled beside an SACD of the album.
 
-Various later European Direct Metal Mastering imports exist, on black vinyl and on blue and purple coloured variants. None carries a confirmed mastering credit, so coloured vinyl and import packaging should not be read as audiophile production.
+No published comparison between the Speakers Corner and the 2021 Verve was found. Forum opinion is divided, and some listeners still prefer the older LP. The Verve has the clearer mastering credit and is easier to find. A [dealer page](https://www.audiophileusa.com/product/sarah-vaughan-p168114.html) lists the Speakers Corner as out of print.
 
-One Discogs reviewer of a 2019 Waxtime reissue calls it a mixed bag for collectors, audiophiles and casual listeners. It is marketed as a cheaper alternative to an original. Its entry sits on the [Discogs master](https://www.discogs.com/master/229892).
+## Japanese pressings
+
+[EmArcy 195J-5](https://www.discogs.com/release/6309726) is a Japanese mono reissue from the early 1980s, made by Nippon Phonogram. It belongs to a Clifford Brown series and has a blue EmArcy label with silver print. The listing says that new masters were made from copies of the original tapes held in Mercury's archive. That places it at least one generation from the source.
+
+[EmArcy BT-1324](https://www.discogs.com/release/20690677) is an earlier Japanese mono issue from 1974, also from a Clifford Brown series. The linked copy is a promotional one. No review of either Japanese pressing was found.
+
+## Other reissues
+
+[Trip TLP-5501](https://www.discogs.com/release/2129033) is an American mono reissue from 1974. One owner likes its crisp and dynamic sound and recommends a mono cartridge. No mastering credit was found.
+
+[WaxTime In Color 950673](https://www.discogs.com/release/13487096) is a European reissue from 2019 on blue 180g vinyl, with a bonus track. One owner reports mostly quiet vinyl and somewhat compressed sound. The same review advises collectors who want the best sound to find an earlier pressing. No engineer or tape source is credited.
+
+[20th Century Masterworks](https://www.discogs.com/release/17425453) issued a purple 180g edition in 2021. It is listed as stereo, although the album was recorded in mono. A [Jazz Journal review](https://jazzjournal.co.uk/2021/10/06/sarah-vaughan-clifford-brown-sarah-vaughan-clifford-brown/) of a colored-vinyl edition from the same year praises the music and packaging. It does not assess the mastering.
 
 ## Buyer's guide by budget
 
-**$$:** A 1983 Mercury/EmArcy Japanese pressing, or a standard modern reissue with its mastering credit checked rather than assumed.
+**$$:** The [Verve Acoustic Sounds AEMA 41301](https://www.discogs.com/release/16840773). The [Speakers Corner MG 36004](https://www.discogs.com/release/3281988) has sold for similar prices and is the alternative when a clean copy appears.
 
-**$$$:** The [Verve Acoustic Sounds Series edition](https://www.discogs.com/release/16840773), with a confirmed mastering credit and solid production.
-
-**$$$$:** A clean [EmArcy MG-36004](https://www.discogs.com/release/3050687) original, priced on condition.
+**$$$$:** A clean [EmArcy MG-36004](https://www.discogs.com/release/3050687) original. Worn copies cost far less, but surface noise is hard to ignore on this music.
 
 ## Pressing tier summary
 
 | Tier | Pressing | Cat# | Year | Format | Source / Mastering | Notes | Discogs |
 |---|---|---|---|---|---|---|---|
-| **A** | EmArcy original | MG-36004 | 1955 | Mono, 33⅓ | EmArcy lacquer | First pressing. Blue and silver drummer label | [Discogs](https://www.discogs.com/release/3050687) |
-| **A** | Verve Acoustic Sounds Series | – | 2020 | Mono, 33⅓, 180g | Ryan K. Smith, Sterling Sound, confirmed by the runout. Pressed at QRP | Stoughton gatefold tip-on. Stereophile 5/5 performance, 3.5/5 sonics | [Discogs](https://www.discogs.com/release/16840773) |
-| **B** | Mercury/EmArcy (Japan) | – | 1983 | Mono, 33⅓ | Not credited | Well regarded by collectors for cleanliness and detail | – |
-| **C** | Waxtime reissue | – | 2019 | Mono, 33⅓ | Not credited | One owner review calls it a mixed bag against its budget-alternative marketing | – |
-| **–** | European DMM imports | – | Various | Mono, 33⅓ | Not credited | Not rated. Black, blue and purple vinyl variants documented | – |
+| **A** | Verve Acoustic Sounds Series | AEMA 41301 | 2021 | Mono, 33⅓, 180g | Ryan K. Smith, Sterling Sound, from the original analog tapes | Pressed at QRP. Preferred to an original by one critic | [Discogs](https://www.discogs.com/release/16840773) |
+| **A** | EmArcy original (US) | MG-36004 | 1955 | Mono, 33⅓ | Not credited | Blue label with silver rim. Praised by Microgroove | [Discogs](https://www.discogs.com/release/3050687) |
+| **A** | Speakers Corner (Germany) | MG 36004 | 2004 | Mono, 33⅓, 180g | Analog mastering, credited to Willem Makkee by listeners | Pressed at Pallas. Mostly favorable reports, one dissent | [Discogs](https://www.discogs.com/release/3281988) |
+| **C** | WaxTime In Color, blue vinyl | 950673 | 2019 | 33⅓, 180g | Not credited | Owner reports quiet vinyl but compressed sound | [Discogs](https://www.discogs.com/release/13487096) |
+| **–** | EmArcy (Japan) | 195J-5 | Early 1980s | Mono, 33⅓ | From copies of the original tapes | Not rated. Made by Nippon Phonogram | [Discogs](https://www.discogs.com/release/6309726) |
+| **–** | EmArcy (Japan) | BT-1324 | 1974 | Mono, 33⅓ | Not credited | Not rated. Promotional copy linked | [Discogs](https://www.discogs.com/release/20690677) |
+| **–** | Trip (US) | TLP-5501 | 1974 | Mono, 33⅓ | Not credited | Not rated. One favorable owner report | [Discogs](https://www.discogs.com/release/2129033) |
+| **–** | 20th Century Masterworks, purple vinyl | – | 2021 | Listed as stereo, 33⅓, 180g | Not credited | Not rated. Recording is mono | [Discogs](https://www.discogs.com/release/17425453) |
 
 ## References
 
 - Discogs (master, all versions): [https://www.discogs.com/master/229892](https://www.discogs.com/master/229892)
-- Wikipedia, "Sarah Vaughan (1955 album)": [https://en.wikipedia.org/wiki/Sarah_Vaughan_(1955_album)](https://en.wikipedia.org/wiki/Sarah_Vaughan_(1955_album))
+- Jazz Discography Project, "Clifford Brown Discography": [https://www.jazzdisco.org/clifford-brown/discography/](https://www.jazzdisco.org/clifford-brown/discography/)
 - Jazz History Online, "Sarah Vaughan featuring Clifford Brown": [https://jazzhistoryonline.com/sarah-vaughan/](https://jazzhistoryonline.com/sarah-vaughan/)
+- Microgroove, EmArcy MG 36004: [http://microgroove.jp/mercury/MG36004.shtml](http://microgroove.jp/mercury/MG36004.shtml)
+- Acoustic Sounds, "Sarah Vaughan": [https://store.acousticsounds.com/d/154989/Sarah_Vaughan-Sarah_Vaughan-180_Gram_Vinyl_Record](https://store.acousticsounds.com/d/154989/Sarah_Vaughan-Sarah_Vaughan-180_Gram_Vinyl_Record)
+- Stereophile, "May 2021 Jazz Record Reviews": [https://www.stereophile.com/content/may-2021-jazz-record-reviews](https://www.stereophile.com/content/may-2021-jazz-record-reviews)
+- Steve Hoffman Forums, "Sarah Vaughan's debut LP for EmArcy Records": [https://forums.stevehoffman.tv/threads/sarah-vaughans-debut-lp-for-emarcy-records.201913/](https://forums.stevehoffman.tv/threads/sarah-vaughans-debut-lp-for-emarcy-records.201913/)
+- Steve Hoffman Forums, Verve Acoustic Sounds Series thread: [https://forums.stevehoffman.tv/threads/verve-label-group-ume-announces-chad-kassem-supervised-all-analog-classic-jazz-reissue-series.967239/page-118](https://forums.stevehoffman.tv/threads/verve-label-group-ume-announces-chad-kassem-supervised-all-analog-classic-jazz-reissue-series.967239/page-118)
+- Jazz Journal, "Sarah Vaughan & Clifford Brown": [https://jazzjournal.co.uk/2021/10/06/sarah-vaughan-clifford-brown-sarah-vaughan-clifford-brown/](https://jazzjournal.co.uk/2021/10/06/sarah-vaughan-clifford-brown-sarah-vaughan-clifford-brown/)
+- Wikipedia, "Sarah Vaughan (1955 album)": [https://en.wikipedia.org/wiki/Sarah_Vaughan_(1955_album)](https://en.wikipedia.org/wiki/Sarah_Vaughan_(1955_album))
